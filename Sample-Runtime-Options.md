@@ -1,7 +1,7 @@
 # Sample Runtime Options
 * Run MapTasker via the GUI (the most common option):&nbsp;&nbsp;**_maptasker -g_**
 
->&nbsp;&nbsp;Note: The '-g' runtime option overrides all other runtime options.
+>&nbsp;&nbsp;Note: The '-g' runtime option overrides all other runtime options since all other runtime options are entered via the GUI.
 <br><br>
 * Run with all options on and the highest level of detail:&nbsp;&nbsp;**_maptasker -everything_**
 <br><br>
