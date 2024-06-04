@@ -1,4 +1,4 @@
-* **Sample Output**
+# Sample Output**
 > The User Interface (GUI)
 
 <img width="1126" alt="Screenshot 2024-06-04 at 10 59 34 AM" src="https://github.com/mctinker/Map-Tasker/assets/20481548/fdbfa728-d098-4b61-9232-04eb1ec088a4">
