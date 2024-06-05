@@ -7,7 +7,7 @@
 <br/><br/>
 <img width="1074" alt="Screenshot 2024-06-04 at 11 05 47 AM" src="https://github.com/mctinker/Map-Tasker/assets/20481548/9e0b1d74-790f-4b07-9aba-d624e2250ce7">
 <br/><br/>
-> Sample Browser Output (runtime option: -detail 1 -pretty)
+> Sample Browser Output (runtime option: -detail 1 -pretty -taskernet -conditions)
 <br/><br/>
 <img width="1092" alt="Screenshot 2024-06-04 at 11 54 02 AM" src="https://github.com/mctinker/Map-Tasker/assets/20481548/6b701aa7-dbce-4c42-b360-82142589c59a">
 <br/><br/>
