@@ -10,9 +10,9 @@
 <br/><br/>
 <img width="1092" alt="Screenshot 2024-06-04 at 11 54 02 AM" src="https://github.com/mctinker/Map-Tasker/assets/20481548/6b701aa7-dbce-4c42-b360-82142589c59a">
 <br/><br/>
-> Sample Configuration Map/Outline
+> Sample Configuration Map/Outline/Diagram
 <br/><br/>
-<img width="1537" alt="Screenshot 2025-02-04 at 1 25 37 PM" src="https://github.com/user-attachments/assets/0a4b0548-72d7-4207-83fe-4fee71035c94" />
+<img width="1387" alt="Screenshot 2025-02-04 at 1 30 21 PM" src="https://github.com/user-attachments/assets/99c8f7a7-731b-4c52-a681-d66ac0afd933" />
 <br/><br/>
 > Sample Tree View
 <br/><br/>
