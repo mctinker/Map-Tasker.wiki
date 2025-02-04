@@ -12,7 +12,7 @@
 <br/><br/>
 > Sample Configuration Map/Outline
 <br/><br/>
-<img width="1656" alt="Screenshot 2024-06-04 at 11 08 48 AM" src="https://github.com/mctinker/Map-Tasker/assets/20481548/320667eb-4830-4d48-99c1-c5d88820cdb3">
+<img width="1537" alt="Screenshot 2025-02-04 at 1 25 37 PM" src="https://github.com/user-attachments/assets/0a4b0548-72d7-4207-83fe-4fee71035c94" />
 <br/><br/>
 > Sample Tree View
 <br/><br/>
