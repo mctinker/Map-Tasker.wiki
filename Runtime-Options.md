@@ -40,7 +40,7 @@ This is a detailed list of all of the runtime options...
 
 &nbsp;&nbsp;`-file` to specify a specific XML file to read from your local PC/MAC/Linux drive.
 
-&nbsp;&nbsp;`-font` font to use (preferably a monospace font),  If "-f help" is entered, then the list of installed monospace fonts on your system will be printed out on the runtime console.
+&nbsp;&nbsp;`-font` font to use (preferably a monospace font),  If "-font help" is entered, then the list of installed monospace fonts on your system will be printed out on the runtime console.
 
 &nbsp;&nbsp;`-g` run using the GUI and get arguments from the GUI rather than via the command line,
 
