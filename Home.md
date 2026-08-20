@@ -1,6 +1,7 @@
 # [Sample Output](https://github.com/mctinker/Map-Tasker/wiki#sample-output)
 > The User Interface (GUI)
-<img width="1226" alt="MapTasker GUI" src="https://github.com/user-attachments/assets/ad0ae643-e56d-4b52-be45-8f317f0d1514" />
+<br/><br/>
+<img width="1541" height="1087" alt="Screenshot 2026-08-20 at 1 43 37 PM" src="https://github.com/user-attachments/assets/dc18f012-6fd6-4eb7-a00c-d8cc29016778" />
 <br/><br/>
 > Sample Browser Output (runtime option: -everything)
 <br/><br/>
