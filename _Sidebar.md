@@ -7,3 +7,5 @@
 [Sample Runtime Options](https://github.com/mctinker/Map-Tasker/wiki/Sample-Runtime-Options)
 <br>
 [MapTasker Home](https://github.com/mctinker/Map-Tasker)
+<br>
+[Command Reference](https://github.com/mctinker/Map-Tasker/wiki/Command-Reference)
