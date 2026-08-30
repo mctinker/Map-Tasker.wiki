@@ -1,6 +1,6 @@
 # MapTasker Command Reference
 
-Every command, option and pulldown in the MapTasker user interface: **271** entries (**224** of them commands) across **12** windows.
+Every command, option and pulldown in the MapTasker user interface: **283** entries (**232** of them commands) across **11** windows.
 
 _Generated from the MapTasker 13.0.3 source on 2026-08-30 by `build_command_wiki.py`._ _Do not edit this page by hand -- rerun that program instead._
 
@@ -17,7 +17,6 @@ _Generated from the MapTasker 13.0.3 source on 2026-08-30 by `build_command_wiki
 * [Main Window](#main-window)
 * [AI API Key Entry](#ai-api-key-entry)
 * [Action Condition](#action-condition)
-* [Add Scene](#add-scene)
 * [Choose An If Variant](#choose-an-if-variant)
 * [Delete Project](#delete-project)
 * [Delete Scene](#delete-scene)
@@ -33,8 +32,8 @@ _Generated from the MapTasker 13.0.3 source on 2026-08-30 by `build_command_wiki
 | Command | Kind | Where it is | What it does |
 | --- | --- | --- | --- |
 | [Actions](#cmd-actions) | Option | Scene Preview Window | Show what each component does when tapped, and what it writes to. |
-| [Add](#cmd-add) | Command | Add Scene | Adds inside the selected component if it can hold children, otherwise directly after it. |
-| [Add](#cmd-add-2) | Command | Item Layout Designer | Adds an element on top of the stack, in the middle of the Scene. |
+| [Add](#cmd-add) | Command | Item Layout Designer | Adds an element on top of the stack, in the middle of the Scene. |
+| [Add](#cmd-add-scene-legacy-scene-add) | Command | Add Scene &gt; Legacy Scene | Adds inside the selected component if it can hold children, otherwise directly after it. |
 | [Add](#cmd-edit-scene-add) | Command | Edit Scene | Adds inside the selected component if it can hold children, otherwise directly after it. |
 | [Add it where missing](#cmd-find-replace-add-it-where-missing) | Option | Map / Diagram / Tree View Toolbar &gt; Find/Replace | Tasker leaves out an argument nobody ever set, so this is what makes "give every Flash a Timeout" reach the Flashes that have none. |
 | [Add Profile](#cmd-add-profile) | Command | Main Window | Create a new object and add it to the loaded XML. |
@@ -52,8 +51,7 @@ _Generated from the MapTasker 13.0.3 source on 2026-08-30 by `build_command_wiki
 | [App not listed?](#cmd-edit-profile-pick-app-not-listed) | Command | Edit Profile &gt; Pick | Fetch the full list of installed applications from your Android device. |
 | [App not listed?](#cmd-edit-task-pick-app-not-listed) | Command | Edit Task &gt; Pick | Fetch the full list of installed applications from your Android device. |
 | [Bounds](#cmd-bounds) | Option | Scene Preview Window | Outline every component and name it, the way the designer's tree names it. |
-| [Cancel](#cmd-add-cancel) | Command | Add Scene &gt; Add | Closes this dialog and keeps nothing it was holding. |
-| [Cancel](#cmd-add-cancel-2) | Command | Item Layout Designer &gt; Add | Closes this dialog and keeps nothing it was holding. |
+| [Cancel](#cmd-add-cancel) | Command | Item Layout Designer &gt; Add | Closes this dialog and keeps nothing it was holding. |
 | [Cancel](#cmd-add-profile-add-task-cancel) | Command | Add Profile &gt; Add Task | Closes this dialog and keeps nothing it was holding. |
 | [Cancel](#cmd-add-profile-add-task-pick-app-not-listed-cancel) | Command | Add Profile &gt; Add Task &gt; Pick &gt; App not listed? | Closes this dialog and keeps nothing it was holding. |
 | [Cancel](#cmd-add-profile-add-task-pick-cancel) | Command | Add Profile &gt; Add Task &gt; Pick | Closes this dialog and keeps nothing it was holding. |
@@ -64,6 +62,10 @@ _Generated from the MapTasker 13.0.3 source on 2026-08-30 by `build_command_wiki
 | [Cancel](#cmd-add-profile-save-to-android-cancel) | Command | Add Profile &gt; Save To Android | Closes this dialog and keeps nothing it was holding. |
 | [Cancel](#cmd-add-project-cancel) | Command | Add Project | Closes this dialog and keeps nothing it was holding. |
 | [Cancel](#cmd-add-scene-cancel) | Command | Add Scene | Closes this dialog and keeps nothing it was holding. |
+| [Cancel](#cmd-add-scene-legacy-scene-add-cancel) | Command | Add Scene &gt; Legacy Scene &gt; Add | Closes this dialog and keeps nothing it was holding. |
+| [Cancel](#cmd-add-scene-legacy-scene-cancel) | Command | Add Scene &gt; Legacy Scene | Closes this dialog and keeps nothing it was holding. |
+| [Cancel](#cmd-add-scene-legacy-scene-pick-cancel) | Command | Add Scene &gt; Legacy Scene &gt; Pick | Closes this dialog and keeps nothing it was holding. |
+| [Cancel](#cmd-add-scene-legacy-scene-rename-cancel) | Command | Add Scene &gt; Legacy Scene &gt; Rename | Closes this dialog and keeps nothing it was holding. |
 | [Cancel](#cmd-add-task-cancel) | Command | Add Task | Closes this dialog and keeps nothing it was holding. |
 | [Cancel](#cmd-add-task-pick-app-not-listed-cancel) | Command | Add Task &gt; Pick &gt; App not listed? | Closes this dialog and keeps nothing it was holding. |
 | [Cancel](#cmd-add-task-pick-cancel) | Command | Add Task &gt; Pick | Closes this dialog and keeps nothing it was holding. |
@@ -71,11 +73,10 @@ _Generated from the MapTasker 13.0.3 source on 2026-08-30 by `build_command_wiki
 | [Cancel](#cmd-cancel) | Command | Main Window | Closes this dialog and keeps nothing it was holding. |
 | [Cancel](#cmd-cancel-2) | Command | AI API Key Entry | Closes this dialog and keeps nothing it was holding. |
 | [Cancel](#cmd-cancel-3) | Command | Action Condition | Closes this dialog and keeps nothing it was holding. |
-| [Cancel](#cmd-cancel-4) | Command | Add Scene | Closes this dialog and keeps nothing it was holding. |
-| [Cancel](#cmd-cancel-5) | Command | Choose An If Variant | Closes this dialog and keeps nothing it was holding. |
-| [Cancel](#cmd-cancel-6) | Command | Delete Project | Closes this dialog and keeps nothing it was holding. |
-| [Cancel](#cmd-cancel-7) | Command | Delete Scene | Closes this dialog and keeps nothing it was holding. |
-| [Cancel](#cmd-cancel-8) | Command | Overwrite Confirmation | Closes this dialog and keeps nothing it was holding. |
+| [Cancel](#cmd-cancel-4) | Command | Choose An If Variant | Closes this dialog and keeps nothing it was holding. |
+| [Cancel](#cmd-cancel-5) | Command | Delete Project | Closes this dialog and keeps nothing it was holding. |
+| [Cancel](#cmd-cancel-6) | Command | Delete Scene | Closes this dialog and keeps nothing it was holding. |
+| [Cancel](#cmd-cancel-7) | Command | Overwrite Confirmation | Closes this dialog and keeps nothing it was holding. |
 | [Cancel](#cmd-change-prompt-cancel) | Command | Change Prompt | Closes this dialog and keeps nothing it was holding. |
 | [Cancel](#cmd-compare-files-cancel) | Command | Compare Files | Closes this dialog and keeps nothing it was holding. |
 | [Cancel](#cmd-edit-profile-add-task-cancel) | Command | Edit Profile &gt; Add Task | Closes this dialog and keeps nothing it was holding. |
@@ -103,17 +104,18 @@ _Generated from the MapTasker 13.0.3 source on 2026-08-30 by `build_command_wiki
 | [Cancel](#cmd-edit-task-rename-cancel) | Command | Edit Task &gt; Rename | Closes this dialog and keeps nothing it was holding. |
 | [Cancel](#cmd-edit-task-save-to-android-cancel) | Command | Edit Task &gt; Save To Android | Closes this dialog and keeps nothing it was holding. |
 | [Cancel](#cmd-get-local-xml-file-cancel) | Command | Get Local XML File | Closes this dialog and keeps nothing it was holding. |
-| [Cancel](#cmd-pick-cancel) | Command | Add Scene &gt; Pick | Closes this dialog and keeps nothing it was holding. |
-| [Cancel](#cmd-rename-cancel) | Command | Add Scene &gt; Rename | Closes this dialog and keeps nothing it was holding. |
-| [Cancel](#cmd-rename-cancel-2) | Command | Item Layout Designer &gt; Rename | Closes this dialog and keeps nothing it was holding. |
+| [Cancel](#cmd-rename-cancel) | Command | Item Layout Designer &gt; Rename | Closes this dialog and keeps nothing it was holding. |
 | [Cancel Entry](#cmd-get-xml-from-android-device-cancel-entry) | Command | Get XML from Android Device | Back out of the Android fetch process. |
 | [Cancel Entry](#cmd-get-xml-from-android-device-list-xml-files-cancel-entry) | Command | Get XML from Android Device &gt; List XML Files | Back out of the Android fetch process. |
 | [Change Prompt](#cmd-change-prompt) | Command | Main Window | Modify the prompt sent to the AI model. |
 | [Clear](#cmd-clear) | Command | Main Window | Clear the Map/Diagram/Tree view data currently held and displayed. |
 | [Clear](#cmd-clear-2) | Command | AI API Key Entry | Clear the Map/Diagram/Tree view data currently held and displayed. |
 | [Clear](#cmd-clear-3) | Command | Map / Diagram / Tree View Toolbar | Clear the Map/Diagram/Tree view data currently held and displayed. |
-| [Close](#cmd-close) | Command | Add Scene | Closes this window without changing anything. |
-| [Close](#cmd-close-2) | Command | Item Layout Designer | Stop firing anything on this event. |
+| [Close](#cmd-add-scene-legacy-scene-close) | Command | Add Scene &gt; Legacy Scene | Closes this window without changing anything. |
+| [Close](#cmd-add-scene-legacy-scene-picker-close) | Command | Add Scene &gt; Legacy Scene &gt; Picker | Closes this window without changing anything. |
+| [Close](#cmd-add-scene-legacy-scene-show-when-close) | Command | Add Scene &gt; Legacy Scene &gt; Show When | Closes this window without changing anything. |
+| [Close](#cmd-add-scene-legacy-scene-variable-close) | Command | Add Scene &gt; Legacy Scene &gt; Variable | Closes this window without changing anything. |
+| [Close](#cmd-close) | Command | Item Layout Designer | Stop firing anything on this event. |
 | [Close](#cmd-edit-history-close) | Command | Edit History | Closes this window without changing anything. |
 | [Close](#cmd-edit-scene-close) | Command | Edit Scene | Closes this window without changing anything. |
 | [Close](#cmd-edit-scene-picker-close) | Command | Edit Scene &gt; Picker | Closes this window without changing anything. |
@@ -121,22 +123,20 @@ _Generated from the MapTasker 13.0.3 source on 2026-08-30 by `build_command_wiki
 | [Close](#cmd-edit-scene-variable-close) | Command | Edit Scene &gt; Variable | Closes this window without changing anything. |
 | [Close](#cmd-find-replace-close) | Command | Map / Diagram / Tree View Toolbar &gt; Find/Replace | Closes this window without changing anything. |
 | [Close](#cmd-get-xml-from-android-device-list-helper-tasks-close) | Command | Get XML from Android Device &gt; List Helper Tasks | Closes this window without changing anything. |
-| [Close](#cmd-picker-close) | Command | Add Scene &gt; Picker | Closes this window without changing anything. |
-| [Close](#cmd-show-when-close) | Command | Add Scene &gt; Show When | Closes this window without changing anything. |
-| [Close](#cmd-variable-close) | Command | Add Scene &gt; Variable | Closes this window without changing anything. |
 | [Close Tabs On Exit](#cmd-close-tabs-on-exit) | Option | Main Window | When enabled, clicking 'Exit' also closes the main MapTasker window and any Map/Diagram windows/tabs it opened. |
 | [Collapse](#cmd-collapse) | Command | Map / Diagram / Tree View Toolbar | Collapse every Project down to its title bar. |
 | [Colors](#cmd-colors) | Tab | Main Window | select colors for various elements of the display. |
 | [Compare Files](#cmd-compare-files) | Command | Main Window | Compare another XML file against the loaded one: what was added, removed, renamed and changed. |
 | [Dark Mode](#cmd-dark-mode) | Option | Main Window | Switch the GUI between light and dark appearance. |
 | [Debug](#cmd-debug) | Tab | Main Window | Display Runtime Settings option and turn on Debug mode. |
-| [Delete](#cmd-delete) | Command | Add Scene | Remove the object being edited from the loaded XML. |
-| [Delete](#cmd-delete-2) | Command | Item Layout Designer | Remove the object being edited from the loaded XML. |
+| [Delete](#cmd-add-scene-legacy-scene-delete) | Command | Add Scene &gt; Legacy Scene | Remove the object being edited from the loaded XML. |
+| [Delete](#cmd-delete) | Command | Item Layout Designer | Remove the object being edited from the loaded XML. |
 | [Delete](#cmd-edit-scene-delete) | Command | Edit Scene | Remove the object being edited from the loaded XML. |
 | [Delete](#cmd-edit-task-delete) | Command | Edit Task | Remove the object being edited from the loaded XML. |
 | [Delete Profile](#cmd-edit-profile-delete-profile) | Command | Edit Profile | Deletes only this Profile. |
 | [Delete Task](#cmd-edit-task-delete-task) | Command | Edit Task | Deletes this Task and every reference to it: it is removed from the Tasks of every Project that owns it, and from any Profile that runs it as its Entry/Exit Task. |
 | [Detail Level](#cmd-detail-level) | Pulldown | Main Window | 0 = least detail, 5 = most detail. |
+| [Diagram](#cmd-diagram) | Command | Main Window | Displays the Diagram view. |
 | [Display Conditions](#cmd-display-conditions) | Option | Main Window | Enables the display of Profile Conditions (e.g. |
 | [Display Directory](#cmd-display-directory) | Option | Main Window | Enables the display of the Project/Profile/Task/Scene Directory in the output. |
 | [Display Help](#cmd-display-help) | Command | Main Window | Display this help text. |
@@ -144,8 +144,8 @@ _Generated from the MapTasker 13.0.3 source on 2026-08-30 by `build_command_wiki
 | [Display Tasker Preferences](#cmd-display-tasker-preferences) | Option | Main Window | Enables the display a breakdown of the Tasker system Preferences in the output. |
 | [Display TaskerNet Info](#cmd-display-taskernet-info) | Option | Main Window | Enables the display of TaskerNet Descriptions in the output. |
 | [Done](#cmd-done) | Command | Item Layout Designer | Closes this dialog, keeping what was edited in it. |
-| [Duplicate](#cmd-duplicate) | Command | Add Scene | Make a copy of the selected Scene element. |
-| [Duplicate](#cmd-duplicate-2) | Command | Item Layout Designer | Make a copy of the selected Scene element. |
+| [Duplicate](#cmd-add-scene-legacy-scene-duplicate) | Command | Add Scene &gt; Legacy Scene | Make a copy of the selected Scene element. |
+| [Duplicate](#cmd-duplicate) | Command | Item Layout Designer | Make a copy of the selected Scene element. |
 | [Duplicate](#cmd-edit-scene-duplicate) | Command | Edit Scene | Make a copy of the selected Scene element. |
 | [Edit History](#cmd-edit-history) | Command | Main Window | List every change made to the loaded XML this session, newest first. |
 | [Edit Profile](#cmd-edit-profile) | Command | Main Window | Modify the object currently selected in the pulldowns above. |
@@ -155,9 +155,13 @@ _Generated from the MapTasker 13.0.3 source on 2026-08-30 by `build_command_wiki
 | [Enabled](#cmd-edit-project-enabled) | Option | Edit Project | Disables the Project in the loaded backup, right now -- like Rename, this takes effect immediately rather than waiting for a save, and Cancel does not undo it. |
 | [Exit](#cmd-exit) | Command | Main Window | Exit the program (quit). |
 | [Expand](#cmd-expand) | Command | Map / Diagram / Tree View Toolbar | Expand every collapsed Project. |
+| [Export Profile](#cmd-add-profile-export-profile) | Command | Add Profile | Saves this Profile, with all of its conditions and linked Tasks, as one standalone .prf.xml file -- the same format Tasker's own Profile export produces. |
 | [Export Profile](#cmd-edit-profile-export-profile) | Command | Edit Profile | Saves this Profile as a standalone .prf.xml file on this computer. |
 | [Export Project](#cmd-edit-project-export-project) | Command | Edit Project | Saves this Project, and everything in it -- every Profile and Task -- as one standalone file. |
 | [Export Scene](#cmd-edit-scene-export-scene) | Command | Edit Scene | Saves this Scene, with all of its elements, as one standalone .scn.xml file -- the same format Tasker's own Scene export produces. |
+| [Export Task](#cmd-add-profile-add-task-export-task) | Command | Add Profile &gt; Add Task | Exports the Task as XML to a file on your computer. |
+| [Export Task](#cmd-add-task-export-task) | Command | Add Task | Exports the Task as XML to a file on your computer. |
+| [Export Task](#cmd-edit-profile-add-task-export-task) | Command | Edit Profile &gt; Add Task | Exports the Task as XML to a file on your computer. |
 | [Export Task](#cmd-edit-task-export-task) | Command | Edit Task | This will save the Task directly to your current drive. |
 | [Extended](#cmd-extended) | Option | Main Window | Display an extended list of ALL available models. |
 | [Find](#cmd-find-replace-find) | Tab | Map / Diagram / Tree View Toolbar &gt; Find/Replace | (Map and Diagram only) Ask the loaded configuration a question rather than searching the text on screen: every Task performing a given action, every Profile a given trigger fires, everything naming a given app or Scene. |
@@ -180,18 +184,21 @@ _Generated from the MapTasker 13.0.3 source on 2026-08-30 by `build_command_wiki
 | [Import Into Tasker](#cmd-edit-task-save-to-android-import-into-tasker) | Command | Edit Task &gt; Save To Android | This puts the Task straight into Tasker's live configuration on the Android device. |
 | [Indent Option](#cmd-indent-option) | Pulldown | Main Window | Set the indentation amount for If/Then/Else blocks. |
 | [Just Display Everything!](#cmd-just-display-everything) | Option | Main Window | Enables the display of Conditions, TaskerNet Info, Preferences, the Directory, and Prettier Output. |
+| [Landscape](#cmd-add-scene-legacy-scene-landscape) | Option | Add Scene &gt; Legacy Scene | This Scene has no landscape layout of its own (its size is -1). |
 | [Landscape](#cmd-edit-scene-landscape) | Option | Edit Scene | This Scene has no landscape layout of its own (its size is -1). |
-| [Landscape](#cmd-landscape) | Option | Add Scene | This Scene has no landscape layout of its own (its size is -1). |
-| [Landscape](#cmd-landscape-2) | Option | Item Layout Designer | This Scene has no landscape layout of its own (its size is -1). |
-| [Landscape](#cmd-landscape-3) | Option | Scene Preview Window | Turn the screen on its side and let the layout re-flow into it. |
+| [Landscape](#cmd-landscape) | Option | Item Layout Designer | This Scene has no landscape layout of its own (its size is -1). |
+| [Landscape](#cmd-landscape-2) | Option | Scene Preview Window | Turn the screen on its side and let the layout re-flow into it. |
+| [Legacy Scene](#cmd-add-scene-legacy-scene) | Command | Add Scene | A Legacy Scene has a pixel canvas and a list of UI elements. |
 | [List Helper Tasks](#cmd-get-xml-from-android-device-list-helper-tasks) | Command | Get XML from Android Device | Lists the 'MapTasker ...' Tasks this program has installed on the Android device, and says which are left over from an earlier version. |
-| [List Unnamed Items](#cmd-list-unnamed-items) | Option | Main Window | Include unnamed Profiles and Tasks in the four pulldowns above. |
+| [List Unnamed Items](#cmd-list-unnamed-items) | Option | Main Window | Select this to include Profiles and Tasks that do not have a name in the list. |
 | [List XML Files](#cmd-get-xml-from-android-device-list-xml-files) | Command | Get XML from Android Device | List the XML files found on the Android device so you can select one rather than typing its location. |
+| [Map](#cmd-map) | Command | Main Window | Displays the Map view. |
 | [Narrow to Project](#cmd-find-replace-narrow-to-project) | Pulldown | Map / Diagram / Tree View Toolbar &gt; Find/Replace | Hidden under a scope, for the reason the Find tab's own gives. |
 | [Notify Timeout Optionmenu](#cmd-notify-timeout-optionmenu) | Pulldown | Main Window | How long a pop-up message stays on screen before it disappears. |
 | [Ok](#cmd-add-profile-add-task-ok) | Command | Add Profile &gt; Add Task | Keeps what this dialog holds and closes it. |
 | [Ok](#cmd-add-profile-ok) | Command | Add Profile | Keeps what this dialog holds and closes it. |
 | [Ok](#cmd-add-project-ok) | Command | Add Project | Keeps what this dialog holds and closes it. |
+| [Ok](#cmd-add-scene-legacy-scene-ok) | Command | Add Scene &gt; Legacy Scene | Keeps what this dialog holds and closes it. |
 | [Ok](#cmd-add-task-ok) | Command | Add Task | Keeps what this dialog holds and closes it. |
 | [Ok](#cmd-edit-profile-add-task-ok) | Command | Edit Profile &gt; Add Task | Keeps what this dialog holds and closes it. |
 | [Ok](#cmd-edit-profile-ok) | Command | Edit Profile | Keeps what this dialog holds and closes it. |
@@ -200,30 +207,33 @@ _Generated from the MapTasker 13.0.3 source on 2026-08-30 by `build_command_wiki
 | [Ok](#cmd-get-local-xml-file-ok) | Command | Get Local XML File | Keeps what this dialog holds and closes it. |
 | [OK](#cmd-ok) | Command | AI API Key Entry | Keeps what this dialog holds and closes it. |
 | [Ok](#cmd-ok-2) | Command | Action Condition | Keeps what this dialog holds and closes it. |
-| [Ok](#cmd-ok-3) | Command | Add Scene | Keeps what this dialog holds and closes it. |
 | [Only the matching text](#cmd-find-replace-only-the-matching-text) | Option | Map / Diagram / Tree View Toolbar &gt; Find/Replace | Off means the argument is SET to the new value; on means only the matched text inside it changes. |
 | [Open View In New Window](#cmd-open-view-in-new-window) | Option | Main Window | When enabled, each Map/Diagram request opens in its own new window/tab, so you can keep earlier ones up alongside it to compare. |
+| [Palette](#cmd-add-scene-legacy-scene-palette) | Command | Add Scene &gt; Legacy Scene | Pick one of Material's own colour roles. |
 | [Palette](#cmd-edit-scene-palette) | Command | Edit Scene | Pick one of Material's own colour roles. |
-| [Palette](#cmd-palette) | Command | Add Scene | Pick one of Material's own colour roles. |
 | [Pick](#cmd-add-profile-add-task-pick) | Command | Add Profile &gt; Add Task | Choose from the Applications named in the loaded configuration. |
 | [Pick](#cmd-add-profile-pick) | Command | Add Profile | Fill all three fields in from the loaded configuration. |
+| [Pick](#cmd-add-scene-legacy-scene-pick) | Command | Add Scene &gt; Legacy Scene | Pick a Material icon. |
 | [Pick](#cmd-add-task-pick) | Command | Add Task | Choose from the Applications named in the loaded configuration. |
 | [Pick](#cmd-edit-profile-add-task-pick) | Command | Edit Profile &gt; Add Task | Choose from the Applications named in the loaded configuration. |
 | [Pick](#cmd-edit-profile-pick) | Command | Edit Profile | Fill all three fields in from the loaded configuration. |
 | [Pick](#cmd-edit-scene-pick) | Command | Edit Scene | Pick a Material icon. |
 | [Pick](#cmd-edit-task-pick) | Command | Edit Task | Choose from the Applications named in the loaded configuration. |
-| [Pick](#cmd-pick) | Command | Add Scene | Pick a Material icon. |
 | [Pick a Task](#cmd-add-profile-add-task-pick-a-task) | Pulldown | Add Profile &gt; Add Task | Pick a Task which will be called by this action. |
 | [Pick a Task](#cmd-add-task-pick-a-task) | Pulldown | Add Task | Pick a Task which will be called by this action. |
 | [Pick a Task](#cmd-edit-profile-add-task-pick-a-task) | Pulldown | Edit Profile &gt; Add Task | Pick a Task which will be called by this action. |
 | [Pick a Task](#cmd-edit-task-pick-a-task) | Pulldown | Edit Task | Pick a Task which will be called by this action. |
+| [Picker](#cmd-add-scene-legacy-scene-picker) | Command | Add Scene &gt; Legacy Scene | Pick from the Scene's environment and global variables. |
 | [Picker](#cmd-edit-scene-picker) | Command | Edit Scene | Pick from the Scene's environment and global variables. |
-| [Picker](#cmd-picker) | Command | Add Scene | Pick from the Scene's environment and global variables. |
+| [Preview](#cmd-add-scene-legacy-scene-preview) | Command | Add Scene &gt; Legacy Scene | Draws this Scene as a picture in the main window -- including the components you have added or changed here but not yet saved. |
 | [Preview](#cmd-edit-scene-preview) | Command | Edit Scene | Draws this Scene as a picture in the main window -- including the components you have added or changed here but not yet saved. |
 | [Preview](#cmd-find-replace-preview) | Command | Map / Diagram / Tree View Toolbar &gt; Find/Replace | Display the Scene being edited as it will appear. |
-| [Preview](#cmd-preview) | Command | Add Scene | Draws this Scene as a picture in the main window -- including the components you have added or changed here but not yet saved. |
+| [Profile](#cmd-profile) | Pulldown | Main Window | Select a specific Profile to target for display or editing. |
 | [Profiles Per Line](#cmd-profiles-per-line) | Pulldown | Map / Diagram / Tree View Toolbar | (Diagram only) The number of Profiles drawn side-by-side on a single line. |
+| [Project](#cmd-project) | Pulldown | Main Window | Select a specific Project to target for display or editing. |
 | [Redo](#cmd-redo) | Command | Main Window | Reapply the change most recently backed out by 'Undo'. |
+| [Rename](#cmd-add-scene-legacy-scene-rename) | Command | Add Scene &gt; Legacy Scene | Tasks address this element by name (Element Text, Element Position, ... |
+| [Rename](#cmd-add-scene-legacy-scene-rename-rename) | Command | Add Scene &gt; Legacy Scene &gt; Rename | Give the object being edited a new name. |
 | [Rename](#cmd-edit-profile-rename) | Command | Edit Profile | Prompts for a new name and applies just that to the loaded backup, right now. |
 | [Rename](#cmd-edit-profile-rename-rename) | Command | Edit Profile &gt; Rename | Give the object being edited a new name. |
 | [Rename](#cmd-edit-project-rename) | Command | Edit Project | Prompts for a new name and applies it to the loaded backup, right now. |
@@ -232,10 +242,8 @@ _Generated from the MapTasker 13.0.3 source on 2026-08-30 by `build_command_wiki
 | [Rename](#cmd-edit-scene-rename-rename) | Command | Edit Scene &gt; Rename | Give the object being edited a new name. |
 | [Rename](#cmd-edit-task-rename) | Command | Edit Task | Prompts for a new name and applies just that to the loaded backup, right now. |
 | [Rename](#cmd-edit-task-rename-rename) | Command | Edit Task &gt; Rename | Give the object being edited a new name. |
-| [Rename](#cmd-rename) | Command | Add Scene | Tasks address this element by name (Element Text, Element Position, ... |
-| [Rename](#cmd-rename-2) | Command | Item Layout Designer | Tasks address this element by name (Element Text, Element Position, ... |
-| [Rename](#cmd-rename-rename) | Command | Add Scene &gt; Rename | Give the object being edited a new name. |
-| [Rename](#cmd-rename-rename-2) | Command | Item Layout Designer &gt; Rename | Give the object being edited a new name. |
+| [Rename](#cmd-rename) | Command | Item Layout Designer | Tasks address this element by name (Element Text, Element Position, ... |
+| [Rename](#cmd-rename-rename) | Command | Item Layout Designer &gt; Rename | Give the object being edited a new name. |
 | [Replace](#cmd-find-replace-replace) | Command | Map / Diagram / Tree View Toolbar &gt; Find/Replace | (Map and Diagram only) Ask the loaded configuration a question rather than searching the text on screen: every Task performing a given action, every Profile a given trigger fires, everything naming a given app or Scene. |
 | [Replace](#cmd-find-replace-replace-2) | Tab | Map / Diagram / Tree View Toolbar &gt; Find/Replace | (Map and Diagram only) Ask the loaded configuration a question rather than searching the text on screen: every Task performing a given action, every Profile a given trigger fires, everything naming a given app or Scene. |
 | [Report Issue](#cmd-report-issue) | Command | Main Window | Report any issues and/or suggestions to the developer. |
@@ -268,23 +276,26 @@ _Generated from the MapTasker 13.0.3 source on 2026-08-30 by `build_command_wiki
 | [Save To Current File](#cmd-edit-project-save-to-current-file) | Command | Edit Project | Saves the entire backup -- every Project, Profile and Task in it, not just this Project -- including every edit made anywhere in this session. |
 | [Save To Current File](#cmd-edit-scene-save-to-current-file) | Command | Edit Scene | Saves the entire backup -- every Project, Profile, Task and Scene in it, not just this Scene -- including every edit made anywhere in this session. |
 | [Save To Current File](#cmd-edit-task-save-to-current-file) | Command | Edit Task | Saves the entire backup -- every Project, Profile and Task in it, not just this Task -- with this dialog's edits applied, the same ones 'Ok' would keep. |
+| [Scene](#cmd-scene) | Pulldown | Main Window | Select a specific Scene to target for display or editing. |
 | [Screen](#cmd-screen) | Pulldown | Scene Preview Window | A Version 2 Scene has no size of its own -- it lays itself out inside whatever screen it is shown on, so there is nothing in the backup file to draw it at. |
 | [Search](#cmd-search) | Command | Map / Diagram / Tree View Toolbar | The 'Search' button will search for and highlight every instance of the case-insensitive string entered in the search box, starting at the top of the data. |
+| [Show When](#cmd-add-scene-legacy-scene-show-when) | Command | Add Scene &gt; Legacy Scene | Pick from the Scene's environment and global variables. |
 | [Show When](#cmd-edit-scene-show-when) | Command | Edit Scene | Pick from the Scene's environment and global variables. |
-| [Show When](#cmd-show-when) | Command | Add Scene | Pick from the Scene's environment and global variables. |
+| [Snap](#cmd-add-scene-legacy-scene-snap) | Pulldown | Add Scene &gt; Legacy Scene | Round dragged positions and sizes to this many pixels. |
 | [Snap](#cmd-edit-scene-snap) | Pulldown | Edit Scene | Round dragged positions and sizes to this many pixels. |
-| [Snap](#cmd-snap) | Pulldown | Add Scene | Round dragged positions and sizes to this many pixels. |
-| [Snap](#cmd-snap-2) | Pulldown | Item Layout Designer | Round dragged positions and sizes to this many pixels. |
-| [Snap](#cmd-snap-3) | Pulldown | Scene Preview Window | Round dragged positions and sizes to this many pixels. |
+| [Snap](#cmd-snap) | Pulldown | Item Layout Designer | Round dragged positions and sizes to this many pixels. |
+| [Snap](#cmd-snap-2) | Pulldown | Scene Preview Window | Round dragged positions and sizes to this many pixels. |
 | [Specific Name](#cmd-specific-name) | Tab | Main Window | enter a single, specific named item to display... |
+| [State](#cmd-add-scene-legacy-scene-state) | Pulldown | Add Scene &gt; Legacy Scene | Dynamic and Select Variable are worked out when the Scene is shown. |
 | [State](#cmd-edit-scene-state) | Pulldown | Edit Scene | Dynamic and Select Variable are worked out when the Scene is shown. |
-| [State](#cmd-state) | Pulldown | Add Scene | Dynamic and Select Variable are worked out when the Scene is shown. |
+| [Task](#cmd-task) | Pulldown | Main Window | Select a specific Task to target for display or editing. |
 | [Text density](#cmd-text-density) | Pulldown | Scene Preview Window | A Scene's element positions are stored in device pixels, but its text sizes are stored in Android's sp units. |
 | [Toggle Wrap](#cmd-toggle-wrap) | Command | Map / Diagram / Tree View Toolbar | Turn line wrapping on or off in the displayed output. |
+| [Tree](#cmd-tree) | Command | Main Window | Displays the Tree view. |
+| [Undo](#cmd-add-scene-legacy-scene-undo) | Command | Add Scene &gt; Legacy Scene | Back out the most recent Add/Edit/Delete/Rename change made to the loaded XML. |
 | [Undo](#cmd-edit-scene-undo) | Command | Edit Scene | Back out the most recent Add/Edit/Delete/Rename change made to the loaded XML. |
 | [Undo](#cmd-undo) | Command | Main Window | Take back the last change made to the loaded XML -- an edit, an Add, a Delete or a Rename, in any of the Edit panels. |
-| [Undo](#cmd-undo-2) | Command | Add Scene | Back out the most recent Add/Edit/Delete/Rename change made to the loaded XML. |
-| [Undo](#cmd-undo-3) | Command | Item Layout Designer | Back out the most recent Add/Edit/Delete/Rename change made to the loaded XML. |
+| [Undo](#cmd-undo-2) | Command | Item Layout Designer | Back out the most recent Add/Edit/Delete/Rename change made to the loaded XML. |
 | [Upgrade to Latest Version](#cmd-upgrade-to-latest-version) | Command | New Version Notice | Clicking this will launch 'pip install --upgrade maptasker' in the background, and then relaunch MapTasker. |
 | [Use](#cmd-add-profile-add-task-pick-use) | Command | Add Profile &gt; Add Task &gt; Pick | Uses what is entered or selected above, and closes the picker. |
 | [Use](#cmd-add-profile-pick-use) | Command | Add Profile &gt; Pick | Uses what is entered or selected above, and closes the picker. |
@@ -296,8 +307,8 @@ _Generated from the MapTasker 13.0.3 source on 2026-08-30 by `build_command_wiki
 | [Use Selected](#cmd-add-task-pick-use-selected) | Command | Add Task &gt; Pick | Uses what is selected in the list above, and closes the picker. |
 | [Use Selected](#cmd-edit-profile-add-task-pick-use-selected) | Command | Edit Profile &gt; Add Task &gt; Pick | Uses what is selected in the list above, and closes the picker. |
 | [Use Selected](#cmd-edit-task-pick-use-selected) | Command | Edit Task &gt; Pick | Uses what is selected in the list above, and closes the picker. |
+| [Variable](#cmd-add-scene-legacy-scene-variable) | Command | Add Scene &gt; Legacy Scene | Pick from the Scene's environment and global variables. |
 | [Variable](#cmd-edit-scene-variable) | Command | Edit Scene | Pick from the Scene's environment and global variables. |
-| [Variable](#cmd-variable) | Command | Add Scene | Pick from the Scene's environment and global variables. |
 | [Variable Xref](#cmd-variable-xref) | Command | Main Window | Trace every %variable in the loaded XML: where each one is set, where it is read, which are read but never set, which are set but never read, and which near-identical names (%MyVar against %Myvar) are likely typos. |
 | [Viewlimit Optionmenu](#cmd-viewlimit-optionmenu) | Pulldown | Main Window | Select the maximum number of items to display in the view to be allowed. |
 | [What's New?](#cmd-what-s-new) | Command | New Version Notice | Display the changes in the new version. |
@@ -328,7 +339,7 @@ Take back the last change made to the loaded XML -- an edit, an Add, a Delete or
 
 This changes what is loaded, not any file: nothing on disk or on the Android device is touched.
 
-<sub>Source: `guiwins.py` line 420</sub>
+<sub>Source: `guiwins.py` line 421</sub>
 
 <a id="cmd-redo"></a>
 ### Redo
@@ -338,7 +349,7 @@ This changes what is loaded, not any file: nothing on disk or on the Android dev
 
 Reapply the change most recently backed out by 'Undo'.
 
-<sub>Source: `guiwins.py` line 425</sub>
+<sub>Source: `guiwins.py` line 426</sub>
 
 <a id="cmd-edit-history"></a>
 ### Edit History
@@ -350,7 +361,7 @@ List every change made to the loaded XML this session, newest first.
 
 Opens **Edit History**, whose own commands are listed beneath this one.
 
-<sub>Source: `guiwins.py` line 443</sub>
+<sub>Source: `guiwins.py` line 444</sub>
 
 <a id="cmd-edit-history-close"></a>
 #### Close
@@ -360,7 +371,7 @@ Opens **Edit History**, whose own commands are listed beneath this one.
 
 Closes this window without changing anything.
 
-<sub>Source: `guiwins.py` line 403</sub>
+<sub>Source: `guiwins.py` line 404</sub>
 
 <a id="cmd-dark-mode"></a>
 ### Dark Mode
@@ -370,7 +381,7 @@ Closes this window without changing anything.
 
 Switch the GUI between light and dark appearance.
 
-<sub>Source: `guiwins.py` line 11868</sub>
+<sub>Source: `guiwins.py` line 11889</sub>
 
 <a id="cmd-detail-level"></a>
 ### Detail Level
@@ -380,7 +391,7 @@ Switch the GUI between light and dark appearance.
 
 0 = least detail, 5 = most detail.
 
-<sub>Source: `guiwins.py` line 11893</sub>
+<sub>Source: `guiwins.py` line 11914</sub>
 
 <a id="cmd-just-display-everything"></a>
 ### Just Display Everything!
@@ -390,7 +401,7 @@ Switch the GUI between light and dark appearance.
 
 Enables the display of Conditions, TaskerNet Info, Preferences, the Directory, and Prettier Output.
 
-<sub>Source: `guiwins.py` line 11906</sub>
+<sub>Source: `guiwins.py` line 11927</sub>
 
 <a id="cmd-display-conditions"></a>
 ### Display Conditions
@@ -400,7 +411,7 @@ Enables the display of Conditions, TaskerNet Info, Preferences, the Directory, a
 
 Enables the display of Profile Conditions (e.g. State, Event, etc.) details in the output.
 
-<sub>Source: `guiwins.py` line 11915</sub>
+<sub>Source: `guiwins.py` line 11936</sub>
 
 <a id="cmd-display-taskernet-info"></a>
 ### Display TaskerNet Info
@@ -410,7 +421,7 @@ Enables the display of Profile Conditions (e.g. State, Event, etc.) details in t
 
 Enables the display of TaskerNet Descriptions in the output.
 
-<sub>Source: `guiwins.py` line 11924</sub>
+<sub>Source: `guiwins.py` line 11945</sub>
 
 <a id="cmd-display-tasker-preferences"></a>
 ### Display Tasker Preferences
@@ -420,7 +431,7 @@ Enables the display of TaskerNet Descriptions in the output.
 
 Enables the display a breakdown of the Tasker system Preferences in the output.
 
-<sub>Source: `guiwins.py` line 11929</sub>
+<sub>Source: `guiwins.py` line 11950</sub>
 
 <a id="cmd-hide-task-details-under-twisty"></a>
 ### Hide Task Details Under Twisty
@@ -430,7 +441,7 @@ Enables the display a breakdown of the Tasker system Preferences in the output.
 
 When enabled, Task details are hidden under a twisty (expand/collapse) control in the output.
 
-<sub>Source: `guiwins.py` line 11934</sub>
+<sub>Source: `guiwins.py` line 11955</sub>
 
 <a id="cmd-display-directory"></a>
 ### Display Directory
@@ -440,7 +451,7 @@ When enabled, Task details are hidden under a twisty (expand/collapse) control i
 
 Enables the display of the Project/Profile/Task/Scene Directory in the output.
 
-<sub>Source: `guiwins.py` line 11943</sub>
+<sub>Source: `guiwins.py` line 11964</sub>
 
 <a id="cmd-display-prettier-output"></a>
 ### Display Prettier Output
@@ -450,7 +461,7 @@ Enables the display of the Project/Profile/Task/Scene Directory in the output.
 
 Enables the display of aligned text in the output.
 
-<sub>Source: `guiwins.py` line 11948</sub>
+<sub>Source: `guiwins.py` line 11969</sub>
 
 <a id="cmd-get-local-xml-file"></a>
 ### Get Local XML File
@@ -464,7 +475,7 @@ The XML fetched will become the current source for MapTasker commands.
 
 Opens **Local File Picker**, whose own commands are listed beneath this one.
 
-<sub>Source: `guiwins.py` line 11978</sub>
+<sub>Source: `guiwins.py` line 11999</sub>
 
 <a id="cmd-get-local-xml-file-cancel"></a>
 #### Cancel
@@ -494,7 +505,7 @@ Keeps what this dialog holds and closes it. Nothing is written to a file: the ch
 
 Exit the program (quit).
 
-<sub>Source: `guiwins.py` line 11991</sub>
+<sub>Source: `guiwins.py` line 12012</sub>
 
 <a id="cmd-close-tabs-on-exit"></a>
 ### Close Tabs On Exit
@@ -506,7 +517,7 @@ When enabled, clicking 'Exit' also closes the main MapTasker window and any Map/
 
 When disabled, 'Exit' shuts down MapTasker but leaves those windows/tabs open.
 
-<sub>Source: `guiwins.py` line 12000</sub>
+<sub>Source: `guiwins.py` line 12021</sub>
 
 <a id="cmd-open-view-in-new-window"></a>
 ### Open View In New Window
@@ -520,7 +531,43 @@ When disabled, a request reuses that view's existing window/tab, replacing what'
 
 Leave it off unless you want to compare: a brand new window/tab is the one your browser may block, since it gets opened once the view has finished building rather than the instant you click.
 
-<sub>Source: `guiwins.py` line 12016</sub>
+<sub>Source: `guiwins.py` line 12037</sub>
+
+<a id="cmd-map"></a>
+### Map
+
+**Path:** Main Window &gt; Map  
+**Kind:** Command
+
+Displays the Map view.
+
+Use this to display the Tasker configuration of your Projects, Profiles, Tasks, and Scenes.
+
+<sub>Source: `guiwins.py` line 12064</sub>
+
+<a id="cmd-diagram"></a>
+### Diagram
+
+**Path:** Main Window &gt; Diagram  
+**Kind:** Command
+
+Displays the Diagram view.
+
+Use this to visualize the relationships between your Projects, Profiles, Tasks, and Scenes.
+
+<sub>Source: `guiwins.py` line 12073</sub>
+
+<a id="cmd-tree"></a>
+### Tree
+
+**Path:** Main Window &gt; Tree  
+**Kind:** Command
+
+Displays the Tree view.
+
+Use this to navigate the hierarchical structure of your Projects, Profiles, Tasks, and Scenes.
+
+<sub>Source: `guiwins.py` line 12085</sub>
 
 <a id="cmd-health-check"></a>
 ### Health Check
@@ -532,7 +579,7 @@ Scan the loaded XML for broken references, unreferenced Tasks, Profiles and Scen
 
 Results are displayed here and saved to a text file in the current directory.
 
-<sub>Source: `guiwins.py` line 12058</sub>
+<sub>Source: `guiwins.py` line 12103</sub>
 
 <a id="cmd-compare-files"></a>
 ### Compare Files
@@ -550,7 +597,7 @@ Results are displayed here and saved to a text file in the current directory.
 
 Opens **Compare Files**, whose own commands are listed beneath this one.
 
-<sub>Source: `guiwins.py` line 12081</sub>
+<sub>Source: `guiwins.py` line 12126</sub>
 
 <a id="cmd-compare-files-cancel"></a>
 #### Cancel
@@ -574,7 +621,7 @@ Searched: Task actions and their conditions, plugin configuration, Profile conte
 
 Results are displayed here and saved to a text file in the current directory.
 
-<sub>Source: `guiwins.py` line 12107</sub>
+<sub>Source: `guiwins.py` line 12152</sub>
 
 <a id="cmd-clear"></a>
 ### Clear
@@ -584,7 +631,7 @@ Results are displayed here and saved to a text file in the current directory.
 
 Clear the Map/Diagram/Tree view data currently held and displayed.
 
-<sub>Source: `guiwins.py` line 12129</sub>
+<sub>Source: `guiwins.py` line 12174</sub>
 
 <a id="cmd-specific-name"></a>
 ### Specific Name
@@ -594,7 +641,7 @@ Clear the Map/Diagram/Tree view data currently held and displayed.
 
 enter a single, specific named item to display...
 
-<sub>Source: `guiwins.py` line 12161</sub>
+<sub>Source: `guiwins.py` line 12206</sub>
 
 <a id="cmd-colors"></a>
 ### Colors
@@ -604,7 +651,7 @@ enter a single, specific named item to display...
 
 select colors for various elements of the display.
 
-<sub>Source: `guiwins.py` line 12166</sub>
+<sub>Source: `guiwins.py` line 12211</sub>
 
 <a id="cmd-analyze"></a>
 ### Analyze
@@ -614,7 +661,7 @@ select colors for various elements of the display.
 
 Run the analysis for a Project, Profile, Task or Scene against an Ai model.
 
-<sub>Source: `guiwins.py` line 12167</sub>
+<sub>Source: `guiwins.py` line 12212</sub>
 
 <a id="cmd-debug"></a>
 ### Debug
@@ -624,7 +671,47 @@ Run the analysis for a Project, Profile, Task or Scene against an Ai model.
 
 Display Runtime Settings option and turn on Debug mode.
 
-<sub>Source: `guiwins.py` line 12168</sub>
+<sub>Source: `guiwins.py` line 12213</sub>
+
+<a id="cmd-project"></a>
+### Project
+
+**Path:** Main Window &gt; Project  
+**Kind:** Pulldown
+
+Select a specific Project to target for display or editing.
+
+<sub>Source: `guiwins.py` line 12231</sub>
+
+<a id="cmd-profile"></a>
+### Profile
+
+**Path:** Main Window &gt; Profile  
+**Kind:** Pulldown
+
+Select a specific Profile to target for display or editing.
+
+<sub>Source: `guiwins.py` line 12246</sub>
+
+<a id="cmd-task"></a>
+### Task
+
+**Path:** Main Window &gt; Task  
+**Kind:** Pulldown
+
+Select a specific Task to target for display or editing.
+
+<sub>Source: `guiwins.py` line 12261</sub>
+
+<a id="cmd-scene"></a>
+### Scene
+
+**Path:** Main Window &gt; Scene  
+**Kind:** Pulldown
+
+Select a specific Scene to target for display or editing.
+
+<sub>Source: `guiwins.py` line 12276</sub>
 
 <a id="cmd-list-unnamed-items"></a>
 ### List Unnamed Items
@@ -632,9 +719,9 @@ Display Runtime Settings option and turn on Debug mode.
 **Path:** Main Window &gt; List Unnamed Items  
 **Kind:** Option
 
-Include unnamed Profiles and Tasks in the four pulldowns above.
+Select this to include Profiles and Tasks that do not have a name in the list.
 
-<sub>Source: `guiwins.py` line 12242</sub>
+<sub>Source: `guiwins.py` line 12292</sub>
 
 <a id="cmd-edit-project"></a>
 ### Edit Project
@@ -646,7 +733,7 @@ Modify the object currently selected in the pulldowns above.
 
 Opens **Edit Project**, whose own commands are listed beneath this one.
 
-<sub>Source: `guiwins.py` line 12272</sub>
+<sub>Source: `guiwins.py` line 12330</sub>
 
 <a id="cmd-edit-project-enabled"></a>
 #### Enabled
@@ -656,7 +743,7 @@ Opens **Edit Project**, whose own commands are listed beneath this one.
 
 Disables the Project in the loaded backup, right now -- like Rename, this takes effect immediately rather than waiting for a save, and Cancel does not undo it.
 
-<sub>Source: `guiwins.py` line 2418</sub>
+<sub>Source: `guiwins.py` line 2419</sub>
 
 <a id="cmd-edit-project-cancel"></a>
 #### Cancel
@@ -666,7 +753,7 @@ Disables the Project in the loaded backup, right now -- like Rename, this takes 
 
 Closes this dialog and keeps nothing it was holding.
 
-<sub>Source: `guiwins.py` line 2447</sub>
+<sub>Source: `guiwins.py` line 2448</sub>
 
 <a id="cmd-edit-project-rename"></a>
 #### Rename
@@ -678,7 +765,7 @@ Prompts for a new name and applies it to the loaded backup, right now. The Proje
 
 Opens **Rename**, whose own commands are listed beneath this one.
 
-<sub>Source: `guiwins.py` line 2452</sub>
+<sub>Source: `guiwins.py` line 2453</sub>
 
 <a id="cmd-edit-project-rename-cancel"></a>
 ##### Cancel
@@ -688,7 +775,7 @@ Opens **Rename**, whose own commands are listed beneath this one.
 
 Closes this dialog and keeps nothing it was holding.
 
-<sub>Source: `guiwins.py` line 6909</sub>
+<sub>Source: `guiwins.py` line 6917</sub>
 
 <a id="cmd-edit-project-rename-rename"></a>
 ##### Rename
@@ -698,7 +785,7 @@ Closes this dialog and keeps nothing it was holding.
 
 Give the object being edited a new name.
 
-<sub>Source: `guiwins.py` line 6910</sub>
+<sub>Source: `guiwins.py` line 6918</sub>
 
 <a id="cmd-edit-project-save-to-current-file"></a>
 #### Save To Current File
@@ -708,7 +795,7 @@ Give the object being edited a new name.
 
 Saves the entire backup -- every Project, Profile and Task in it, not just this Project -- including every edit made anywhere in this session. It is written to a new, timestamped copy of the file currently loaded: backup.xml becomes backup_20260728_143005.xml. The file you loaded is never written to, so it is left exactly as it was. The app then switches to the new copy, which becomes the current file for any further editing and saving; saving again replaces the timestamp rather than adding a second one. This writes to this computer only -- nothing is sent to your Android device.
 
-<sub>Source: `guiwins.py` line 2463</sub>
+<sub>Source: `guiwins.py` line 2464</sub>
 
 <a id="cmd-edit-project-save-to-android"></a>
 #### Save To Android
@@ -724,7 +811,7 @@ The Android device must be on the same network, and the IP Address and Port must
 
 Opens **Save Project To Android**, whose own commands are listed beneath this one.
 
-<sub>Source: `guiwins.py` line 2484</sub>
+<sub>Source: `guiwins.py` line 2485</sub>
 
 <a id="cmd-edit-project-save-to-android-cancel"></a>
 ##### Cancel
@@ -734,7 +821,7 @@ Opens **Save Project To Android**, whose own commands are listed beneath this on
 
 Closes this dialog and keeps nothing it was holding.
 
-<sub>Source: `guiwins.py` line 2547</sub>
+<sub>Source: `guiwins.py` line 2548</sub>
 
 <a id="cmd-edit-project-save-to-android-save-as-file"></a>
 ##### Save As File
@@ -748,7 +835,7 @@ The IP Address and Port must match the Android device's Tasker server settings.
 
 No authorization prompt is needed for this.
 
-<sub>Source: `guiwins.py` line 2548</sub>
+<sub>Source: `guiwins.py` line 2549</sub>
 
 <a id="cmd-edit-project-save-to-android-import-into-tasker"></a>
 ##### Import Into Tasker
@@ -764,7 +851,7 @@ The 'Http Server Example' Tasker Project must be installed and running, and Task
 
 The device will ask you to authorize MapTasker the first time.
 
-<sub>Source: `guiwins.py` line 2570</sub>
+<sub>Source: `guiwins.py` line 2571</sub>
 
 <a id="cmd-edit-project-export-project"></a>
 #### Export Project
@@ -774,7 +861,7 @@ The device will ask you to authorize MapTasker the first time.
 
 Saves this Project, and everything in it -- every Profile and Task -- as one standalone file.
 
-<sub>Source: `guiwins.py` line 2504</sub>
+<sub>Source: `guiwins.py` line 2505</sub>
 
 <a id="cmd-add-project"></a>
 ### Add Project
@@ -786,7 +873,7 @@ Create a new object and add it to the loaded XML.
 
 Opens **Add Project**, whose own commands are listed beneath this one.
 
-<sub>Source: `guiwins.py` line 12281</sub>
+<sub>Source: `guiwins.py` line 12339</sub>
 
 <a id="cmd-add-project-cancel"></a>
 #### Cancel
@@ -796,7 +883,7 @@ Opens **Add Project**, whose own commands are listed beneath this one.
 
 Closes this dialog and keeps nothing it was holding.
 
-<sub>Source: `guiwins.py` line 2356</sub>
+<sub>Source: `guiwins.py` line 2357</sub>
 
 <a id="cmd-add-project-ok"></a>
 #### Ok
@@ -806,7 +893,7 @@ Closes this dialog and keeps nothing it was holding.
 
 Keeps what this dialog holds and closes it. Nothing is written to a file: the change is kept in the loaded configuration, for a save to write out later.
 
-<sub>Source: `guiwins.py` line 2357</sub>
+<sub>Source: `guiwins.py` line 2358</sub>
 
 <a id="cmd-edit-profile"></a>
 ### Edit Profile
@@ -818,7 +905,7 @@ Modify the object currently selected in the pulldowns above.
 
 Opens **Edit Profile**, whose own commands are listed beneath this one.
 
-<sub>Source: `guiwins.py` line 12291</sub>
+<sub>Source: `guiwins.py` line 12349</sub>
 
 <a id="cmd-edit-profile-pick"></a>
 #### Pick
@@ -830,7 +917,7 @@ Fill all three fields in from the loaded configuration.
 
 Opens **App Entry Picker**, whose own commands are listed beneath this one.
 
-<sub>Source: `guiwins.py` line 943</sub>
+<sub>Source: `guiwins.py` line 944</sub>
 
 <a id="cmd-edit-profile-pick-use"></a>
 ##### Use
@@ -840,7 +927,7 @@ Opens **App Entry Picker**, whose own commands are listed beneath this one.
 
 Uses what is entered or selected above, and closes the picker.
 
-<sub>Source: `guiwins.py` line 721</sub>
+<sub>Source: `guiwins.py` line 722</sub>
 
 <a id="cmd-edit-profile-pick-app-not-listed"></a>
 ##### App not listed?
@@ -852,7 +939,7 @@ Fetch the full list of installed applications from your Android device. What is 
 
 Opens **Fetch Applications From Android Device**, whose own commands are listed beneath this one.
 
-<sub>Source: `guiwins.py` line 842</sub>
+<sub>Source: `guiwins.py` line 843</sub>
 
 <a id="cmd-edit-profile-pick-app-not-listed-cancel"></a>
 ###### Cancel
@@ -862,7 +949,7 @@ Opens **Fetch Applications From Android Device**, whose own commands are listed 
 
 Closes this dialog and keeps nothing it was holding.
 
-<sub>Source: `guiwins.py` line 686</sub>
+<sub>Source: `guiwins.py` line 687</sub>
 
 <a id="cmd-edit-profile-pick-cancel"></a>
 ##### Cancel
@@ -872,7 +959,7 @@ Closes this dialog and keeps nothing it was holding.
 
 Closes this dialog and keeps nothing it was holding.
 
-<sub>Source: `guiwins.py` line 916</sub>
+<sub>Source: `guiwins.py` line 917</sub>
 
 <a id="cmd-edit-profile-add-task"></a>
 #### Add Task
@@ -884,7 +971,7 @@ Create a new object and add it to the loaded XML.
 
 Opens **Add Task**, whose own commands are listed beneath this one.
 
-<sub>Source: `guiwins.py` line 1805</sub>
+<sub>Source: `guiwins.py` line 1806</sub>
 
 <a id="cmd-edit-profile-add-task-pick-a-task"></a>
 ##### Pick a Task
@@ -894,7 +981,7 @@ Opens **Add Task**, whose own commands are listed beneath this one.
 
 Pick a Task which will be called by this action.
 
-<sub>Source: `guiwins.py` line 554</sub>
+<sub>Source: `guiwins.py` line 555</sub>
 
 <a id="cmd-edit-profile-add-task-pick"></a>
 ##### Pick
@@ -906,7 +993,7 @@ Choose from the Applications named in the loaded configuration.
 
 Opens **App Picker**, whose own commands are listed beneath this one.
 
-<sub>Source: `guiwins.py` line 1065</sub>
+<sub>Source: `guiwins.py` line 1066</sub>
 
 <a id="cmd-edit-profile-add-task-pick-use"></a>
 ###### Use
@@ -916,7 +1003,7 @@ Opens **App Picker**, whose own commands are listed beneath this one.
 
 Uses what is entered or selected above, and closes the picker.
 
-<sub>Source: `guiwins.py` line 721</sub>
+<sub>Source: `guiwins.py` line 722</sub>
 
 <a id="cmd-edit-profile-add-task-pick-cancel"></a>
 ###### Cancel
@@ -926,7 +1013,7 @@ Uses what is entered or selected above, and closes the picker.
 
 Closes this dialog and keeps nothing it was holding.
 
-<sub>Source: `guiwins.py` line 829</sub>
+<sub>Source: `guiwins.py` line 830</sub>
 
 <a id="cmd-edit-profile-add-task-pick-use-selected"></a>
 ###### Use Selected
@@ -936,7 +1023,7 @@ Closes this dialog and keeps nothing it was holding.
 
 Uses what is selected in the list above, and closes the picker.
 
-<sub>Source: `guiwins.py` line 830</sub>
+<sub>Source: `guiwins.py` line 831</sub>
 
 <a id="cmd-edit-profile-add-task-pick-app-not-listed"></a>
 ###### App not listed?
@@ -948,7 +1035,7 @@ Fetch the full list of installed applications from your Android device. What is 
 
 Opens **Fetch Applications From Android Device**, whose own commands are listed beneath this one.
 
-<sub>Source: `guiwins.py` line 842</sub>
+<sub>Source: `guiwins.py` line 843</sub>
 
 <a id="cmd-edit-profile-add-task-pick-app-not-listed-cancel"></a>
 ###### Cancel
@@ -958,7 +1045,7 @@ Opens **Fetch Applications From Android Device**, whose own commands are listed 
 
 Closes this dialog and keeps nothing it was holding.
 
-<sub>Source: `guiwins.py` line 686</sub>
+<sub>Source: `guiwins.py` line 687</sub>
 
 <a id="cmd-edit-profile-add-task-cancel"></a>
 ##### Cancel
@@ -968,7 +1055,7 @@ Closes this dialog and keeps nothing it was holding.
 
 Closes this dialog and keeps nothing it was holding.
 
-<sub>Source: `guiwins.py` line 7364</sub>
+<sub>Source: `guiwins.py` line 7379</sub>
 
 <a id="cmd-edit-profile-add-task-ok"></a>
 ##### Ok
@@ -978,7 +1065,7 @@ Closes this dialog and keeps nothing it was holding.
 
 Keeps what this dialog holds and closes it. Nothing is written to a file: the change is kept in the loaded configuration, for a save to write out later.
 
-<sub>Source: `guiwins.py` line 7365</sub>
+<sub>Source: `guiwins.py` line 7380</sub>
 
 <a id="cmd-edit-profile-add-task-save-to-current-file"></a>
 ##### Save To Current File
@@ -988,7 +1075,7 @@ Keeps what this dialog holds and closes it. Nothing is written to a file: the ch
 
 Saves the entire backup -- every Project, Profile and Task in it, not just this one -- with the new Task added to it, the same way 'Ok' adds it. It is written to a new, timestamped copy of the file currently loaded: backup.xml becomes backup_20260728_143005.xml. The file you loaded is never written to, so it is left exactly as it was. The app then switches to the new copy, which becomes the current file for any further editing and saving; saving again replaces the timestamp rather than adding a second one. This writes to this computer only -- nothing is sent to your Android device.
 
-<sub>Source: `guiwins.py` line 7374</sub>
+<sub>Source: `guiwins.py` line 7389</sub>
 
 <a id="cmd-edit-profile-add-task-save-to-android"></a>
 ##### Save To Android
@@ -1000,7 +1087,7 @@ Write the object back to your Android device.
 
 Opens **Save To Android**, whose own commands are listed beneath this one.
 
-<sub>Source: `guiwins.py` line 7396</sub>
+<sub>Source: `guiwins.py` line 7411</sub>
 
 <a id="cmd-edit-profile-add-task-save-to-android-cancel"></a>
 ###### Cancel
@@ -1010,7 +1097,7 @@ Opens **Save To Android**, whose own commands are listed beneath this one.
 
 Closes this dialog and keeps nothing it was holding.
 
-<sub>Source: `guiwins.py` line 1633</sub>
+<sub>Source: `guiwins.py` line 1634</sub>
 
 <a id="cmd-edit-profile-add-task-save-to-android-save-as-file"></a>
 ###### Save As File
@@ -1024,7 +1111,7 @@ The IP Address and Port must match the Android device's Tasker server settings.
 
 No authorization prompt is needed for this.
 
-<sub>Source: `guiwins.py` line 1634</sub>
+<sub>Source: `guiwins.py` line 1635</sub>
 
 <a id="cmd-edit-profile-add-task-save-to-android-import-into-tasker"></a>
 ###### Import Into Tasker
@@ -1042,7 +1129,17 @@ The 'Http Server Example' Tasker Project must be installed and running, and Task
 
 The device will ask you to authorize MapTasker the first time.
 
-<sub>Source: `guiwins.py` line 1657</sub>
+<sub>Source: `guiwins.py` line 1658</sub>
+
+<a id="cmd-edit-profile-add-task-export-task"></a>
+##### Export Task
+
+**Path:** Main Window &gt; Edit Profile &gt; Add Task &gt; Export Task  
+**Kind:** Command
+
+Exports the Task as XML to a file on your computer.
+
+<sub>Source: `guiwins.py` line 7420</sub>
 
 <a id="cmd-edit-profile-cancel"></a>
 #### Cancel
@@ -1052,7 +1149,7 @@ The device will ask you to authorize MapTasker the first time.
 
 Closes this dialog and keeps nothing it was holding.
 
-<sub>Source: `guiwins.py` line 2181</sub>
+<sub>Source: `guiwins.py` line 2182</sub>
 
 <a id="cmd-edit-profile-delete-profile"></a>
 #### Delete Profile
@@ -1064,7 +1161,7 @@ Deletes only this Profile. Its Entry/Exit Tasks are kept -- a Task is owned by t
 
 Opens **Delete Profile**, whose own commands are listed beneath this one.
 
-<sub>Source: `guiwins.py` line 2182</sub>
+<sub>Source: `guiwins.py` line 2183</sub>
 
 <a id="cmd-edit-profile-delete-profile-cancel"></a>
 ##### Cancel
@@ -1074,7 +1171,7 @@ Opens **Delete Profile**, whose own commands are listed beneath this one.
 
 Closes this dialog and keeps nothing it was holding.
 
-<sub>Source: `guiwins.py` line 6943</sub>
+<sub>Source: `guiwins.py` line 6951</sub>
 
 <a id="cmd-edit-profile-rename"></a>
 #### Rename
@@ -1086,7 +1183,7 @@ Prompts for a new name and applies just that to the loaded backup, right now. Ev
 
 Opens **Rename**, whose own commands are listed beneath this one.
 
-<sub>Source: `guiwins.py` line 2193</sub>
+<sub>Source: `guiwins.py` line 2194</sub>
 
 <a id="cmd-edit-profile-rename-cancel"></a>
 ##### Cancel
@@ -1096,7 +1193,7 @@ Opens **Rename**, whose own commands are listed beneath this one.
 
 Closes this dialog and keeps nothing it was holding.
 
-<sub>Source: `guiwins.py` line 6909</sub>
+<sub>Source: `guiwins.py` line 6917</sub>
 
 <a id="cmd-edit-profile-rename-rename"></a>
 ##### Rename
@@ -1106,7 +1203,7 @@ Closes this dialog and keeps nothing it was holding.
 
 Give the object being edited a new name.
 
-<sub>Source: `guiwins.py` line 6910</sub>
+<sub>Source: `guiwins.py` line 6918</sub>
 
 <a id="cmd-edit-profile-ok"></a>
 #### Ok
@@ -1116,7 +1213,7 @@ Give the object being edited a new name.
 
 Keeps what this dialog holds and closes it. Nothing is written to a file: the change is kept in the loaded configuration, for a save to write out later.
 
-<sub>Source: `guiwins.py` line 2205</sub>
+<sub>Source: `guiwins.py` line 2206</sub>
 
 <a id="cmd-edit-profile-save-to-current-file"></a>
 #### Save To Current File
@@ -1126,7 +1223,7 @@ Keeps what this dialog holds and closes it. Nothing is written to a file: the ch
 
 Saves the entire backup -- every Project, Profile and Task in it, not just this Profile -- with this dialog's edits applied, the same ones 'Ok' would keep. It is written to a new, timestamped copy of the file currently loaded: backup.xml becomes backup_20260728_143005.xml. The file you loaded is never written to, so it is left exactly as it was. The app then switches to the new copy, which becomes the current file for any further editing and saving; saving again replaces the timestamp rather than adding a second one. This writes to this computer only -- nothing is sent to your Android device.
 
-<sub>Source: `guiwins.py` line 2209</sub>
+<sub>Source: `guiwins.py` line 2210</sub>
 
 <a id="cmd-edit-profile-save-to-android"></a>
 #### Save To Android
@@ -1142,7 +1239,7 @@ The Android device must be on the same network, and the IP Address and Port must
 
 Opens **Save Profile To Android**, whose own commands are listed beneath this one.
 
-<sub>Source: `guiwins.py` line 2230</sub>
+<sub>Source: `guiwins.py` line 2231</sub>
 
 <a id="cmd-edit-profile-save-to-android-cancel"></a>
 ##### Cancel
@@ -1152,7 +1249,7 @@ Opens **Save Profile To Android**, whose own commands are listed beneath this on
 
 Closes this dialog and keeps nothing it was holding.
 
-<sub>Source: `guiwins.py` line 2285</sub>
+<sub>Source: `guiwins.py` line 2286</sub>
 
 <a id="cmd-edit-profile-save-to-android-save-as-file"></a>
 ##### Save As File
@@ -1166,7 +1263,7 @@ The IP Address and Port must match the Android device's Tasker server settings.
 
 No authorization prompt is needed for this.
 
-<sub>Source: `guiwins.py` line 2286</sub>
+<sub>Source: `guiwins.py` line 2287</sub>
 
 <a id="cmd-edit-profile-save-to-android-import-into-tasker"></a>
 ##### Import Into Tasker
@@ -1182,7 +1279,7 @@ The 'Http Server Example' Tasker Project must be installed and running, and Task
 
 The device will ask you to authorize MapTasker the first time.
 
-<sub>Source: `guiwins.py` line 2310</sub>
+<sub>Source: `guiwins.py` line 2311</sub>
 
 <a id="cmd-edit-profile-export-profile"></a>
 #### Export Profile
@@ -1192,7 +1289,7 @@ The device will ask you to authorize MapTasker the first time.
 
 Saves this Profile as a standalone .prf.xml file on this computer.
 
-<sub>Source: `guiwins.py` line 2249</sub>
+<sub>Source: `guiwins.py` line 2250</sub>
 
 <a id="cmd-add-profile"></a>
 ### Add Profile
@@ -1204,7 +1301,7 @@ Create a new object and add it to the loaded XML.
 
 Opens **Add Profile**, whose own commands are listed beneath this one.
 
-<sub>Source: `guiwins.py` line 12300</sub>
+<sub>Source: `guiwins.py` line 12358</sub>
 
 <a id="cmd-add-profile-pick"></a>
 #### Pick
@@ -1216,7 +1313,7 @@ Fill all three fields in from the loaded configuration.
 
 Opens **App Entry Picker**, whose own commands are listed beneath this one.
 
-<sub>Source: `guiwins.py` line 943</sub>
+<sub>Source: `guiwins.py` line 944</sub>
 
 <a id="cmd-add-profile-pick-use"></a>
 ##### Use
@@ -1226,7 +1323,7 @@ Opens **App Entry Picker**, whose own commands are listed beneath this one.
 
 Uses what is entered or selected above, and closes the picker.
 
-<sub>Source: `guiwins.py` line 721</sub>
+<sub>Source: `guiwins.py` line 722</sub>
 
 <a id="cmd-add-profile-pick-app-not-listed"></a>
 ##### App not listed?
@@ -1238,7 +1335,7 @@ Fetch the full list of installed applications from your Android device. What is 
 
 Opens **Fetch Applications From Android Device**, whose own commands are listed beneath this one.
 
-<sub>Source: `guiwins.py` line 842</sub>
+<sub>Source: `guiwins.py` line 843</sub>
 
 <a id="cmd-add-profile-pick-app-not-listed-cancel"></a>
 ###### Cancel
@@ -1248,7 +1345,7 @@ Opens **Fetch Applications From Android Device**, whose own commands are listed 
 
 Closes this dialog and keeps nothing it was holding.
 
-<sub>Source: `guiwins.py` line 686</sub>
+<sub>Source: `guiwins.py` line 687</sub>
 
 <a id="cmd-add-profile-pick-cancel"></a>
 ##### Cancel
@@ -1258,7 +1355,7 @@ Closes this dialog and keeps nothing it was holding.
 
 Closes this dialog and keeps nothing it was holding.
 
-<sub>Source: `guiwins.py` line 916</sub>
+<sub>Source: `guiwins.py` line 917</sub>
 
 <a id="cmd-add-profile-add-task"></a>
 #### Add Task
@@ -1270,7 +1367,7 @@ Create a new object and add it to the loaded XML.
 
 Opens **Add Task**, whose own commands are listed beneath this one.
 
-<sub>Source: `guiwins.py` line 1805</sub>
+<sub>Source: `guiwins.py` line 1806</sub>
 
 <a id="cmd-add-profile-add-task-pick-a-task"></a>
 ##### Pick a Task
@@ -1280,7 +1377,7 @@ Opens **Add Task**, whose own commands are listed beneath this one.
 
 Pick a Task which will be called by this action.
 
-<sub>Source: `guiwins.py` line 554</sub>
+<sub>Source: `guiwins.py` line 555</sub>
 
 <a id="cmd-add-profile-add-task-pick"></a>
 ##### Pick
@@ -1292,7 +1389,7 @@ Choose from the Applications named in the loaded configuration.
 
 Opens **App Picker**, whose own commands are listed beneath this one.
 
-<sub>Source: `guiwins.py` line 1065</sub>
+<sub>Source: `guiwins.py` line 1066</sub>
 
 <a id="cmd-add-profile-add-task-pick-use"></a>
 ###### Use
@@ -1302,7 +1399,7 @@ Opens **App Picker**, whose own commands are listed beneath this one.
 
 Uses what is entered or selected above, and closes the picker.
 
-<sub>Source: `guiwins.py` line 721</sub>
+<sub>Source: `guiwins.py` line 722</sub>
 
 <a id="cmd-add-profile-add-task-pick-cancel"></a>
 ###### Cancel
@@ -1312,7 +1409,7 @@ Uses what is entered or selected above, and closes the picker.
 
 Closes this dialog and keeps nothing it was holding.
 
-<sub>Source: `guiwins.py` line 829</sub>
+<sub>Source: `guiwins.py` line 830</sub>
 
 <a id="cmd-add-profile-add-task-pick-use-selected"></a>
 ###### Use Selected
@@ -1322,7 +1419,7 @@ Closes this dialog and keeps nothing it was holding.
 
 Uses what is selected in the list above, and closes the picker.
 
-<sub>Source: `guiwins.py` line 830</sub>
+<sub>Source: `guiwins.py` line 831</sub>
 
 <a id="cmd-add-profile-add-task-pick-app-not-listed"></a>
 ###### App not listed?
@@ -1334,7 +1431,7 @@ Fetch the full list of installed applications from your Android device. What is 
 
 Opens **Fetch Applications From Android Device**, whose own commands are listed beneath this one.
 
-<sub>Source: `guiwins.py` line 842</sub>
+<sub>Source: `guiwins.py` line 843</sub>
 
 <a id="cmd-add-profile-add-task-pick-app-not-listed-cancel"></a>
 ###### Cancel
@@ -1344,7 +1441,7 @@ Opens **Fetch Applications From Android Device**, whose own commands are listed 
 
 Closes this dialog and keeps nothing it was holding.
 
-<sub>Source: `guiwins.py` line 686</sub>
+<sub>Source: `guiwins.py` line 687</sub>
 
 <a id="cmd-add-profile-add-task-cancel"></a>
 ##### Cancel
@@ -1354,7 +1451,7 @@ Closes this dialog and keeps nothing it was holding.
 
 Closes this dialog and keeps nothing it was holding.
 
-<sub>Source: `guiwins.py` line 7364</sub>
+<sub>Source: `guiwins.py` line 7379</sub>
 
 <a id="cmd-add-profile-add-task-ok"></a>
 ##### Ok
@@ -1364,7 +1461,7 @@ Closes this dialog and keeps nothing it was holding.
 
 Keeps what this dialog holds and closes it. Nothing is written to a file: the change is kept in the loaded configuration, for a save to write out later.
 
-<sub>Source: `guiwins.py` line 7365</sub>
+<sub>Source: `guiwins.py` line 7380</sub>
 
 <a id="cmd-add-profile-add-task-save-to-current-file"></a>
 ##### Save To Current File
@@ -1374,7 +1471,7 @@ Keeps what this dialog holds and closes it. Nothing is written to a file: the ch
 
 Saves the entire backup -- every Project, Profile and Task in it, not just this one -- with the new Task added to it, the same way 'Ok' adds it. It is written to a new, timestamped copy of the file currently loaded: backup.xml becomes backup_20260728_143005.xml. The file you loaded is never written to, so it is left exactly as it was. The app then switches to the new copy, which becomes the current file for any further editing and saving; saving again replaces the timestamp rather than adding a second one. This writes to this computer only -- nothing is sent to your Android device.
 
-<sub>Source: `guiwins.py` line 7374</sub>
+<sub>Source: `guiwins.py` line 7389</sub>
 
 <a id="cmd-add-profile-add-task-save-to-android"></a>
 ##### Save To Android
@@ -1386,7 +1483,7 @@ Write the object back to your Android device.
 
 Opens **Save To Android**, whose own commands are listed beneath this one.
 
-<sub>Source: `guiwins.py` line 7396</sub>
+<sub>Source: `guiwins.py` line 7411</sub>
 
 <a id="cmd-add-profile-add-task-save-to-android-cancel"></a>
 ###### Cancel
@@ -1396,7 +1493,7 @@ Opens **Save To Android**, whose own commands are listed beneath this one.
 
 Closes this dialog and keeps nothing it was holding.
 
-<sub>Source: `guiwins.py` line 1633</sub>
+<sub>Source: `guiwins.py` line 1634</sub>
 
 <a id="cmd-add-profile-add-task-save-to-android-save-as-file"></a>
 ###### Save As File
@@ -1410,7 +1507,7 @@ The IP Address and Port must match the Android device's Tasker server settings.
 
 No authorization prompt is needed for this.
 
-<sub>Source: `guiwins.py` line 1634</sub>
+<sub>Source: `guiwins.py` line 1635</sub>
 
 <a id="cmd-add-profile-add-task-save-to-android-import-into-tasker"></a>
 ###### Import Into Tasker
@@ -1428,7 +1525,17 @@ The 'Http Server Example' Tasker Project must be installed and running, and Task
 
 The device will ask you to authorize MapTasker the first time.
 
-<sub>Source: `guiwins.py` line 1657</sub>
+<sub>Source: `guiwins.py` line 1658</sub>
+
+<a id="cmd-add-profile-add-task-export-task"></a>
+##### Export Task
+
+**Path:** Main Window &gt; Add Profile &gt; Add Task &gt; Export Task  
+**Kind:** Command
+
+Exports the Task as XML to a file on your computer.
+
+<sub>Source: `guiwins.py` line 7420</sub>
 
 <a id="cmd-add-profile-cancel"></a>
 #### Cancel
@@ -1438,7 +1545,7 @@ The device will ask you to authorize MapTasker the first time.
 
 Closes this dialog and keeps nothing it was holding.
 
-<sub>Source: `guiwins.py` line 7092</sub>
+<sub>Source: `guiwins.py` line 7100</sub>
 
 <a id="cmd-add-profile-ok"></a>
 #### Ok
@@ -1448,7 +1555,7 @@ Closes this dialog and keeps nothing it was holding.
 
 Keeps what this dialog holds and closes it. Nothing is written to a file: the change is kept in the loaded configuration, for a save to write out later.
 
-<sub>Source: `guiwins.py` line 7093</sub>
+<sub>Source: `guiwins.py` line 7101</sub>
 
 <a id="cmd-add-profile-save-to-current-file"></a>
 #### Save To Current File
@@ -1458,7 +1565,7 @@ Keeps what this dialog holds and closes it. Nothing is written to a file: the ch
 
 Saves the entire backup -- every Project, Profile and Task in it, not just this one -- with the new Profile added to its Project, the same way 'Ok' adds it. It is written to a new, timestamped copy of the file currently loaded: backup.xml becomes backup_20260728_143005.xml. The file you loaded is never written to, so it is left exactly as it was. The app then switches to the new copy, which becomes the current file for any further editing and saving; saving again replaces the timestamp rather than adding a second one. This writes to this computer only -- nothing is sent to your Android device.
 
-<sub>Source: `guiwins.py` line 7097</sub>
+<sub>Source: `guiwins.py` line 7105</sub>
 
 <a id="cmd-add-profile-save-to-android"></a>
 #### Save To Android
@@ -1474,7 +1581,7 @@ The Android device must be on the same network, and the IP Address and Port must
 
 Opens **Save Profile To Android**, whose own commands are listed beneath this one.
 
-<sub>Source: `guiwins.py` line 7118</sub>
+<sub>Source: `guiwins.py` line 7126</sub>
 
 <a id="cmd-add-profile-save-to-android-cancel"></a>
 ##### Cancel
@@ -1484,7 +1591,7 @@ Opens **Save Profile To Android**, whose own commands are listed beneath this on
 
 Closes this dialog and keeps nothing it was holding.
 
-<sub>Source: `guiwins.py` line 2285</sub>
+<sub>Source: `guiwins.py` line 2286</sub>
 
 <a id="cmd-add-profile-save-to-android-save-as-file"></a>
 ##### Save As File
@@ -1498,7 +1605,7 @@ The IP Address and Port must match the Android device's Tasker server settings.
 
 No authorization prompt is needed for this.
 
-<sub>Source: `guiwins.py` line 2286</sub>
+<sub>Source: `guiwins.py` line 2287</sub>
 
 <a id="cmd-add-profile-save-to-android-import-into-tasker"></a>
 ##### Import Into Tasker
@@ -1514,7 +1621,19 @@ The 'Http Server Example' Tasker Project must be installed and running, and Task
 
 The device will ask you to authorize MapTasker the first time.
 
-<sub>Source: `guiwins.py` line 2310</sub>
+<sub>Source: `guiwins.py` line 2311</sub>
+
+<a id="cmd-add-profile-export-profile"></a>
+#### Export Profile
+
+**Path:** Main Window &gt; Add Profile &gt; Export Profile  
+**Kind:** Command
+
+Saves this Profile, with all of its conditions and linked Tasks, as one standalone .prf.xml file -- the same format Tasker's own Profile export produces.
+
+Tasks the Profile runs are not included; they belong to their own Project.
+
+<sub>Source: `guiwins.py` line 7145</sub>
 
 <a id="cmd-edit-task"></a>
 ### Edit Task
@@ -1526,7 +1645,7 @@ Modify the object currently selected in the pulldowns above.
 
 Opens **Edit Task**, whose own commands are listed beneath this one.
 
-<sub>Source: `guiwins.py` line 12310</sub>
+<sub>Source: `guiwins.py` line 12368</sub>
 
 <a id="cmd-edit-task-pick-a-task"></a>
 #### Pick a Task
@@ -1536,7 +1655,7 @@ Opens **Edit Task**, whose own commands are listed beneath this one.
 
 Pick a Task which will be called by this action.
 
-<sub>Source: `guiwins.py` line 554</sub>
+<sub>Source: `guiwins.py` line 555</sub>
 
 <a id="cmd-edit-task-pick"></a>
 #### Pick
@@ -1548,7 +1667,7 @@ Choose from the Applications named in the loaded configuration.
 
 Opens **App Picker**, whose own commands are listed beneath this one.
 
-<sub>Source: `guiwins.py` line 1065</sub>
+<sub>Source: `guiwins.py` line 1066</sub>
 
 <a id="cmd-edit-task-pick-use"></a>
 ##### Use
@@ -1558,7 +1677,7 @@ Opens **App Picker**, whose own commands are listed beneath this one.
 
 Uses what is entered or selected above, and closes the picker.
 
-<sub>Source: `guiwins.py` line 721</sub>
+<sub>Source: `guiwins.py` line 722</sub>
 
 <a id="cmd-edit-task-pick-cancel"></a>
 ##### Cancel
@@ -1568,7 +1687,7 @@ Uses what is entered or selected above, and closes the picker.
 
 Closes this dialog and keeps nothing it was holding.
 
-<sub>Source: `guiwins.py` line 829</sub>
+<sub>Source: `guiwins.py` line 830</sub>
 
 <a id="cmd-edit-task-pick-use-selected"></a>
 ##### Use Selected
@@ -1578,7 +1697,7 @@ Closes this dialog and keeps nothing it was holding.
 
 Uses what is selected in the list above, and closes the picker.
 
-<sub>Source: `guiwins.py` line 830</sub>
+<sub>Source: `guiwins.py` line 831</sub>
 
 <a id="cmd-edit-task-pick-app-not-listed"></a>
 ##### App not listed?
@@ -1590,7 +1709,7 @@ Fetch the full list of installed applications from your Android device. What is 
 
 Opens **Fetch Applications From Android Device**, whose own commands are listed beneath this one.
 
-<sub>Source: `guiwins.py` line 842</sub>
+<sub>Source: `guiwins.py` line 843</sub>
 
 <a id="cmd-edit-task-pick-app-not-listed-cancel"></a>
 ###### Cancel
@@ -1600,7 +1719,7 @@ Opens **Fetch Applications From Android Device**, whose own commands are listed 
 
 Closes this dialog and keeps nothing it was holding.
 
-<sub>Source: `guiwins.py` line 686</sub>
+<sub>Source: `guiwins.py` line 687</sub>
 
 <a id="cmd-edit-task-delete"></a>
 #### Delete
@@ -1610,7 +1729,7 @@ Closes this dialog and keeps nothing it was holding.
 
 Remove the object being edited from the loaded XML.
 
-<sub>Source: `guiwins.py` line 1434</sub>
+<sub>Source: `guiwins.py` line 1435</sub>
 
 <a id="cmd-edit-task-cancel"></a>
 #### Cancel
@@ -1620,7 +1739,7 @@ Remove the object being edited from the loaded XML.
 
 Closes this dialog and keeps nothing it was holding.
 
-<sub>Source: `guiwins.py` line 1516</sub>
+<sub>Source: `guiwins.py` line 1517</sub>
 
 <a id="cmd-edit-task-delete-task"></a>
 #### Delete Task
@@ -1632,7 +1751,7 @@ Deletes this Task and every reference to it: it is removed from the Tasks of eve
 
 Opens **Delete Task**, whose own commands are listed beneath this one.
 
-<sub>Source: `guiwins.py` line 1517</sub>
+<sub>Source: `guiwins.py` line 1518</sub>
 
 <a id="cmd-edit-task-delete-task-cancel"></a>
 ##### Cancel
@@ -1642,7 +1761,7 @@ Opens **Delete Task**, whose own commands are listed beneath this one.
 
 Closes this dialog and keeps nothing it was holding.
 
-<sub>Source: `guiwins.py` line 6980</sub>
+<sub>Source: `guiwins.py` line 6988</sub>
 
 <a id="cmd-edit-task-rename"></a>
 #### Rename
@@ -1654,7 +1773,7 @@ Prompts for a new name and applies just that to the loaded backup, right now. Ev
 
 Opens **Rename**, whose own commands are listed beneath this one.
 
-<sub>Source: `guiwins.py` line 1529</sub>
+<sub>Source: `guiwins.py` line 1530</sub>
 
 <a id="cmd-edit-task-rename-cancel"></a>
 ##### Cancel
@@ -1664,7 +1783,7 @@ Opens **Rename**, whose own commands are listed beneath this one.
 
 Closes this dialog and keeps nothing it was holding.
 
-<sub>Source: `guiwins.py` line 6909</sub>
+<sub>Source: `guiwins.py` line 6917</sub>
 
 <a id="cmd-edit-task-rename-rename"></a>
 ##### Rename
@@ -1674,7 +1793,7 @@ Closes this dialog and keeps nothing it was holding.
 
 Give the object being edited a new name.
 
-<sub>Source: `guiwins.py` line 6910</sub>
+<sub>Source: `guiwins.py` line 6918</sub>
 
 <a id="cmd-edit-task-ok"></a>
 #### Ok
@@ -1684,7 +1803,7 @@ Give the object being edited a new name.
 
 Keeps what this dialog holds and closes it. Nothing is written to a file: the change is kept in the loaded configuration, for a save to write out later.
 
-<sub>Source: `guiwins.py` line 1541</sub>
+<sub>Source: `guiwins.py` line 1542</sub>
 
 <a id="cmd-edit-task-save-to-current-file"></a>
 #### Save To Current File
@@ -1694,7 +1813,7 @@ Keeps what this dialog holds and closes it. Nothing is written to a file: the ch
 
 Saves the entire backup -- every Project, Profile and Task in it, not just this Task -- with this dialog's edits applied, the same ones 'Ok' would keep. It is written to a new, timestamped copy of the file currently loaded: backup.xml becomes backup_20260728_143005.xml. The file you loaded is never written to, so it is left exactly as it was. The app then switches to the new copy, which becomes the current file for any further editing and saving; saving again replaces the timestamp rather than adding a second one. This writes to this computer only -- nothing is sent to your Android device.
 
-<sub>Source: `guiwins.py` line 1545</sub>
+<sub>Source: `guiwins.py` line 1546</sub>
 
 <a id="cmd-edit-task-save-to-android"></a>
 #### Save To Android
@@ -1712,7 +1831,7 @@ The file write needs no authorization prompt; the import asks for one, and you m
 
 Opens **Save To Android**, whose own commands are listed beneath this one.
 
-<sub>Source: `guiwins.py` line 1566</sub>
+<sub>Source: `guiwins.py` line 1567</sub>
 
 <a id="cmd-edit-task-save-to-android-cancel"></a>
 ##### Cancel
@@ -1722,7 +1841,7 @@ Opens **Save To Android**, whose own commands are listed beneath this one.
 
 Closes this dialog and keeps nothing it was holding.
 
-<sub>Source: `guiwins.py` line 1633</sub>
+<sub>Source: `guiwins.py` line 1634</sub>
 
 <a id="cmd-edit-task-save-to-android-save-as-file"></a>
 ##### Save As File
@@ -1736,7 +1855,7 @@ The IP Address and Port must match the Android device's Tasker server settings.
 
 No authorization prompt is needed for this.
 
-<sub>Source: `guiwins.py` line 1634</sub>
+<sub>Source: `guiwins.py` line 1635</sub>
 
 <a id="cmd-edit-task-save-to-android-import-into-tasker"></a>
 ##### Import Into Tasker
@@ -1754,7 +1873,7 @@ The 'Http Server Example' Tasker Project must be installed and running, and Task
 
 The device will ask you to authorize MapTasker the first time.
 
-<sub>Source: `guiwins.py` line 1657</sub>
+<sub>Source: `guiwins.py` line 1658</sub>
 
 <a id="cmd-edit-task-export-task"></a>
 #### Export Task
@@ -1764,7 +1883,7 @@ The device will ask you to authorize MapTasker the first time.
 
 This will save the Task directly to your current drive.
 
-<sub>Source: `guiwins.py` line 1589</sub>
+<sub>Source: `guiwins.py` line 1590</sub>
 
 <a id="cmd-add-task"></a>
 ### Add Task
@@ -1776,7 +1895,7 @@ Create a new object and add it to the loaded XML.
 
 Opens **Add Task**, whose own commands are listed beneath this one.
 
-<sub>Source: `guiwins.py` line 12319</sub>
+<sub>Source: `guiwins.py` line 12377</sub>
 
 <a id="cmd-add-task-pick-a-task"></a>
 #### Pick a Task
@@ -1786,7 +1905,7 @@ Opens **Add Task**, whose own commands are listed beneath this one.
 
 Pick a Task which will be called by this action.
 
-<sub>Source: `guiwins.py` line 554</sub>
+<sub>Source: `guiwins.py` line 555</sub>
 
 <a id="cmd-add-task-pick"></a>
 #### Pick
@@ -1798,7 +1917,7 @@ Choose from the Applications named in the loaded configuration.
 
 Opens **App Picker**, whose own commands are listed beneath this one.
 
-<sub>Source: `guiwins.py` line 1065</sub>
+<sub>Source: `guiwins.py` line 1066</sub>
 
 <a id="cmd-add-task-pick-use"></a>
 ##### Use
@@ -1808,7 +1927,7 @@ Opens **App Picker**, whose own commands are listed beneath this one.
 
 Uses what is entered or selected above, and closes the picker.
 
-<sub>Source: `guiwins.py` line 721</sub>
+<sub>Source: `guiwins.py` line 722</sub>
 
 <a id="cmd-add-task-pick-cancel"></a>
 ##### Cancel
@@ -1818,7 +1937,7 @@ Uses what is entered or selected above, and closes the picker.
 
 Closes this dialog and keeps nothing it was holding.
 
-<sub>Source: `guiwins.py` line 829</sub>
+<sub>Source: `guiwins.py` line 830</sub>
 
 <a id="cmd-add-task-pick-use-selected"></a>
 ##### Use Selected
@@ -1828,7 +1947,7 @@ Closes this dialog and keeps nothing it was holding.
 
 Uses what is selected in the list above, and closes the picker.
 
-<sub>Source: `guiwins.py` line 830</sub>
+<sub>Source: `guiwins.py` line 831</sub>
 
 <a id="cmd-add-task-pick-app-not-listed"></a>
 ##### App not listed?
@@ -1840,7 +1959,7 @@ Fetch the full list of installed applications from your Android device. What is 
 
 Opens **Fetch Applications From Android Device**, whose own commands are listed beneath this one.
 
-<sub>Source: `guiwins.py` line 842</sub>
+<sub>Source: `guiwins.py` line 843</sub>
 
 <a id="cmd-add-task-pick-app-not-listed-cancel"></a>
 ###### Cancel
@@ -1850,7 +1969,7 @@ Opens **Fetch Applications From Android Device**, whose own commands are listed 
 
 Closes this dialog and keeps nothing it was holding.
 
-<sub>Source: `guiwins.py` line 686</sub>
+<sub>Source: `guiwins.py` line 687</sub>
 
 <a id="cmd-add-task-cancel"></a>
 #### Cancel
@@ -1860,7 +1979,7 @@ Closes this dialog and keeps nothing it was holding.
 
 Closes this dialog and keeps nothing it was holding.
 
-<sub>Source: `guiwins.py` line 7364</sub>
+<sub>Source: `guiwins.py` line 7379</sub>
 
 <a id="cmd-add-task-ok"></a>
 #### Ok
@@ -1870,7 +1989,7 @@ Closes this dialog and keeps nothing it was holding.
 
 Keeps what this dialog holds and closes it. Nothing is written to a file: the change is kept in the loaded configuration, for a save to write out later.
 
-<sub>Source: `guiwins.py` line 7365</sub>
+<sub>Source: `guiwins.py` line 7380</sub>
 
 <a id="cmd-add-task-save-to-current-file"></a>
 #### Save To Current File
@@ -1880,7 +1999,7 @@ Keeps what this dialog holds and closes it. Nothing is written to a file: the ch
 
 Saves the entire backup -- every Project, Profile and Task in it, not just this one -- with the new Task added to it, the same way 'Ok' adds it. It is written to a new, timestamped copy of the file currently loaded: backup.xml becomes backup_20260728_143005.xml. The file you loaded is never written to, so it is left exactly as it was. The app then switches to the new copy, which becomes the current file for any further editing and saving; saving again replaces the timestamp rather than adding a second one. This writes to this computer only -- nothing is sent to your Android device.
 
-<sub>Source: `guiwins.py` line 7374</sub>
+<sub>Source: `guiwins.py` line 7389</sub>
 
 <a id="cmd-add-task-save-to-android"></a>
 #### Save To Android
@@ -1892,7 +2011,7 @@ Write the object back to your Android device.
 
 Opens **Save To Android**, whose own commands are listed beneath this one.
 
-<sub>Source: `guiwins.py` line 7396</sub>
+<sub>Source: `guiwins.py` line 7411</sub>
 
 <a id="cmd-add-task-save-to-android-cancel"></a>
 ##### Cancel
@@ -1902,7 +2021,7 @@ Opens **Save To Android**, whose own commands are listed beneath this one.
 
 Closes this dialog and keeps nothing it was holding.
 
-<sub>Source: `guiwins.py` line 1633</sub>
+<sub>Source: `guiwins.py` line 1634</sub>
 
 <a id="cmd-add-task-save-to-android-save-as-file"></a>
 ##### Save As File
@@ -1916,7 +2035,7 @@ The IP Address and Port must match the Android device's Tasker server settings.
 
 No authorization prompt is needed for this.
 
-<sub>Source: `guiwins.py` line 1634</sub>
+<sub>Source: `guiwins.py` line 1635</sub>
 
 <a id="cmd-add-task-save-to-android-import-into-tasker"></a>
 ##### Import Into Tasker
@@ -1934,7 +2053,17 @@ The 'Http Server Example' Tasker Project must be installed and running, and Task
 
 The device will ask you to authorize MapTasker the first time.
 
-<sub>Source: `guiwins.py` line 1657</sub>
+<sub>Source: `guiwins.py` line 1658</sub>
+
+<a id="cmd-add-task-export-task"></a>
+#### Export Task
+
+**Path:** Main Window &gt; Add Task &gt; Export Task  
+**Kind:** Command
+
+Exports the Task as XML to a file on your computer.
+
+<sub>Source: `guiwins.py` line 7420</sub>
 
 <a id="cmd-edit-scene"></a>
 ### Edit Scene
@@ -1946,7 +2075,7 @@ Modify the object currently selected in the pulldowns above.
 
 Opens **Edit Scene**, whose own commands are listed beneath this one.
 
-<sub>Source: `guiwins.py` line 12335</sub>
+<sub>Source: `guiwins.py` line 12393</sub>
 
 <a id="cmd-edit-scene-picker"></a>
 #### Picker
@@ -1958,7 +2087,7 @@ Pick from the Scene's environment and global variables.
 
 Opens **Variable / Show When Picker**, whose own commands are listed beneath this one.
 
-<sub>Source: `guiwins.py` line 3147</sub>
+<sub>Source: `guiwins.py` line 3148</sub>
 
 <a id="cmd-edit-scene-picker-close"></a>
 ##### Close
@@ -1968,7 +2097,7 @@ Opens **Variable / Show When Picker**, whose own commands are listed beneath thi
 
 Closes this window without changing anything.
 
-<sub>Source: `guiwins.py` line 3105</sub>
+<sub>Source: `guiwins.py` line 3106</sub>
 
 <a id="cmd-edit-scene-palette"></a>
 #### Palette
@@ -1978,7 +2107,7 @@ Closes this window without changing anything.
 
 Pick one of Material's own colour roles.
 
-<sub>Source: `guiwins.py` line 3197</sub>
+<sub>Source: `guiwins.py` line 3198</sub>
 
 <a id="cmd-edit-scene-pick"></a>
 #### Pick
@@ -1990,7 +2119,7 @@ Pick a Material icon.
 
 Opens **Icon**, whose own commands are listed beneath this one.
 
-<sub>Source: `guiwins.py` line 3249</sub>
+<sub>Source: `guiwins.py` line 3250</sub>
 
 <a id="cmd-edit-scene-pick-cancel"></a>
 ##### Cancel
@@ -2000,7 +2129,7 @@ Opens **Icon**, whose own commands are listed beneath this one.
 
 Closes this dialog and keeps nothing it was holding.
 
-<sub>Source: `guiwins.py` line 3346</sub>
+<sub>Source: `guiwins.py` line 3347</sub>
 
 <a id="cmd-edit-scene-state"></a>
 #### State
@@ -2010,7 +2139,7 @@ Closes this dialog and keeps nothing it was holding.
 
 Dynamic and Select Variable are worked out when the Scene is shown.
 
-<sub>Source: `guiwins.py` line 3418</sub>
+<sub>Source: `guiwins.py` line 3419</sub>
 
 <a id="cmd-edit-scene-variable"></a>
 #### Variable
@@ -2022,7 +2151,7 @@ Pick from the Scene's environment and global variables.
 
 Opens **Variable / Show When Picker**, whose own commands are listed beneath this one.
 
-<sub>Source: `guiwins.py` line 3469</sub>
+<sub>Source: `guiwins.py` line 3470</sub>
 
 <a id="cmd-edit-scene-variable-close"></a>
 ##### Close
@@ -2032,7 +2161,7 @@ Opens **Variable / Show When Picker**, whose own commands are listed beneath thi
 
 Closes this window without changing anything.
 
-<sub>Source: `guiwins.py` line 3105</sub>
+<sub>Source: `guiwins.py` line 3106</sub>
 
 <a id="cmd-edit-scene-show-when"></a>
 #### Show When
@@ -2044,7 +2173,7 @@ Pick from the Scene's environment and global variables.
 
 Opens **Variable / Show When Picker**, whose own commands are listed beneath this one.
 
-<sub>Source: `guiwins.py` line 3769</sub>
+<sub>Source: `guiwins.py` line 3770</sub>
 
 <a id="cmd-edit-scene-show-when-close"></a>
 ##### Close
@@ -2054,7 +2183,7 @@ Opens **Variable / Show When Picker**, whose own commands are listed beneath thi
 
 Closes this window without changing anything.
 
-<sub>Source: `guiwins.py` line 3105</sub>
+<sub>Source: `guiwins.py` line 3106</sub>
 
 <a id="cmd-edit-scene-close"></a>
 #### Close
@@ -2064,7 +2193,7 @@ Closes this window without changing anything.
 
 Closes this window without changing anything.
 
-<sub>Source: `guiwins.py` line 3849</sub>
+<sub>Source: `guiwins.py` line 3850</sub>
 
 <a id="cmd-edit-scene-add"></a>
 #### Add
@@ -2076,7 +2205,7 @@ Adds inside the selected component if it can hold children, otherwise directly a
 
 Opens **Add Element**, whose own commands are listed beneath this one.
 
-<sub>Source: `guiwins.py` line 4065</sub>
+<sub>Source: `guiwins.py` line 4066</sub>
 
 <a id="cmd-edit-scene-add-cancel"></a>
 ##### Cancel
@@ -2086,7 +2215,7 @@ Opens **Add Element**, whose own commands are listed beneath this one.
 
 Closes this dialog and keeps nothing it was holding.
 
-<sub>Source: `guiwins.py` line 2756</sub>
+<sub>Source: `guiwins.py` line 2757</sub>
 
 <a id="cmd-edit-scene-undo"></a>
 #### Undo
@@ -2096,7 +2225,7 @@ Closes this dialog and keeps nothing it was holding.
 
 Back out the most recent Add/Edit/Delete/Rename change made to the loaded XML. This changes what is loaded, not any file.
 
-<sub>Source: `guiwins.py` line 4076</sub>
+<sub>Source: `guiwins.py` line 4077</sub>
 
 <a id="cmd-edit-scene-delete"></a>
 #### Delete
@@ -2106,7 +2235,7 @@ Back out the most recent Add/Edit/Delete/Rename change made to the loaded XML. T
 
 Remove the object being edited from the loaded XML.
 
-<sub>Source: `guiwins.py` line 4129</sub>
+<sub>Source: `guiwins.py` line 4130</sub>
 
 <a id="cmd-edit-scene-landscape"></a>
 #### Landscape
@@ -2116,7 +2245,7 @@ Remove the object being edited from the loaded XML.
 
 This Scene has no landscape layout of its own (its size is -1).
 
-<sub>Source: `guiwins.py` line 5807</sub>
+<sub>Source: `guiwins.py` line 5808</sub>
 
 <a id="cmd-edit-scene-snap"></a>
 #### Snap
@@ -2126,7 +2255,7 @@ This Scene has no landscape layout of its own (its size is -1).
 
 Round dragged positions and sizes to this many pixels.
 
-<sub>Source: `guiwins.py` line 5818</sub>
+<sub>Source: `guiwins.py` line 5819</sub>
 
 <a id="cmd-edit-scene-duplicate"></a>
 #### Duplicate
@@ -2136,7 +2265,7 @@ Round dragged positions and sizes to this many pixels.
 
 Make a copy of the selected Scene element.
 
-<sub>Source: `guiwins.py` line 5892</sub>
+<sub>Source: `guiwins.py` line 5893</sub>
 
 <a id="cmd-edit-scene-rename"></a>
 #### Rename
@@ -2148,7 +2277,7 @@ Tasks address this element by name (Element Text, Element Position, ... 18 actio
 
 Opens **Rename Legacy Element**, whose own commands are listed beneath this one.
 
-<sub>Source: `guiwins.py` line 6099</sub>
+<sub>Source: `guiwins.py` line 6100</sub>
 
 <a id="cmd-edit-scene-rename-cancel"></a>
 ##### Cancel
@@ -2158,7 +2287,7 @@ Opens **Rename Legacy Element**, whose own commands are listed beneath this one.
 
 Closes this dialog and keeps nothing it was holding.
 
-<sub>Source: `guiwins.py` line 2839</sub>
+<sub>Source: `guiwins.py` line 2840</sub>
 
 <a id="cmd-edit-scene-rename-rename"></a>
 ##### Rename
@@ -2168,7 +2297,7 @@ Closes this dialog and keeps nothing it was holding.
 
 Give the object being edited a new name.
 
-<sub>Source: `guiwins.py` line 2840</sub>
+<sub>Source: `guiwins.py` line 2841</sub>
 
 <a id="cmd-edit-scene-preview"></a>
 #### Preview
@@ -2184,7 +2313,7 @@ This dialog closes while the preview is up, with everything in it kept; the prev
 
 It is a representation, not Tasker's own renderer: %variables are named rather than resolved, Material colours come from the baseline palette rather than the device's theme, and images, video and web content are shown as placeholders.
 
-<sub>Source: `guiwins.py` line 6191</sub>
+<sub>Source: `guiwins.py` line 6192</sub>
 
 <a id="cmd-edit-scene-cancel"></a>
 #### Cancel
@@ -2196,7 +2325,7 @@ Closes without saving, and puts this Scene back exactly as it was when this dial
 
 A Rename is the one thing this cannot take back: it is applied to the loaded backup as it is confirmed, and closes this dialog with it.
 
-<sub>Source: `guiwins.py` line 6558</sub>
+<sub>Source: `guiwins.py` line 6566</sub>
 
 <a id="cmd-edit-scene-ok"></a>
 #### Ok
@@ -2206,7 +2335,7 @@ A Rename is the one thing this cannot take back: it is applied to the loaded bac
 
 Keeps what this dialog holds and closes it. Nothing is written to a file: the change is kept in the loaded configuration, for a save to write out later.
 
-<sub>Source: `guiwins.py` line 6587</sub>
+<sub>Source: `guiwins.py` line 6595</sub>
 
 <a id="cmd-edit-scene-save-to-current-file"></a>
 #### Save To Current File
@@ -2216,7 +2345,7 @@ Keeps what this dialog holds and closes it. Nothing is written to a file: the ch
 
 Saves the entire backup -- every Project, Profile, Task and Scene in it, not just this Scene -- including every edit made anywhere in this session. It is written to a new, timestamped copy of the file currently loaded: backup.xml becomes backup_20260728_143005.xml. The file you loaded is never written to, so it is left exactly as it was. The app then switches to the new copy, which becomes the current file for any further editing and saving; saving again replaces the timestamp rather than adding a second one. This writes to this computer only -- nothing is sent to your Android device.
 
-<sub>Source: `guiwins.py` line 6591</sub>
+<sub>Source: `guiwins.py` line 6599</sub>
 
 <a id="cmd-edit-scene-save-to-android"></a>
 #### Save To Android
@@ -2232,7 +2361,7 @@ The Android device must be on the same network, and the IP Address and Port must
 
 Opens **Save Scene To Android**, whose own commands are listed beneath this one.
 
-<sub>Source: `guiwins.py` line 6612</sub>
+<sub>Source: `guiwins.py` line 6620</sub>
 
 <a id="cmd-edit-scene-save-to-android-cancel"></a>
 ##### Cancel
@@ -2242,7 +2371,7 @@ Opens **Save Scene To Android**, whose own commands are listed beneath this one.
 
 Closes this dialog and keeps nothing it was holding.
 
-<sub>Source: `guiwins.py` line 6724</sub>
+<sub>Source: `guiwins.py` line 6732</sub>
 
 <a id="cmd-edit-scene-save-to-android-save-as-file"></a>
 ##### Save As File
@@ -2256,7 +2385,7 @@ The IP Address and Port must match the Android device's Tasker server settings.
 
 No authorization prompt is needed for this.
 
-<sub>Source: `guiwins.py` line 6725</sub>
+<sub>Source: `guiwins.py` line 6733</sub>
 
 <a id="cmd-edit-scene-save-to-android-import-into-tasker"></a>
 ##### Import Into Tasker
@@ -2274,7 +2403,7 @@ The 'Http Server Example' Tasker Project must be installed and running, and Task
 
 The device will ask you to authorize MapTasker the first time.
 
-<sub>Source: `guiwins.py` line 6746</sub>
+<sub>Source: `guiwins.py` line 6754</sub>
 
 <a id="cmd-edit-scene-export-scene"></a>
 #### Export Scene
@@ -2286,7 +2415,7 @@ Saves this Scene, with all of its elements, as one standalone .scn.xml file -- t
 
 Tasks the Scene's elements run are not included; they belong to their own Project.
 
-<sub>Source: `guiwins.py` line 6631</sub>
+<sub>Source: `guiwins.py` line 6639</sub>
 
 <a id="cmd-add-scene"></a>
 ### Add Scene
@@ -2298,7 +2427,277 @@ Create a new object and add it to the loaded XML.
 
 Opens **Add Scene Version**, whose own commands are listed beneath this one.
 
-<sub>Source: `guiwins.py` line 12344</sub>
+<sub>Source: `guiwins.py` line 12402</sub>
+
+<a id="cmd-add-scene-legacy-scene"></a>
+#### Legacy Scene
+
+**Path:** Main Window &gt; Add Scene &gt; Legacy Scene  
+**Kind:** Command
+
+A Legacy Scene has a pixel canvas and a list of UI elements. It is the original Scene format, and is what Tasker itself produces.
+
+Opens **Add Scene**, whose own commands are listed beneath this one.
+
+<sub>Source: `guiwins.py` line 6298</sub>
+
+<a id="cmd-add-scene-legacy-scene-picker"></a>
+##### Picker
+
+**Path:** Main Window &gt; Add Scene &gt; Legacy Scene &gt; Picker  
+**Kind:** Command
+
+Pick from the Scene's environment and global variables.
+
+Opens **Variable / Show When Picker**, whose own commands are listed beneath this one.
+
+<sub>Source: `guiwins.py` line 3148</sub>
+
+<a id="cmd-add-scene-legacy-scene-picker-close"></a>
+###### Close
+
+**Path:** Main Window &gt; Add Scene &gt; Legacy Scene &gt; Picker &gt; Close  
+**Kind:** Command
+
+Closes this window without changing anything.
+
+<sub>Source: `guiwins.py` line 3106</sub>
+
+<a id="cmd-add-scene-legacy-scene-palette"></a>
+##### Palette
+
+**Path:** Main Window &gt; Add Scene &gt; Legacy Scene &gt; Palette  
+**Kind:** Command
+
+Pick one of Material's own colour roles.
+
+<sub>Source: `guiwins.py` line 3198</sub>
+
+<a id="cmd-add-scene-legacy-scene-pick"></a>
+##### Pick
+
+**Path:** Main Window &gt; Add Scene &gt; Legacy Scene &gt; Pick  
+**Kind:** Command
+
+Pick a Material icon.
+
+Opens **Icon**, whose own commands are listed beneath this one.
+
+<sub>Source: `guiwins.py` line 3250</sub>
+
+<a id="cmd-add-scene-legacy-scene-pick-cancel"></a>
+###### Cancel
+
+**Path:** Main Window &gt; Add Scene &gt; Legacy Scene &gt; Pick &gt; Cancel  
+**Kind:** Command
+
+Closes this dialog and keeps nothing it was holding.
+
+<sub>Source: `guiwins.py` line 3347</sub>
+
+<a id="cmd-add-scene-legacy-scene-state"></a>
+##### State
+
+**Path:** Main Window &gt; Add Scene &gt; Legacy Scene &gt; State  
+**Kind:** Pulldown
+
+Dynamic and Select Variable are worked out when the Scene is shown.
+
+<sub>Source: `guiwins.py` line 3419</sub>
+
+<a id="cmd-add-scene-legacy-scene-variable"></a>
+##### Variable
+
+**Path:** Main Window &gt; Add Scene &gt; Legacy Scene &gt; Variable  
+**Kind:** Command
+
+Pick from the Scene's environment and global variables.
+
+Opens **Variable / Show When Picker**, whose own commands are listed beneath this one.
+
+<sub>Source: `guiwins.py` line 3470</sub>
+
+<a id="cmd-add-scene-legacy-scene-variable-close"></a>
+###### Close
+
+**Path:** Main Window &gt; Add Scene &gt; Legacy Scene &gt; Variable &gt; Close  
+**Kind:** Command
+
+Closes this window without changing anything.
+
+<sub>Source: `guiwins.py` line 3106</sub>
+
+<a id="cmd-add-scene-legacy-scene-show-when"></a>
+##### Show When
+
+**Path:** Main Window &gt; Add Scene &gt; Legacy Scene &gt; Show When  
+**Kind:** Command
+
+Pick from the Scene's environment and global variables.
+
+Opens **Variable / Show When Picker**, whose own commands are listed beneath this one.
+
+<sub>Source: `guiwins.py` line 3770</sub>
+
+<a id="cmd-add-scene-legacy-scene-show-when-close"></a>
+###### Close
+
+**Path:** Main Window &gt; Add Scene &gt; Legacy Scene &gt; Show When &gt; Close  
+**Kind:** Command
+
+Closes this window without changing anything.
+
+<sub>Source: `guiwins.py` line 3106</sub>
+
+<a id="cmd-add-scene-legacy-scene-close"></a>
+##### Close
+
+**Path:** Main Window &gt; Add Scene &gt; Legacy Scene &gt; Close  
+**Kind:** Command
+
+Closes this window without changing anything.
+
+<sub>Source: `guiwins.py` line 3850</sub>
+
+<a id="cmd-add-scene-legacy-scene-add"></a>
+##### Add
+
+**Path:** Main Window &gt; Add Scene &gt; Legacy Scene &gt; Add  
+**Kind:** Command
+
+Adds inside the selected component if it can hold children, otherwise directly after it.
+
+Opens **Add Element**, whose own commands are listed beneath this one.
+
+<sub>Source: `guiwins.py` line 4066</sub>
+
+<a id="cmd-add-scene-legacy-scene-add-cancel"></a>
+###### Cancel
+
+**Path:** Main Window &gt; Add Scene &gt; Legacy Scene &gt; Add &gt; Cancel  
+**Kind:** Command
+
+Closes this dialog and keeps nothing it was holding.
+
+<sub>Source: `guiwins.py` line 2757</sub>
+
+<a id="cmd-add-scene-legacy-scene-undo"></a>
+##### Undo
+
+**Path:** Main Window &gt; Add Scene &gt; Legacy Scene &gt; Undo  
+**Kind:** Command
+
+Back out the most recent Add/Edit/Delete/Rename change made to the loaded XML. This changes what is loaded, not any file.
+
+<sub>Source: `guiwins.py` line 4077</sub>
+
+<a id="cmd-add-scene-legacy-scene-delete"></a>
+##### Delete
+
+**Path:** Main Window &gt; Add Scene &gt; Legacy Scene &gt; Delete  
+**Kind:** Command
+
+Remove the object being edited from the loaded XML.
+
+<sub>Source: `guiwins.py` line 4130</sub>
+
+<a id="cmd-add-scene-legacy-scene-landscape"></a>
+##### Landscape
+
+**Path:** Main Window &gt; Add Scene &gt; Legacy Scene &gt; Landscape  
+**Kind:** Option
+
+This Scene has no landscape layout of its own (its size is -1).
+
+<sub>Source: `guiwins.py` line 5808</sub>
+
+<a id="cmd-add-scene-legacy-scene-snap"></a>
+##### Snap
+
+**Path:** Main Window &gt; Add Scene &gt; Legacy Scene &gt; Snap  
+**Kind:** Pulldown
+
+Round dragged positions and sizes to this many pixels.
+
+<sub>Source: `guiwins.py` line 5819</sub>
+
+<a id="cmd-add-scene-legacy-scene-duplicate"></a>
+##### Duplicate
+
+**Path:** Main Window &gt; Add Scene &gt; Legacy Scene &gt; Duplicate  
+**Kind:** Command
+
+Make a copy of the selected Scene element.
+
+<sub>Source: `guiwins.py` line 5893</sub>
+
+<a id="cmd-add-scene-legacy-scene-rename"></a>
+##### Rename
+
+**Path:** Main Window &gt; Add Scene &gt; Legacy Scene &gt; Rename  
+**Kind:** Command
+
+Tasks address this element by name (Element Text, Element Position, ... 18 action codes in all), so renaming it is not a field edit. The Rename dialog lists what depends on the current name and offers to bring those Tasks along.
+
+Opens **Rename Legacy Element**, whose own commands are listed beneath this one.
+
+<sub>Source: `guiwins.py` line 6100</sub>
+
+<a id="cmd-add-scene-legacy-scene-rename-cancel"></a>
+###### Cancel
+
+**Path:** Main Window &gt; Add Scene &gt; Legacy Scene &gt; Rename &gt; Cancel  
+**Kind:** Command
+
+Closes this dialog and keeps nothing it was holding.
+
+<sub>Source: `guiwins.py` line 2840</sub>
+
+<a id="cmd-add-scene-legacy-scene-rename-rename"></a>
+###### Rename
+
+**Path:** Main Window &gt; Add Scene &gt; Legacy Scene &gt; Rename &gt; Rename  
+**Kind:** Command
+
+Give the object being edited a new name.
+
+<sub>Source: `guiwins.py` line 2841</sub>
+
+<a id="cmd-add-scene-legacy-scene-preview"></a>
+##### Preview
+
+**Path:** Main Window &gt; Add Scene &gt; Legacy Scene &gt; Preview  
+**Kind:** Command
+
+Draws this Scene as a picture in the main window -- including the components you have added or changed here but not yet saved.
+
+A Version 2 layout has no size of its own, so the preview lays it out in a screen you pick, and re-flows it when you change that.
+
+This dialog closes while the preview is up, with everything in it kept; the preview's 'Back to Editor' button brings it back.
+
+It is a representation, not Tasker's own renderer: %variables are named rather than resolved, Material colours come from the baseline palette rather than the device's theme, and images, video and web content are shown as placeholders.
+
+<sub>Source: `guiwins.py` line 6192</sub>
+
+<a id="cmd-add-scene-legacy-scene-cancel"></a>
+##### Cancel
+
+**Path:** Main Window &gt; Add Scene &gt; Legacy Scene &gt; Cancel  
+**Kind:** Command
+
+Closes this dialog and keeps nothing it was holding.
+
+<sub>Source: `guiwins.py` line 6383</sub>
+
+<a id="cmd-add-scene-legacy-scene-ok"></a>
+##### Ok
+
+**Path:** Main Window &gt; Add Scene &gt; Legacy Scene &gt; Ok  
+**Kind:** Command
+
+Keeps what this dialog holds and closes it. Nothing is written to a file: the change is kept in the loaded configuration, for a save to write out later.
+
+<sub>Source: `guiwins.py` line 6384</sub>
 
 <a id="cmd-add-scene-cancel"></a>
 #### Cancel
@@ -2308,7 +2707,7 @@ Opens **Add Scene Version**, whose own commands are listed beneath this one.
 
 Closes this dialog and keeps nothing it was holding.
 
-<sub>Source: `guiwins.py` line 6331</sub>
+<sub>Source: `guiwins.py` line 6339</sub>
 
 <a id="cmd-reset-to-default-colors"></a>
 ### Reset to Default Colors
@@ -2318,7 +2717,7 @@ Closes this dialog and keeps nothing it was holding.
 
 Restore every color to its default value.
 
-<sub>Source: `guiwins.py` line 12378</sub>
+<sub>Source: `guiwins.py` line 12436</sub>
 
 <a id="cmd-cancel"></a>
 ### Cancel
@@ -2328,7 +2727,7 @@ Restore every color to its default value.
 
 Closes this dialog and keeps nothing it was holding.
 
-<sub>Source: `guiwins.py` line 12451</sub>
+<sub>Source: `guiwins.py` line 12509</sub>
 
 <a id="cmd-change-prompt"></a>
 ### Change Prompt
@@ -2340,7 +2739,7 @@ Modify the prompt sent to the AI model.
 
 Opens **Change Prompt**, whose own commands are listed beneath this one.
 
-<sub>Source: `guiwins.py` line 12493</sub>
+<sub>Source: `guiwins.py` line 12551</sub>
 
 <a id="cmd-change-prompt-cancel"></a>
 #### Cancel
@@ -2360,7 +2759,7 @@ Closes this dialog and keeps nothing it was holding.
 
 Submit the selected Project/Profile/Task and prompt to the selected model.
 
-<sub>Source: `guiwins.py` line 12498</sub>
+<sub>Source: `guiwins.py` line 12556</sub>
 
 <a id="cmd-extended"></a>
 ### Extended
@@ -2376,7 +2775,7 @@ Note: Not all models have been validated and one or more may return an error on 
 
 Note: Enabling this option for the first time will force the installation of the following modules and all of their dependencies: google-genai, anthropic, openai, ollama
 
-<sub>Source: `guiwins.py` line 12517</sub>
+<sub>Source: `guiwins.py` line 12575</sub>
 
 <a id="cmd-indent-option"></a>
 ### Indent Option
@@ -2390,7 +2789,7 @@ The default is '4'.
 
 This affects how the output is formatted in the Map and Diagram views.
 
-<sub>Source: `guiwins.py` line 12626</sub>
+<sub>Source: `guiwins.py` line 12684</sub>
 
 <a id="cmd-viewlimit-optionmenu"></a>
 ### Viewlimit Optionmenu
@@ -2404,7 +2803,7 @@ Anything over this amount will stop the generation of the view as a means to thr
 
 Note: This is only for the 'Map' and 'Diagram' views, not the tree view.
 
-<sub>Source: `guiwins.py` line 12676</sub>
+<sub>Source: `guiwins.py` line 12734</sub>
 
 <a id="cmd-notify-timeout-optionmenu"></a>
 ### Notify Timeout Optionmenu
@@ -2418,7 +2817,7 @@ How long a pop-up message stays on screen before it disappears.
 
 A few messages set their own longer duration because they list things you have to read -- the Tasks affected by deleting or renaming a Scene element, for instance. Those keep their own timing whatever is chosen here.
 
-<sub>Source: `guiwins.py` line 12717</sub>
+<sub>Source: `guiwins.py` line 12775</sub>
 
 <a id="cmd-reset-options"></a>
 ### Reset Options
@@ -2430,7 +2829,7 @@ Reset all of the options to their default values, including colors, font used, a
 
 The currently loaded XML will be cleared out.
 
-<sub>Source: `guiwins.py` line 12741</sub>
+<sub>Source: `guiwins.py` line 12799</sub>
 
 <a id="cmd-report-issue"></a>
 ### Report Issue
@@ -2442,7 +2841,7 @@ Report any issues and/or suggestions to the developer.
 
 This will open a browser window to the GitHub Issues page, and you will need a GitHub account to submit an issue.
 
-<sub>Source: `guiwins.py` line 12774</sub>
+<sub>Source: `guiwins.py` line 12832</sub>
 
 <a id="cmd-font-optionmenu"></a>
 ### Font Optionmenu
@@ -2456,7 +2855,7 @@ The font selected will be used in all output.
 
 'Courier' or 'Courier New' is highly recommended for Diagrams to ensure proper connector alignment. A font that is not monospaced will not hold the Diagram's connectors or the output's indentation in line.
 
-<sub>Source: `guiwins.py` line 12814</sub>
+<sub>Source: `guiwins.py` line 12872</sub>
 
 <a id="cmd-get-xml-from-android-device"></a>
 ### Get XML from Android Device
@@ -2470,7 +2869,7 @@ You must be on the same network as the Android device, and the device must be ru
 
 Opens **Get XML From Android Device**, whose own commands are listed beneath this one.
 
-<sub>Source: `guiwins.py` line 12843</sub>
+<sub>Source: `guiwins.py` line 12901</sub>
 
 <a id="cmd-get-xml-from-android-device-list-xml-files"></a>
 #### List XML Files
@@ -2518,7 +2917,7 @@ Opens **Helper Tasks**, whose own commands are listed beneath this one.
 
 Closes this window without changing anything.
 
-<sub>Source: `guiwins.py` line 6826</sub>
+<sub>Source: `guiwins.py` line 6834</sub>
 
 <a id="cmd-get-xml-from-android-device-cancel-entry"></a>
 #### Cancel Entry
@@ -2538,7 +2937,7 @@ Back out of the Android fetch process.
 
 Display this help text.
 
-<sub>Source: `guiwins.py` line 12875</sub>
+<sub>Source: `guiwins.py` line 12933</sub>
 
 <a id="cmd-get-android-help"></a>
 ### Get Android Help
@@ -2548,7 +2947,7 @@ Display this help text.
 
 Display the help for fetching the XML file from your Android device.
 
-<sub>Source: `guiwins.py` line 12882</sub>
+<sub>Source: `guiwins.py` line 12940</sub>
 
 ## AI API Key Entry
 
@@ -2596,7 +2995,7 @@ _Prompts for a per-action If condition (Target/Operator/Value) when the action's
 
 Closes this dialog and keeps nothing it was holding.
 
-<sub>Source: `guiwins.py` line 1128</sub>
+<sub>Source: `guiwins.py` line 1129</sub>
 
 <a id="cmd-ok-2"></a>
 ### Ok
@@ -2606,275 +3005,13 @@ Closes this dialog and keeps nothing it was holding.
 
 Keeps what this dialog holds and closes it. Nothing is written to a file: the change is kept in the loaded configuration, for a save to write out later.
 
-<sub>Source: `guiwins.py` line 1132</sub>
-
-## Add Scene
-
-_Builds and opens the Add Scene dialog for a Scene of the kind already chosen in build_add_scene_version_dialog: create it, empty, and attach it to the currently selected Project._
-
-<a id="cmd-picker"></a>
-### Picker
-
-**Path:** Add Scene &gt; Picker  
-**Kind:** Command
-
-Pick from the Scene's environment and global variables.
-
-Opens **Variable / Show When Picker**, whose own commands are listed beneath this one.
-
-<sub>Source: `guiwins.py` line 3147</sub>
-
-<a id="cmd-picker-close"></a>
-#### Close
-
-**Path:** Add Scene &gt; Picker &gt; Close  
-**Kind:** Command
-
-Closes this window without changing anything.
-
-<sub>Source: `guiwins.py` line 3105</sub>
-
-<a id="cmd-palette"></a>
-### Palette
-
-**Path:** Add Scene &gt; Palette  
-**Kind:** Command
-
-Pick one of Material's own colour roles.
-
-<sub>Source: `guiwins.py` line 3197</sub>
-
-<a id="cmd-pick"></a>
-### Pick
-
-**Path:** Add Scene &gt; Pick  
-**Kind:** Command
-
-Pick a Material icon.
-
-Opens **Icon**, whose own commands are listed beneath this one.
-
-<sub>Source: `guiwins.py` line 3249</sub>
-
-<a id="cmd-pick-cancel"></a>
-#### Cancel
-
-**Path:** Add Scene &gt; Pick &gt; Cancel  
-**Kind:** Command
-
-Closes this dialog and keeps nothing it was holding.
-
-<sub>Source: `guiwins.py` line 3346</sub>
-
-<a id="cmd-state"></a>
-### State
-
-**Path:** Add Scene &gt; State  
-**Kind:** Pulldown
-
-Dynamic and Select Variable are worked out when the Scene is shown.
-
-<sub>Source: `guiwins.py` line 3418</sub>
-
-<a id="cmd-variable"></a>
-### Variable
-
-**Path:** Add Scene &gt; Variable  
-**Kind:** Command
-
-Pick from the Scene's environment and global variables.
-
-Opens **Variable / Show When Picker**, whose own commands are listed beneath this one.
-
-<sub>Source: `guiwins.py` line 3469</sub>
-
-<a id="cmd-variable-close"></a>
-#### Close
-
-**Path:** Add Scene &gt; Variable &gt; Close  
-**Kind:** Command
-
-Closes this window without changing anything.
-
-<sub>Source: `guiwins.py` line 3105</sub>
-
-<a id="cmd-show-when"></a>
-### Show When
-
-**Path:** Add Scene &gt; Show When  
-**Kind:** Command
-
-Pick from the Scene's environment and global variables.
-
-Opens **Variable / Show When Picker**, whose own commands are listed beneath this one.
-
-<sub>Source: `guiwins.py` line 3769</sub>
-
-<a id="cmd-show-when-close"></a>
-#### Close
-
-**Path:** Add Scene &gt; Show When &gt; Close  
-**Kind:** Command
-
-Closes this window without changing anything.
-
-<sub>Source: `guiwins.py` line 3105</sub>
-
-<a id="cmd-close"></a>
-### Close
-
-**Path:** Add Scene &gt; Close  
-**Kind:** Command
-
-Closes this window without changing anything.
-
-<sub>Source: `guiwins.py` line 3849</sub>
-
-<a id="cmd-add"></a>
-### Add
-
-**Path:** Add Scene &gt; Add  
-**Kind:** Command
-
-Adds inside the selected component if it can hold children, otherwise directly after it.
-
-Opens **Add Element**, whose own commands are listed beneath this one.
-
-<sub>Source: `guiwins.py` line 4065</sub>
-
-<a id="cmd-add-cancel"></a>
-#### Cancel
-
-**Path:** Add Scene &gt; Add &gt; Cancel  
-**Kind:** Command
-
-Closes this dialog and keeps nothing it was holding.
-
-<sub>Source: `guiwins.py` line 2756</sub>
-
-<a id="cmd-undo-2"></a>
-### Undo
-
-**Path:** Add Scene &gt; Undo  
-**Kind:** Command
-
-Back out the most recent Add/Edit/Delete/Rename change made to the loaded XML. This changes what is loaded, not any file.
-
-<sub>Source: `guiwins.py` line 4076</sub>
-
-<a id="cmd-delete"></a>
-### Delete
-
-**Path:** Add Scene &gt; Delete  
-**Kind:** Command
-
-Remove the object being edited from the loaded XML.
-
-<sub>Source: `guiwins.py` line 4129</sub>
-
-<a id="cmd-landscape"></a>
-### Landscape
-
-**Path:** Add Scene &gt; Landscape  
-**Kind:** Option
-
-This Scene has no landscape layout of its own (its size is -1).
-
-<sub>Source: `guiwins.py` line 5807</sub>
-
-<a id="cmd-snap"></a>
-### Snap
-
-**Path:** Add Scene &gt; Snap  
-**Kind:** Pulldown
-
-Round dragged positions and sizes to this many pixels.
-
-<sub>Source: `guiwins.py` line 5818</sub>
-
-<a id="cmd-duplicate"></a>
-### Duplicate
-
-**Path:** Add Scene &gt; Duplicate  
-**Kind:** Command
-
-Make a copy of the selected Scene element.
-
-<sub>Source: `guiwins.py` line 5892</sub>
-
-<a id="cmd-rename"></a>
-### Rename
-
-**Path:** Add Scene &gt; Rename  
-**Kind:** Command
-
-Tasks address this element by name (Element Text, Element Position, ... 18 action codes in all), so renaming it is not a field edit. The Rename dialog lists what depends on the current name and offers to bring those Tasks along.
-
-Opens **Rename Legacy Element**, whose own commands are listed beneath this one.
-
-<sub>Source: `guiwins.py` line 6099</sub>
-
-<a id="cmd-rename-cancel"></a>
-#### Cancel
-
-**Path:** Add Scene &gt; Rename &gt; Cancel  
-**Kind:** Command
-
-Closes this dialog and keeps nothing it was holding.
-
-<sub>Source: `guiwins.py` line 2839</sub>
-
-<a id="cmd-rename-rename"></a>
-#### Rename
-
-**Path:** Add Scene &gt; Rename &gt; Rename  
-**Kind:** Command
-
-Give the object being edited a new name.
-
-<sub>Source: `guiwins.py` line 2840</sub>
-
-<a id="cmd-preview"></a>
-### Preview
-
-**Path:** Add Scene &gt; Preview  
-**Kind:** Command
-
-Draws this Scene as a picture in the main window -- including the components you have added or changed here but not yet saved.
-
-A Version 2 layout has no size of its own, so the preview lays it out in a screen you pick, and re-flows it when you change that.
-
-This dialog closes while the preview is up, with everything in it kept; the preview's 'Back to Editor' button brings it back.
-
-It is a representation, not Tasker's own renderer: %variables are named rather than resolved, Material colours come from the baseline palette rather than the device's theme, and images, video and web content are shown as placeholders.
-
-<sub>Source: `guiwins.py` line 6191</sub>
-
-<a id="cmd-cancel-4"></a>
-### Cancel
-
-**Path:** Add Scene &gt; Cancel  
-**Kind:** Command
-
-Closes this dialog and keeps nothing it was holding.
-
-<sub>Source: `guiwins.py` line 6375</sub>
-
-<a id="cmd-ok-3"></a>
-### Ok
-
-**Path:** Add Scene &gt; Ok  
-**Kind:** Command
-
-Keeps what this dialog holds and closes it. Nothing is written to a file: the change is kept in the loaded configuration, for a save to write out later.
-
-<sub>Source: `guiwins.py` line 6376</sub>
+<sub>Source: `guiwins.py` line 1133</sub>
 
 ## Choose An If Variant
 
 _Prompts for how much of an If block to insert when the user picks the "If" action in an Add/Edit Task action picker: just the "If", "If" plus a matching "End If", or a full "If"/"Else"/"End If" skeleton -- see taskedit.IF_BLOCK_VARIANTS/add_if_block_to_task._
 
-<a id="cmd-cancel-5"></a>
+<a id="cmd-cancel-4"></a>
 ### Cancel
 
 **Path:** Choose An If Variant &gt; Cancel  
@@ -2882,13 +3019,13 @@ _Prompts for how much of an If block to insert when the user picks the "If" acti
 
 Closes this dialog and keeps nothing it was holding.
 
-<sub>Source: `guiwins.py` line 1247</sub>
+<sub>Source: `guiwins.py` line 1248</sub>
 
 ## Delete Project
 
 _Confirms deletion of a Project, offering a choice for what happens to the Profiles/Tasks it owns: moved into "Base" (Keep Contents) or deleted along with it (Delete Contents) -- see projedit.delete_project._
 
-<a id="cmd-cancel-6"></a>
+<a id="cmd-cancel-5"></a>
 ### Cancel
 
 **Path:** Delete Project &gt; Cancel  
@@ -2896,13 +3033,13 @@ _Confirms deletion of a Project, offering a choice for what happens to the Profi
 
 Closes this dialog and keeps nothing it was holding.
 
-<sub>Source: `guiwins.py` line 7013</sub>
+<sub>Source: `guiwins.py` line 7021</sub>
 
 ## Delete Scene
 
 _Confirms deletion of a Scene._
 
-<a id="cmd-cancel-7"></a>
+<a id="cmd-cancel-6"></a>
 ### Cancel
 
 **Path:** Delete Scene &gt; Cancel  
@@ -2910,13 +3047,13 @@ _Confirms deletion of a Scene._
 
 Closes this dialog and keeps nothing it was holding.
 
-<sub>Source: `guiwins.py` line 6682</sub>
+<sub>Source: `guiwins.py` line 6690</sub>
 
 ## Item Layout Designer
 
 _Edit the Scene inside a List or a Spinner, in a designer of its own._
 
-<a id="cmd-close-2"></a>
+<a id="cmd-close"></a>
 ### Close
 
 **Path:** Item Layout Designer &gt; Close  
@@ -2924,9 +3061,9 @@ _Edit the Scene inside a List or a Spinner, in a designer of its own._
 
 Stop firing anything on this event.
 
-<sub>Source: `guiwins.py` line 5581</sub>
+<sub>Source: `guiwins.py` line 5582</sub>
 
-<a id="cmd-landscape-2"></a>
+<a id="cmd-landscape"></a>
 ### Landscape
 
 **Path:** Item Layout Designer &gt; Landscape  
@@ -2934,9 +3071,9 @@ Stop firing anything on this event.
 
 This Scene has no landscape layout of its own (its size is -1).
 
-<sub>Source: `guiwins.py` line 5807</sub>
+<sub>Source: `guiwins.py` line 5808</sub>
 
-<a id="cmd-snap-2"></a>
+<a id="cmd-snap"></a>
 ### Snap
 
 **Path:** Item Layout Designer &gt; Snap  
@@ -2944,9 +3081,9 @@ This Scene has no landscape layout of its own (its size is -1).
 
 Round dragged positions and sizes to this many pixels.
 
-<sub>Source: `guiwins.py` line 5818</sub>
+<sub>Source: `guiwins.py` line 5819</sub>
 
-<a id="cmd-add-2"></a>
+<a id="cmd-add"></a>
 ### Add
 
 **Path:** Item Layout Designer &gt; Add  
@@ -2956,9 +3093,9 @@ Adds an element on top of the stack, in the middle of the Scene.
 
 Opens **Add Legacy Element**, whose own commands are listed beneath this one.
 
-<sub>Source: `guiwins.py` line 5826</sub>
+<sub>Source: `guiwins.py` line 5827</sub>
 
-<a id="cmd-add-cancel-2"></a>
+<a id="cmd-add-cancel"></a>
 #### Cancel
 
 **Path:** Item Layout Designer &gt; Add &gt; Cancel  
@@ -2966,9 +3103,9 @@ Opens **Add Legacy Element**, whose own commands are listed beneath this one.
 
 Closes this dialog and keeps nothing it was holding.
 
-<sub>Source: `guiwins.py` line 2964</sub>
+<sub>Source: `guiwins.py` line 2965</sub>
 
-<a id="cmd-undo-3"></a>
+<a id="cmd-undo-2"></a>
 ### Undo
 
 **Path:** Item Layout Designer &gt; Undo  
@@ -2976,9 +3113,9 @@ Closes this dialog and keeps nothing it was holding.
 
 Back out the most recent Add/Edit/Delete/Rename change made to the loaded XML. This changes what is loaded, not any file.
 
-<sub>Source: `guiwins.py` line 5833</sub>
+<sub>Source: `guiwins.py` line 5834</sub>
 
-<a id="cmd-duplicate-2"></a>
+<a id="cmd-duplicate"></a>
 ### Duplicate
 
 **Path:** Item Layout Designer &gt; Duplicate  
@@ -2986,9 +3123,9 @@ Back out the most recent Add/Edit/Delete/Rename change made to the loaded XML. T
 
 Make a copy of the selected Scene element.
 
-<sub>Source: `guiwins.py` line 5892</sub>
+<sub>Source: `guiwins.py` line 5893</sub>
 
-<a id="cmd-delete-2"></a>
+<a id="cmd-delete"></a>
 ### Delete
 
 **Path:** Item Layout Designer &gt; Delete  
@@ -2996,7 +3133,7 @@ Make a copy of the selected Scene element.
 
 Remove the object being edited from the loaded XML.
 
-<sub>Source: `guiwins.py` line 5895</sub>
+<sub>Source: `guiwins.py` line 5896</sub>
 
 <a id="cmd-done"></a>
 ### Done
@@ -3006,9 +3143,9 @@ Remove the object being edited from the loaded XML.
 
 Closes this dialog, keeping what was edited in it.
 
-<sub>Source: `guiwins.py` line 5972</sub>
+<sub>Source: `guiwins.py` line 5973</sub>
 
-<a id="cmd-rename-2"></a>
+<a id="cmd-rename"></a>
 ### Rename
 
 **Path:** Item Layout Designer &gt; Rename  
@@ -3018,9 +3155,9 @@ Tasks address this element by name (Element Text, Element Position, ... 18 actio
 
 Opens **Rename Legacy Element**, whose own commands are listed beneath this one.
 
-<sub>Source: `guiwins.py` line 6099</sub>
+<sub>Source: `guiwins.py` line 6100</sub>
 
-<a id="cmd-rename-cancel-2"></a>
+<a id="cmd-rename-cancel"></a>
 #### Cancel
 
 **Path:** Item Layout Designer &gt; Rename &gt; Cancel  
@@ -3028,9 +3165,9 @@ Opens **Rename Legacy Element**, whose own commands are listed beneath this one.
 
 Closes this dialog and keeps nothing it was holding.
 
-<sub>Source: `guiwins.py` line 2839</sub>
+<sub>Source: `guiwins.py` line 2840</sub>
 
-<a id="cmd-rename-rename-2"></a>
+<a id="cmd-rename-rename"></a>
 #### Rename
 
 **Path:** Item Layout Designer &gt; Rename &gt; Rename  
@@ -3038,7 +3175,7 @@ Closes this dialog and keeps nothing it was holding.
 
 Give the object being edited a new name.
 
-<sub>Source: `guiwins.py` line 2840</sub>
+<sub>Source: `guiwins.py` line 2841</sub>
 
 ## Map / Diagram / Tree View Toolbar
 
@@ -3052,7 +3189,7 @@ _Builds the UI layout for the various text views, including toolbar and scrollab
 
 Zoom out. Ctrl/⌘ and the scroll wheel does the same.
 
-<sub>Source: `guiwins.py` line 7526</sub>
+<sub>Source: `guiwins.py` line 7547</sub>
 
 <a id="cmd-zoom-in"></a>
 ### Zoom In
@@ -3062,7 +3199,7 @@ Zoom out. Ctrl/⌘ and the scroll wheel does the same.
 
 Zoom in. Ctrl/⌘ and the scroll wheel does the same.
 
-<sub>Source: `guiwins.py` line 7534</sub>
+<sub>Source: `guiwins.py` line 7555</sub>
 
 <a id="cmd-collapse"></a>
 ### Collapse
@@ -3074,7 +3211,7 @@ Collapse every Project down to its title bar.
 
 One Project on its own collapses by clicking the top edge of its box.
 
-<sub>Source: `guiwins.py` line 7539</sub>
+<sub>Source: `guiwins.py` line 7560</sub>
 
 <a id="cmd-expand"></a>
 ### Expand
@@ -3084,7 +3221,7 @@ One Project on its own collapses by clicking the top edge of its box.
 
 Expand every collapsed Project.
 
-<sub>Source: `guiwins.py` line 7552</sub>
+<sub>Source: `guiwins.py` line 7573</sub>
 
 <a id="cmd-reset"></a>
 ### Reset
@@ -3094,7 +3231,7 @@ Expand every collapsed Project.
 
 Back to the whole diagram: no zoom, nothing folded, nothing filtered.
 
-<sub>Source: `guiwins.py` line 7557</sub>
+<sub>Source: `guiwins.py` line 7578</sub>
 
 <a id="cmd-help"></a>
 ### Help
@@ -3114,7 +3251,7 @@ Click the ▾ beside a Project to collapse it, and the ▸ to bring it back.
 
 Ctrl (or ⌘) and the scroll wheel zooms. Esc clears a chain.
 
-<sub>Source: `guiwins.py` line 7564</sub>
+<sub>Source: `guiwins.py` line 7585</sub>
 
 <a id="cmd-search"></a>
 ### Search
@@ -3130,7 +3267,7 @@ Click on the line number to go to that line in the text view box.
 
 The 'Clear' button will clear the search results.
 
-<sub>Source: `guiwins.py` line 9008</sub>
+<sub>Source: `guiwins.py` line 9029</sub>
 
 <a id="cmd-clear-3"></a>
 ### Clear
@@ -3140,7 +3277,7 @@ The 'Clear' button will clear the search results.
 
 Clear the Map/Diagram/Tree view data currently held and displayed.
 
-<sub>Source: `guiwins.py` line 9018</sub>
+<sub>Source: `guiwins.py` line 9039</sub>
 
 <a id="cmd-find-replace"></a>
 ### Find/Replace
@@ -3156,7 +3293,7 @@ Results come back as a list of objects; click one to be taken to it.
 
 Opens **Find / Replace**, whose own commands are listed beneath this one.
 
-<sub>Source: `guiwins.py` line 9027</sub>
+<sub>Source: `guiwins.py` line 9048</sub>
 
 <a id="cmd-find-replace-narrow-to-project"></a>
 #### Narrow to Project
@@ -3168,7 +3305,7 @@ _There is no tooltip on this one; this is the note written beside it in the sour
 
 Hidden under a scope, for the reason the Find tab's own gives.
 
-<sub>Source: `guiwins.py` line 9988</sub>
+<sub>Source: `guiwins.py` line 10009</sub>
 
 <a id="cmd-find-replace-only-the-matching-text"></a>
 #### Only the matching text
@@ -3180,7 +3317,7 @@ _There is no tooltip on this one; this is the note written beside it in the sour
 
 Off means the argument is SET to the new value; on means only the matched text inside it changes. Both are things people mean by "replace", and which one they meant cannot be guessed from the two boxes above -- so it is asked, in the one place where the answer is visible while the values are being typed.
 
-<sub>Source: `guiwins.py` line 10049</sub>
+<sub>Source: `guiwins.py` line 10070</sub>
 
 <a id="cmd-find-replace-add-it-where-missing"></a>
 #### Add it where missing
@@ -3192,7 +3329,7 @@ _There is no tooltip on this one; this is the note written beside it in the sour
 
 Tasker leaves out an argument nobody ever set, so this is what makes "give every Flash a Timeout" reach the Flashes that have none. Off by default: adding an argument to a hundred actions is a bigger thing than editing the ones that already have it, and the preview marks every row that is an addition rather than a change.
 
-<sub>Source: `guiwins.py` line 10055</sub>
+<sub>Source: `guiwins.py` line 10076</sub>
 
 <a id="cmd-find-replace-preview"></a>
 #### Preview
@@ -3202,7 +3339,7 @@ Tasker leaves out an argument nobody ever set, so this is what makes "give every
 
 Display the Scene being edited as it will appear.
 
-<sub>Source: `guiwins.py` line 10545</sub>
+<sub>Source: `guiwins.py` line 10566</sub>
 
 <a id="cmd-find-replace-replace"></a>
 #### Replace
@@ -3212,7 +3349,7 @@ Display the Scene being edited as it will appear.
 
 (Map and Diagram only) Ask the loaded configuration a question rather than searching the text on screen: every Task performing a given action, every Profile a given trigger fires, everything naming a given app or Scene. Click a result to be taken to it.
 
-<sub>Source: `guiwins.py` line 10546</sub>
+<sub>Source: `guiwins.py` line 10567</sub>
 
 <a id="cmd-find-replace-find"></a>
 #### Find
@@ -3222,7 +3359,7 @@ Display the Scene being edited as it will appear.
 
 (Map and Diagram only) Ask the loaded configuration a question rather than searching the text on screen: every Task performing a given action, every Profile a given trigger fires, everything naming a given app or Scene. Click a result to be taken to it.
 
-<sub>Source: `guiwins.py` line 10762</sub>
+<sub>Source: `guiwins.py` line 10783</sub>
 
 <a id="cmd-find-replace-replace-2"></a>
 #### Replace
@@ -3232,7 +3369,7 @@ Display the Scene being edited as it will appear.
 
 (Map and Diagram only) Ask the loaded configuration a question rather than searching the text on screen: every Task performing a given action, every Profile a given trigger fires, everything naming a given app or Scene. Click a result to be taken to it.
 
-<sub>Source: `guiwins.py` line 10763</sub>
+<sub>Source: `guiwins.py` line 10784</sub>
 
 <a id="cmd-find-replace-find-2"></a>
 #### Find
@@ -3242,7 +3379,7 @@ Display the Scene being edited as it will appear.
 
 (Map and Diagram only) Ask the loaded configuration a question rather than searching the text on screen: every Task performing a given action, every Profile a given trigger fires, everything naming a given app or Scene. Click a result to be taken to it.
 
-<sub>Source: `guiwins.py` line 10954</sub>
+<sub>Source: `guiwins.py` line 10975</sub>
 
 <a id="cmd-find-replace-save-results"></a>
 #### Save Results
@@ -3252,7 +3389,7 @@ Display the Scene being edited as it will appear.
 
 Save the 'Find/Replace' results to a text file.
 
-<sub>Source: `guiwins.py` line 10955</sub>
+<sub>Source: `guiwins.py` line 10976</sub>
 
 <a id="cmd-find-replace-close"></a>
 #### Close
@@ -3262,7 +3399,7 @@ Save the 'Find/Replace' results to a text file.
 
 Closes this window without changing anything.
 
-<sub>Source: `guiwins.py` line 10965</sub>
+<sub>Source: `guiwins.py` line 10986</sub>
 
 <a id="cmd-toggle-wrap"></a>
 ### Toggle Wrap
@@ -3272,7 +3409,7 @@ Closes this window without changing anything.
 
 Turn line wrapping on or off in the displayed output.
 
-<sub>Source: `guiwins.py` line 9044</sub>
+<sub>Source: `guiwins.py` line 9065</sub>
 
 <a id="cmd-profiles-per-line"></a>
 ### Profiles Per Line
@@ -3282,7 +3419,7 @@ Turn line wrapping on or off in the displayed output.
 
 (Diagram only) The number of Profiles drawn side-by-side on a single line.
 
-<sub>Source: `guiwins.py` line 9054</sub>
+<sub>Source: `guiwins.py` line 9075</sub>
 
 ## New Version Notice
 
@@ -3312,7 +3449,7 @@ Display the changes in the new version.
 
 _Confirms overwriting something that is already there, before anything is written._
 
-<a id="cmd-cancel-8"></a>
+<a id="cmd-cancel-7"></a>
 ### Cancel
 
 **Path:** Overwrite Confirmation &gt; Cancel  
@@ -3320,7 +3457,7 @@ _Confirms overwriting something that is already there, before anything is writte
 
 Closes this dialog and keeps nothing it was holding.
 
-<sub>Source: `guiwins.py` line 6864</sub>
+<sub>Source: `guiwins.py` line 6872</sub>
 
 ## Scene Preview Window
 
@@ -3334,7 +3471,7 @@ _Toolbar, then the scroll area the canvas is drawn into._
 
 Outline every component and name it, the way the designer's tree names it.
 
-<sub>Source: `guiwins.py` line 8316</sub>
+<sub>Source: `guiwins.py` line 8337</sub>
 
 <a id="cmd-actions"></a>
 ### Actions
@@ -3344,9 +3481,9 @@ Outline every component and name it, the way the designer's tree names it.
 
 Show what each component does when tapped, and what it writes to.
 
-<sub>Source: `guiwins.py` line 8329</sub>
+<sub>Source: `guiwins.py` line 8350</sub>
 
-<a id="cmd-landscape-3"></a>
+<a id="cmd-landscape-2"></a>
 ### Landscape
 
 **Path:** Scene Preview Window &gt; Landscape  
@@ -3354,7 +3491,7 @@ Show what each component does when tapped, and what it writes to.
 
 Turn the screen on its side and let the layout re-flow into it.
 
-<sub>Source: `guiwins.py` line 8371</sub>
+<sub>Source: `guiwins.py` line 8392</sub>
 
 <a id="cmd-text-density"></a>
 ### Text density
@@ -3366,9 +3503,9 @@ A Scene's element positions are stored in device pixels, but its text sizes are 
 
 So it is set here. Raise it if the text looks too small for its elements, lower it if the text overflows them.
 
-<sub>Source: `guiwins.py` line 8394</sub>
+<sub>Source: `guiwins.py` line 8415</sub>
 
-<a id="cmd-snap-3"></a>
+<a id="cmd-snap-2"></a>
 ### Snap
 
 **Path:** Scene Preview Window &gt; Snap  
@@ -3376,7 +3513,7 @@ So it is set here. Raise it if the text looks too small for its elements, lower 
 
 Round dragged positions and sizes to this many pixels.
 
-<sub>Source: `guiwins.py` line 8428</sub>
+<sub>Source: `guiwins.py` line 8449</sub>
 
 <a id="cmd-screen"></a>
 ### Screen
@@ -3388,7 +3525,7 @@ A Version 2 Scene has no size of its own -- it lays itself out inside whatever s
 
 Change this to see the layout re-flow. A Flow Row wraps differently, and any 'Show when' written against %sv2_render_width is asking about exactly this.
 
-<sub>Source: `guiwins.py` line 8451</sub>
+<sub>Source: `guiwins.py` line 8472</sub>
 
 ## Command-Line Arguments
 
