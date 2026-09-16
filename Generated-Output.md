@@ -37,9 +37,9 @@ The following identifies the output files and associated helper content generate
     |MapTasker_VarXref_date_time.txt |Saved results from the 'Variables Xref' command|
     |MapTasker_Replace_date_time.txt |Saved results from the 'Find > Replace' preview results|
 
-- MapTasker_Apps.json
+- MapTasker_Map_Export.md/json/pdf
 
-  This contains a list of all Android applications gleaned either the XML file or directly from the Android device.  The list is used to populate the app list when editing a Task action such as 'Launch App'.
+  This contains that Map view exported, respectively, as markdown, JSON, and/or as a PDF file.
 
 - MapTasker_Timeline and MapTasker_Backups Directories
 
