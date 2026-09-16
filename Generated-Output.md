@@ -72,4 +72,4 @@ The following identifies the output files and associated helper content generate
     | MapTasker Open Scene vx |	MapTasker Send Scene vx |
     | MapTasker Open Task vx |	MapTasker Send Task vx |
 
-- hidden files: system settings, run counter, last 'version checked' date, and API keys.
+- hidden files: system settings, run counter, and last 'version checked' date.  API Keys are save on the MAC in the system keychain, Windows uses Credential Manager, and a Linux desktop uses GNOME Keyring or KWallet.
