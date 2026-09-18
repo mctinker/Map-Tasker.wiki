@@ -49,7 +49,9 @@ The following identifies the output files and associated helper content generate
 
 - Android
 
-  Various 'maptasker.***' files are created, including Tasker files, to manage the to/from travel of XML.  Examples are: maptasker_import.xxx.xml, maptasker_apps.txt, maptasker_files.txt
+  Various 'maptasker.***' files are created, including Tasker <em>helper</em> Tasks, to manage the travel of XML to/from Tasker.  
+
+File Examples: maptasker_import.xxx.xml, maptasker_apps.txt, maptasker_files.txt, maptasker_projects.txt
 
 - Tasker helper Tasks
 
@@ -61,6 +63,7 @@ The following identifies the output files and associated helper content generate
     | MapTasker List Tasker Objects vx|Lists all Projects, Profiles, Scenes and Tasks in one run. Projects have no HTTP endpoint, so this is the only way to get them.
     | MapTasker Backup For ID Check vx|Runs Tasker's Data Backup so MapTasker can check ids after an import. The backup is only kept in memory and is deleted from the device.
     | MapTasker Import Profile vx|Imports a staged .prf.xml into Tasker's configuration.
+    | MapTasker Run Task vx|Runs one of your Tasks by name and returns what it returned, passing %par1 and %par2 through. 'Run On Android' uses it for names Tasker's HTTP server cannot look up, such as '$Taskaroo'.
     | MapTasker Open Tasker vx|Just opens Tasker, without handing it a file.
 
   Import routes: 
