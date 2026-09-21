@@ -20,10 +20,6 @@ The following identifies the output files and associated helper content generate
 
   This is a trace log file used for program debugging and will only be created if '-debug' is specified in the runtime options.
 
-- MapTasker_Backups_date_time directory
-
-  Backup files from 'Export' or 'Save to Android', in which the file already existed and an overwrite would occur.
-
 - 'MapTasker_xxx_date_time.txt' files
 
    The following files are created for your offline viewing purposes.
