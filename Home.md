@@ -30,3 +30,18 @@
 > Compare File
 <br/><br/>
 <img width="909" height="793" alt="Screenshot 2026-08-20 at 1 37 51 PM" src="https://github.com/user-attachments/assets/4f3c50c0-80e2-42a4-baf8-7d2bda4057d0" />
+<br/><br/>
+> AI Analysis
+<br/><br/>
+<img width="1800" height="829" alt="Screenshot 2026-09-30 at 9 41 28 AM" src="https://github.com/user-attachments/assets/c5c8c95c-2f29-451c-bacc-f400058ed6e0" />
+<br/><br/>
+> Restore From History
+<br/><br/>
+<img width="969" height="645" alt="Screenshot 2026-09-30 at 9 42 57 AM" src="https://github.com/user-attachments/assets/0dffe0de-12b0-4946-99fc-636d1b2b1901" />
+<br/><br/>
+> Task Flow
+<img width="1154" height="1055" alt="Screenshot 2026-09-30 at 9 44 46 AM" src="https://github.com/user-attachments/assets/e9cb7767-d1bd-46b2-bec4-536e97a00f6a" />
+<br/><br/>
+> What Fires When
+<br/><br/>
+<img width="967" height="710" alt="Screenshot 2026-09-30 at 9 45 57 AM" src="https://github.com/user-attachments/assets/78c3a0e3-011c-49ad-9f74-1c2fb5a97094" />
