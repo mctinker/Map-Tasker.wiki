@@ -4,9 +4,9 @@ MapTasker displays your Android Tasker configuration based on your uploaded Task
 
 Once the XML file is loaded, you can optionally edit your Projects, Profiles, Tasks, and Scenes.
 
-This page describes each of the **85** commands, options and tabs in MapTasker's Help screen, in the same order, with more detail on each and the caveats that go with it.
+This page describes each of the **88** commands, options and tabs in MapTasker's Help screen, in the same order, with more detail on each and the caveats that go with it.
 
-_Generated from the MapTasker 14.2.0 source on 2026-10-15 by `build_command_wiki.py`._ _Do not edit this page by hand -- rerun that program instead._
+_Generated from the MapTasker 15.0.0 source on 2026-10-19 by `build_command_wiki.py`._ _Do not edit this page by hand -- rerun that program instead._
 
 ## How to use this page
 
@@ -53,6 +53,7 @@ _Generated from the MapTasker 14.2.0 source on 2026-10-15 by `build_command_wiki
 * [Indentation](#cmd-indentation)
 * [Just Display Everything](#cmd-just-display-everything)
 * [Language](#cmd-language)
+* [Live Run Monitor](#cmd-live-run-monitor)
 * [Map / Diagram / Tree View Toolbar](#cmd-map-diagram-tree-view-toolbar)
   * [Search](#cmd-search)
   * [Find/Replace](#cmd-find-replace)
@@ -65,10 +66,12 @@ _Generated from the MapTasker 14.2.0 source on 2026-10-15 by `build_command_wiki
   * [Profiles Per Line](#cmd-profiles-per-line)
   * [Zoom, Collapse All, Expand All, Reset](#cmd-zoom-collapse-all-expand-all-reset)
   * [Rebuild](#cmd-rebuild)
+* [Missing Resources](#cmd-missing-resources)
 * [Notification Duration](#cmd-notification-duration)
 * [Open View In New Window](#cmd-open-view-in-new-window)
 * [Output Folder](#cmd-output-folder)
 * [Project/Profile/Task/Scene Names](#cmd-project-profile-task-scene-names)
+* [Refactor > Variable](#cmd-refactor-variable)
 * [Report Issue](#cmd-report-issue)
 * [Reset Options](#cmd-reset-options)
 * [Restore From History](#cmd-restore-from-history)
@@ -390,7 +393,7 @@ Scan the loaded XML for broken references, unreferenced Tasks, Profiles and Scen
 **Type:** Command  
 **Where:** Main Window
 
-Repair the Health Check findings that have an obvious fix -- set a long-running Task's collision handling, give a blocking action a timeout, close an 'If' or 'For' that is never closed, point a broken 'Goto' at a label the Task actually carries, and delete a Task nothing in the file runs. Every repair is listed with what it would change before anything is done, you tick only the ones you want, and however many you make it is one press of Undo afterwards.
+Repair the Health Check findings that have an obvious fix -- set a long-running Task's collision handling, give a blocking action a timeout, close an 'If' or 'For' that is never closed, point a broken 'Goto' at a label the Task actually carries, and delete a Task nothing in the file runs. You first choose which kinds of finding to fix, so only those are scanned for and listed. Every repair is listed with what it would change before anything is done, you tick only the ones you want, and however many you make it is one press of Undo afterwards.
 
 **Hover text:** Repair the Health Check findings that have an obvious fix: set a long Task's collision handling, give a blocking action a timeout, close an 'If' that is never closed, point a broken 'Goto' at a label that exists, delete a Task nothing runs. Everything is shown before anything is done, you tick what you want, and the whole lot is one press of Undo afterwards.
 
@@ -662,7 +665,7 @@ _Part of [Add, Edit and Save](#cmd-add-edit-and-save)._
 
 Create a new object and add it to the loaded XML.
 
-**Opens:** Add Scene Version
+**Opens:** Add Project, Add Scene Version
 
 **Commands in it:** Legacy Scene
 
@@ -687,10 +690,6 @@ _Part of [Add, Edit and Save](#cmd-add-edit-and-save)._
 **Where:** Main Window
 
 Modify the object currently selected in the pulldowns above.
-
-**Opens:** Add Scene Version
-
-**Commands in it:** Legacy Scene
 
 <a id="cmd-rename"></a>
 ##### Rename
@@ -759,10 +758,6 @@ _Part of [Add, Edit and Save](#cmd-add-edit-and-save)._
 
 Run the Task selected above on your Android device and see what it returned.
 
-**Opens:** Add Scene Version
-
-**Commands in it:** Legacy Scene
-
 <a id="cmd-duplicate"></a>
 ##### Duplicate
 
@@ -781,7 +776,7 @@ Make a copy of the selected Scene element.
 _Part of [Add, Edit and Save](#cmd-add-edit-and-save)._
 
 **Type:** Command  
-**Where:** Main Window &gt; Edit Project &gt; Legacy Scene; Main Window &gt; Add Project &gt; Legacy Scene; Main Window &gt; Edit Profile &gt; Legacy Scene (and 6 more)
+**Where:** Main Window &gt; Add Scene &gt; Legacy Scene
 
 Display the Scene being edited as it will appear.
 
@@ -1187,12 +1182,16 @@ Link a Project, Profile, Task or Scene to the TaskerNet share it came from (past
 * An update is someone else's automation that will run on your phone, so read each preview before you take it.
 * The scan runs in the background -- close the window and carry on -- and a notification tells you when it is done.
 * Stop ends the reading of TaskerNet's list early and compares yours with the part already read; Select All and Deselect All tick the whole list of possible matches.
+* Each linked share shows when it was last checked, and Check Now ignores the 6 hours and checks every one.
 
 **Hover text:** Link a Project, Profile, Task or Scene to the TaskerNet share it came from, and find out when its author publishes a newer version. Shows what the author changed and lets you take each change on its own, previewed first and one press of Undo afterwards. Only the address of each linked share is sent to taskernet.com; nothing from your configuration leaves this computer.
 
 **Caveats:**
 
 * Find Links searches TaskerNet's public shares for the ones your Projects, Profiles, Tasks and Scenes came from and links those whose content agrees with yours -- a name alone is not enough, as different authors reuse names; partial matches are listed for you to tick.
+* Linked shares are also checked for a newer version automatically, without pressing Check Now: once when MapTasker starts and again each time the TaskerNet Updates window is opened, but only for a share that was last checked more than 6 hours ago.
+* A check is not repeated on a timer, so a MapTasker left running for days will not look again until the window is opened or Check Now is pressed.
+* A check reads only the share's publish date, changes nothing in your configuration, and when it fails the date of the last successful check is not replaced.
 
 **Known issues:**
 
@@ -1213,6 +1212,7 @@ Dry-run one Task. Pick it, say what its variables hold when it starts (Suggest I
 
 * Variable Set, Add, Clear and Split, and the conditions Tasker's If offers, are simulated; Flash, Notify and the like are shown with their variables filled in; anything that talks to the outside world is listed as not simulated, and a variable it may have set is unknown.
 * A condition that depends on a variable with no value stops the walk and names it -- or is treated as not set, true or false, as you choose -- and what an action that is not simulated leaves behind can be typed in (5: %name = value).
+* A Perform Task is walked into -- the called Task's actions appear indented under the call, it is given %par1 and %par2, shares the globals, and hands back its Return value (and its locals, if its Return passes them through) -- unless 'Follow Perform Task' is cleared, or the Task cannot be found, is named by a variable with no value, or is nested more than 8 deep, in which case the call is shown and its result is unknown.
 * Actions that talk to the outside world are listed as 'not simulated', and a variable one of them may have set is treated as unknown rather than guessed.
 
 <a id="cmd-trend-dashboard"></a>
@@ -1230,6 +1230,50 @@ Is your configuration getting healthier or messier?
 * From the command line, -trend [-file backup.xml] [-project NAME] prints the same report and exits with 10 when the newest backup is messier than the one before.
 
 **Hover text:** Is your configuration getting healthier or messier? Measures every configuration the history has kept -- Task length, nesting depth, how deep Perform Task calls go, and what the Health Check finds -- and shows each number over time, for the whole configuration and for each Project. Each configuration is measured once and the figures are kept, so only the first look is slow.
+
+<a id="cmd-refactor-variable"></a>
+### Refactor > Variable
+
+Rename a variable everywhere it is used, or change it between global and local.
+
+* Tasker reads the scope from the spelling -- all lower case is local to the running Task, any capital makes it a global shared by everything -- so Make local and Make global change who can see the value, and the preview checks it first.
+* It reads the whole configuration whatever is selected above, and refuses (naming the place) when the new name is already a variable, when a Scene or a Profile's condition reads a global you are making local, or when a Task reads it before setting it.
+* Several Tasks that shared a global each get a copy of their own, and a local made global is shared by every Task: the preview says both.
+* Previewed before anything is done, and one press of Undo afterwards.
+
+<a id="cmd-missing-resources"></a>
+### Missing Resources
+
+**Type:** Command  
+**Where:** Main Window
+
+Do the files, folders, images, sounds, Scenes and apps your Tasks and Profiles use still exist on your Android device? Press Check Device and MapTasker asks the device -- it puts a small helper Task there, hands it the list of paths to test, fetches the installed apps and asks Tasker for its Scenes -- then lists what the device does not have, with every action or Profile that uses each one (click a line to go to it). The Health Check reports the same as RESOURCE-MISSING from the last check, and says when it was made. Nothing is changed on the device but the helper Task and two small files in its Tasker folder, and nothing in your configuration changes.
+
+**Hover text:** Do the files, folders, images, sounds, Scenes and apps your Tasks and Profiles use still exist on your Android device? Asks the device and lists the ones it does not have, with every place that uses each. The Health Check reports the same findings from the last time you checked.
+
+**Caveats:**
+
+* A path built from a variable, a wildcard and a web or content address cannot be tested and are listed as not checked; a path an action writes to is not tested, as it is not meant to exist yet; a ringtone, a Tasker icon and the images inside a Scene are not looked at.
+* Something is called missing only when every device you have checked lacks it.
+* Tasker must be running with the HTTP Server Example project active, and the device asks you to authorize the connection.
+
+<a id="cmd-live-run-monitor"></a>
+### Live Run Monitor
+
+**Type:** Command  
+**Where:** Main Window
+
+Watch which Profiles and Tasks fire on your Android device as they do.
+
+* Press Start and MapTasker puts a small helper Task on the device that looks at Tasker's own list of running Tasks and active Profiles several times a second and reports them back every few seconds; what became active, what started and what finished is logged (click a line to go to it), and with the Diagram open each is lit up there while it is on -- green while running or active, amber for a few seconds after -- and the Diagram scrolls to what has just fired.
+* Open Diagram builds the Diagram for the one Project everything seen so far belongs to, or for the whole configuration, whatever is selected in the main window.
+* Compare With What Fires When asks that feature which Profiles it says are active at the moment of the last look, and shows where the device disagrees.
+* It is sampling and not a feed, so a Task that runs for less than the gap between looks can be missed, and Tasker reports names, so two objects with one name light together.
+* Needs the interactive Diagram for the lights, and Tasker running with the HTTP Server Example project active.
+* Closing it stops the monitoring.
+* Nothing on the device is changed but the helper Task.
+
+**Hover text:** Watch which Profiles and Tasks fire on your Android device as they do, and see them light up in the Diagram. Compare what the device really has active with what What Fires When predicted for the same moment. It samples several times a second, so a Task that runs for a moment can be missed. Nothing on the device is changed but one small helper Task.
 
 ## Command-Line Arguments
 
