@@ -6,7 +6,7 @@ Once the XML file is loaded, you can optionally edit your Projects, Profiles, Ta
 
 This page describes each of the **88** commands, options and tabs in MapTasker's Help screen, in the same order, with more detail on each and the caveats that go with it.
 
-_Generated from the MapTasker 15.0.0 source on 2026-10-19 by `build_command_wiki.py`._ _Do not edit this page by hand -- rerun that program instead._
+_Generated from the MapTasker 15.0.1 source on 2026-10-21 by `build_command_wiki.py`._ _Do not edit this page by hand -- rerun that program instead._
 
 ## How to use this page
 
@@ -798,7 +798,7 @@ Write the object out to a standalone XML file of your choosing.
 _Part of [Add, Edit and Save](#cmd-add-edit-and-save)._
 
 **Type:** Command  
-**Where:** Add Profile Buttons; Build; Buttons (and 5 more)
+**Where:** Add Profile Buttons; Build; Buttons (and 6 more)
 
 Write the entire configuration to a new, timestamped file beside the loaded one.
 
