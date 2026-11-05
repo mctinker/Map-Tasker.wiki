@@ -4,9 +4,9 @@ MapTasker displays your Android Tasker configuration based on your uploaded Task
 
 Once the XML file is loaded, you can optionally edit your Projects, Profiles, Tasks, and Scenes.
 
-This page describes each of the **90** commands, options and tabs in MapTasker's Help screen, in the same order, with more detail on each and the caveats that go with it.
+This page describes each of the **96** commands, options and tabs in MapTasker's Help screen, in the same order, with more detail on each and the caveats that go with it.
 
-_Generated from the MapTasker 15.0.2 source on 2026-10-25 by `build_command_wiki.py`._ _Do not edit this page by hand -- rerun that program instead._
+_Generated from the MapTasker 15.1.1 source on 2026-11-05 by `build_command_wiki.py`._ _Do not edit this page by hand -- rerun that program instead._
 
 ## How to use this page
 
@@ -25,6 +25,7 @@ _Generated from the MapTasker 15.0.2 source on 2026-10-25 by `build_command_wiki
 * [Application Settings: Restore](#cmd-application-settings-restore)
 * [Application Settings: Save](#cmd-application-settings-save)
 * [Assistance tab](#cmd-assistance-tab)
+* [Battery Audit](#cmd-battery-audit)
 * [Changes Since...](#cmd-changes-since)
 * [Clear](#cmd-clear)
 * [Close Tabs On Exit](#cmd-close-tabs-on-exit)
@@ -54,6 +55,7 @@ _Generated from the MapTasker 15.0.2 source on 2026-10-25 by `build_command_wiki
 * [Indentation](#cmd-indentation)
 * [Just Display Everything](#cmd-just-display-everything)
 * [Language](#cmd-language)
+* [Launcher Task](#cmd-launcher-task)
 * [Live Run Monitor](#cmd-live-run-monitor)
 * [Map / Diagram / Tree View Toolbar](#cmd-map-diagram-tree-view-toolbar)
   * [Search](#cmd-search)
@@ -70,11 +72,13 @@ _Generated from the MapTasker 15.0.2 source on 2026-10-25 by `build_command_wiki
 * [Missing Resources](#cmd-missing-resources)
 * [Notification Duration](#cmd-notification-duration)
 * [Open View In New Window](#cmd-open-view-in-new-window)
+* [Outbound Inventory](#cmd-outbound-inventory)
 * [Output Folder](#cmd-output-folder)
 * [Pre-Build The Map](#cmd-pre-build-the-map)
 * [Project/Profile/Task/Scene Names](#cmd-project-profile-task-scene-names)
 * [Refactor > Variable](#cmd-refactor-variable)
 * [Report Issue](#cmd-report-issue)
+* [Requirements and Draft with AI](#cmd-requirements-and-draft-with-ai)
 * [Reset Options](#cmd-reset-options)
 * [Restore From History](#cmd-restore-from-history)
 * [Specific Name tab](#cmd-specific-name-tab)
@@ -104,6 +108,8 @@ _Generated from the MapTasker 15.0.2 source on 2026-10-25 by `build_command_wiki
 * [Task Action Limit](#cmd-task-action-limit)
 * [Task Flow](#cmd-task-flow)
 * [Task Stepper](#cmd-task-stepper)
+* [Task Tests](#cmd-task-tests)
+* [TaskerNet Description](#cmd-taskernet-description)
 * [TaskerNet Updates](#cmd-taskernet-updates)
 * [Trend Dashboard](#cmd-trend-dashboard)
 * [Variable Xref](#cmd-variable-xref)
@@ -376,7 +382,7 @@ The Tree View has the following behavior:
 ### Clear
 
 **Type:** Command  
-**Where:** AI API Key Entry; Right Drawer; Toolbar
+**Where:** AI API Key Entry; Buttons; Right Drawer (and 1 more)
 
 Clear the Map/Diagram/Tree view data currently held and displayed.
 
@@ -414,21 +420,12 @@ Repair the Health Check findings that have an obvious fix -- set a long-running 
 
 Compare another XML file against the loaded one to see what was added, removed, renamed and changed.
 
-**Hover text:** Compare another XML file against the loaded one: what was added, removed, renamed and changed. Use it to see what a TaskerNet import brought in, what an edit changed, or what is different between two backups. If the loaded file came from 'Save to Current File', the file it was saved from is offered directly. Results are displayed here and saved to a text file in the Output Folder.
-
 **Opens:** Choose Comparison File
 
 <a id="cmd-changes-since"></a>
 ### Changes Since...
 
-**Type:** Command  
-**Where:** Right Drawer
-
 Show what has changed in your configuration since a moment you choose -- today, this week, this month, everything kept, or a specific date. Every configuration you load is kept, compressed, in the 'MapTasker_Timeline' folder in the current directory, so there is no file to find.
-
-**Hover text:** What has changed in your configuration since a moment you choose: today, this week, this month, everything kept, or a specific date. No file to pick -- every configuration you load is kept, compressed, in a MapTasker_Timeline folder in the current directory, and the one from back then is compared against what you have open now. Results are displayed here and saved to a text file in the Output Folder.
-
-**Opens:** Changes Since
 
 <a id="cmd-restore-from-history"></a>
 ### Restore From History
@@ -437,8 +434,6 @@ Show what has changed in your configuration since a moment you choose -- today, 
 **Where:** Right Drawer
 
 Bring back a Task, Profile or Scene that has been deleted, or put one back as it was before it was edited, from any configuration kept in that history. One object at a time: each restore is previewed before anything is done, says what it leaves for you to do (a Profile to relink, say), and is one press of Undo afterwards.
-
-**Hover text:** Bring back a Task, Profile or Scene that has been deleted, or put one back as it was before it was edited -- from any configuration kept in the history that 'Changes Since...' reads. One object at a time, never a merge: every restore is shown before anything happens, says what it leaves for you to do (a Profile to relink, say), and is one press of Undo afterwards.
 
 <a id="cmd-variable-xref"></a>
 ### Variable Xref
@@ -517,9 +512,13 @@ Fetch the backup/exported XML file from Android device. You will be asked for th
 The following steps are required in order to fetch a Tasker XML file directly from your Android device.
 
 1. Both this device and the Android device must be on the same named network.
-2. The Tasker Project 'HTTP Server Example' or identical function must be installed and active on the Android device (the server must be running):
+2. The Tasker Projects 'HTTP Server Example' and 'Tasker HTTP API' must both be installed and active on the Android device (the server must be running):
 
-https://tinyurl.com/4p5cz8sv
+https://shorturl.at/bwCD4
+
+https://shorturl.at/hlTj0
+
+If 'HTTP Server Example' is missing but 'Tasker HTTP API' is there, the 'Install Http Server Example Project' button in the 'Get XML from Android Device' panel has Tasker open its TaskerNet page on the device for you.
 
 That is the only setup required.  The 'List XML Files' option used to need a second, separate profile ('MapTasker List') imported from TaskerNet and left enabled; it no longer does.  MapTasker now installs a small Task named 'MapTasker List Files v1' on the device to do the listing, the same way 'App not listed?' installs one to fetch your applications.
 
@@ -533,7 +532,7 @@ You will be asked for the IP address, the port number for your Android device, a
 
 Usage Notes:
 
-The IP address and port can be obtained by installing the 'HTTP Server Example' project from the above URL on your Android device. Then run the task named 'Update GD HTTP Info' to get the Android notification:
+The IP address and port can be obtained by installing the 'HTTP Server Example' project from the first URL above on your Android device. Then run the task named 'Update GD HTTP Info' to get the Android notification:
 
 HTTP Server Info
 
@@ -561,7 +560,7 @@ Click on the 'Cancel Entry' button to back out of this fetch process.
 _Part of [Get XML from Android Device](#cmd-get-xml-from-android-device)._
 
 **Type:** Command  
-**Where:** Get Xml From Android
+**Where:** Mount List Files Row
 
 List the XML files found on the Android device so you can select one rather than typing its location.
 
@@ -574,13 +573,13 @@ Clicking this button will result in the following actions:
 * The list of found XML files will be presented in a pulldown menu from which you can select the one you want to use.
 * Once you have selected the XML file, it will be fetched and verified as valid XML which is then used as input to the program once you subsequently click on the 'Run' or 'ReRun' button.
 
-The listing is done by a small Task named 'MapTasker List Files v1', which MapTasker installs on your Android device the first time you use this button and then leaves there.  Nothing has to be imported by hand.  It requires the 'HTTP Server Example' project running on the device and Tasker 6.2 or higher -- the same requirements 'Save to Android' has -- and Tasker will ask you to authorize the connection the first time.
+The listing is done by a small Task named 'MapTasker List Files v1', which MapTasker installs on your Android device the first time you use this button and then leaves there.  Nothing has to be imported by hand.  It requires the 'HTTP Server Example' and 'Tasker HTTP API' projects running on the device and Tasker 6.2 or higher -- the same requirements 'Save to Android' has -- and Tasker will ask you to authorize the connection the first time.
 
 Allow a few seconds: installing the Task (once), running it and reading back its answer is not instant.
 
 **Caveats:**
 
-* It requires the 'HTTP Server Example' project running on the device and Tasker 6.2 or higher -- the same requirements 'Save to Android' has -- and Tasker will ask you to authorize the connection the first time.
+* It requires the 'HTTP Server Example' and 'Tasker HTTP API' projects running on the device and Tasker 6.2 or higher -- the same requirements 'Save to Android' has -- and Tasker will ask you to authorize the connection the first time.
 * Allow a few seconds: installing the Task (once), running it and reading back its answer is not instant.
 
 <a id="cmd-cancel-entry"></a>
@@ -589,7 +588,7 @@ Allow a few seconds: installing the Task (once), running it and reading back its
 _Part of [Get XML from Android Device](#cmd-get-xml-from-android-device)._
 
 **Type:** Command  
-**Where:** Get Xml From Android; Mount File Picker
+**Where:** Mount Cancel Row; Mount File Picker
 
 Back out of the Android fetch process.
 
@@ -710,13 +709,9 @@ Give the object being edited a new name.
 
 * Prompts for a new name and applies just that to the loaded backup, right now. Everything else in this dialog stays pending until Ok/Save, and the dialog stays open so you can carry on editing.
 * Prompts for a new name and applies it to the loaded backup, right now. The Project Name field above is read-only -- this is the only way to change it.
-* Prompts for a new name and applies it to the loaded backup, right now -- renaming the Scene everywhere, including in the Scene list of every Project that holds it. The Scene Name field above is read-only -- this is the only way to change it.
+* Tasks address this element by name (Element Text, Element Position, ... 18 action codes in all), so renaming it is not a field edit. The Rename dialog lists what depends on the current name and offers to bring those Tasks along.
 
 **Opens:** Rename, Rename Legacy Element
-
-**Caveats:**
-
-* Tasks that show or hide this Scene by name are NOT updated; those still name the old Scene.
 
 <a id="cmd-delete"></a>
 ##### Delete
@@ -724,7 +719,7 @@ Give the object being edited a new name.
 _Part of [Add, Edit and Save](#cmd-add-edit-and-save)._
 
 **Type:** Command  
-**Where:** Item Layout; Render; Tasker Icon Picker (and 1 more)
+**Where:** Delete All; Item Layout; Render (and 1 more)
 
 Remove the object being edited from the loaded XML.
 
@@ -838,7 +833,7 @@ Write the object back to your Android device -- 'Save As File' puts it on the de
 **Caveats:**
 
 * A safety copy of anything a save is about to overwrite is kept in the 'MapTasker_Backups' folder.
-* The 'Http Server Example' Tasker Project (http://spoo.me/http_svr_example) must be installed and active on the Android device, with the server running (see the README's Direct XML Retrieval notes).
+* The 'Http Server Example' (http://spoo.me/http_svr_example) and 'Tasker HTTP API' (https://shorturl.at/hlTj0) Tasker Projects must both be installed and active on the Android device, with the server running (see the README's Direct XML Retrieval notes).
 * The Android device must be on the same network, and the IP Address and Port must match its Tasker server settings.
 * You must exit and restart Tasker to see an imported Task in the Tasker UI.
 
@@ -1169,8 +1164,6 @@ Link a Project, Profile, Task or Scene to the TaskerNet share it came from (past
 * Stop ends the reading of TaskerNet's list early and compares yours with the part already read; Select All and Deselect All tick the whole list of possible matches.
 * Each linked share shows when it was last checked, and Check Now ignores the 6 hours and checks every one.
 
-**Hover text:** Link a Project, Profile, Task or Scene to the TaskerNet share it came from, and find out when its author publishes a newer version. Shows what the author changed and lets you take each change on its own, previewed first and one press of Undo afterwards. Only the address of each linked share is sent to taskernet.com; nothing from your configuration leaves this computer.
-
 **Caveats:**
 
 * Find Links searches TaskerNet's public shares for the ones your Projects, Profiles, Tasks and Scenes came from and links those whose content agrees with yours -- a name alone is not enough, as different authors reuse names; partial matches are listed for you to tick.
@@ -1240,7 +1233,7 @@ Do the files, folders, images, sounds, Scenes and apps your Tasks and Profiles u
 
 * A path built from a variable, a wildcard and a web or content address cannot be tested and are listed as not checked; a path an action writes to is not tested, as it is not meant to exist yet; a ringtone, a Tasker icon and the images inside a Scene are not looked at.
 * Something is called missing only when every device you have checked lacks it.
-* Tasker must be running with the HTTP Server Example project active, and the device asks you to authorize the connection.
+* Tasker must be running with the HTTP Server Example and Tasker HTTP API projects active, and the device asks you to authorize the connection.
 
 <a id="cmd-live-run-monitor"></a>
 ### Live Run Monitor
@@ -1254,7 +1247,7 @@ Watch which Profiles and Tasks fire on your Android device as they do.
 * Open Diagram builds the Diagram for the one Project everything seen so far belongs to, or for the whole configuration, whatever is selected in the main window.
 * Compare With What Fires When asks that feature which Profiles it says are active at the moment of the last look, and shows where the device disagrees.
 * It is sampling and not a feed, so a Task that runs for less than the gap between looks can be missed, and Tasker reports names, so two objects with one name light together.
-* Needs the interactive Diagram for the lights, and Tasker running with the HTTP Server Example project active.
+* Needs the interactive Diagram for the lights, and Tasker running with the HTTP Server Example and Tasker HTTP API projects active.
 * Closing it stops the monitoring.
 * Nothing on the device is changed but the helper Task.
 
@@ -1292,6 +1285,125 @@ Bring a Project, Profile, Task or Scene in from another backup together with eve
 **Hover text:** Bring a Project, Profile, Task or Scene in from another backup together with everything it needs: the Tasks it performs, the Scenes it shows and the Tasks those run, and the global variables they use. Shows what would be copied, renamed and left alone before anything happens. A Task or Scene this file already has, and that is identical, is used rather than copied. Nothing already in this file is changed, and the whole import is one press of Undo.
 
 **Opens:** Local File Picker
+
+<a id="cmd-task-tests"></a>
+### Task Tests
+
+**Type:** Command  
+**Where:** Right Drawer
+
+Keep a Task Stepper run as a named test, and run every test again after each edit.
+
+* Step a Task with the values it starts with and press Save As Test: you choose the name, which of the variables the Task set to keep, whether to keep what it showed, said and sent (the text of each Flash, notification and web request, with the variables filled in), and whether to keep the route it took (off by default, because it also fails when an action is added above a branch).
+* Task Tests lists every saved test and runs them all when it opens; a test that no longer passes says in words what moved -- a variable that is now a different value, an action that no longer happens or has changed.
+* Keep New Result saves what the Task does now in the test's place, for a change you meant, and Delete All removes every test listed, after asking.
+* Tests are found by the Task's name and kept in MapTasker_TaskTests.json in the current directory.
+* A test of a Task that reads a global variable uses the value the backup holds, so it also notices when that moves.
+* Nothing is run on your phone.
+
+**Hover text:** Run the tests you have saved from the Task Stepper: a Task, the values it started with and what it did -- how it ended, the variables it set, and what it showed and sent. They are run again after every edit, Fix Findings pass, refactor or import, and you are told if a Task no longer does what it did.
+
+**Caveats:**
+
+* They are run again by themselves after every edit, Fix Findings pass, refactor, restore, import, Undo and Redo, and you are told only if one fails.
+* A test whose Task is not in the open file is counted apart from a failure.
+
+<a id="cmd-outbound-inventory"></a>
+### Outbound Inventory
+
+**Type:** Command  
+**Where:** Right Drawer
+
+One report of everything the loaded configuration reaches outside the phone with, Project by Project.
+
+* It lists every Task action that sends a web request or downloads (HTTP Request, Get, Post, Head, Browse URL, HTTP Auth, Ping, Google Drive), sends or composes an SMS, MMS or email, makes a call or diverts calls, runs a shell command, runs a command as root, sends an Intent, or is one of the plugin actions that go online, and says where each one goes.
+* Click any line to see that action in the Map view.
+* An action that is turned off is listed and not counted.
+* An address written in some other action, such as a Variable Set holding a server, is listed apart because a later request may use it.
+* Nothing is contacted and nothing on your phone is changed.
+
+**Hover text:** List everything the configuration reaches outside the phone with, Project by Project: every URL and host it contacts, and every SMS, call, shell command, root command and Intent it sends. The actions worth a look come first -- a command run as root, a request over plain http, an address built from a variable, an action carrying a key or password. Keys found in an address are replaced in the report. Results are displayed here and saved to a text file in the Output Folder.
+
+**Caveats:**
+
+* It opens with a count of each kind and the actions worth a look -- a command run as root, a request over plain http to somewhere that is not your own network, an address built from a variable, an action carrying a key or password -- then every host contacted and how many places use it, then the full list by Project and Task.
+* Keys and passwords found in an address or command are replaced by a placeholder in the report, so it is safer to share than the backup, but a secret with no recognizable shape is not found.
+
+<a id="cmd-taskernet-description"></a>
+### TaskerNet Description
+
+Add or edit the description anybody sees before importing a Project, Profile or Task from TaskerNet.
+
+* Every Add and Edit dialog for those three has an Add TaskerNet Description button (Edit TaskerNet Description once there is one) beside its Properties button.
+* Tasker says only that a description can use HTML formatting and some small images, so plain text works too.
+* The window has a button for each tag real TaskerNet descriptions use -- bold, italic, underline, color, code, paragraph, line break, rule, bullets, numbers, headings, link, image and table -- which wrap whatever is selected in the box, or put a placeholder there for you to type over.
+* Nothing blocks Ok, so a description with a problem is kept and the problem is said again.
+* Clear then Ok takes the description off the object.
+* For a Task or a Profile the description is kept with the other changes in the dialog and saved with them; for a Project being edited it reaches the loaded backup as soon as you press Ok, as Properties do.
+* Search categories and the other TaskerNet flags already on an object are never changed.
+* Nothing is sent to TaskerNet or your phone.
+
+**Caveats:**
+
+* Link and Image use the address typed below the box, and Add Line Breaks puts a <br/> on every line that does not already end a tag, since a line end in HTML is only a space.
+* As you type, the HTML is checked: an unclosed tag, a tag nothing else uses, a script, an event handler or a link that is not to a web page, an email address or a TaskerNet share (taskershare://), and an image stored inside the description rather than linked to, which Tasker's 'small images' does not allow.
+* Below it is a preview made by the code that draws the Map, so it shows what the Map will show; TaskerNet's own page is not drawn here and may differ.
+
+<a id="cmd-launcher-task"></a>
+### Launcher Task
+
+**Type:** Pulldown  
+**Where:** Edit Project Fields
+
+Edit Project has a Launcher Task pulldown that sets the one Task the Project's launcher runs -- the Task Tasker uses when the Project is started from its own icon.
+
+* It lists only the Tasks in that Project that have a name, and (none) takes the launcher Task away.
+* It is applied to the loaded backup as soon as you pick one, like Rename and the Enabled switch, so Cancel does not undo it and one press of Undo does.
+* Tasker keeps it by the Task's name, so renaming that Task in Tasker or here does not carry the launcher with it.
+* The Map shows it on the Project's line as [Launcher Task: ...].
+* Add Project has no pulldown, because a new Project has no Tasks yet.
+
+**Hover text:** The Task this Project's launcher runs -- the one Tasker uses when the Project is started from its own icon. Only this Project's Tasks that have a name are listed. Applied to the loaded backup as soon as you pick it, like Rename and the Enabled switch: Cancel does not undo it, and one press of Undo does. Pick (none) to take the launcher Task away.
+
+**Caveats:**
+
+* A launcher Task the Project already names that is not one of its Tasks is shown as such rather than replaced.
+
+<a id="cmd-requirements-and-draft-with-ai"></a>
+### Requirements and Draft with AI
+
+Two buttons in the TaskerNet Description window help fill it in.
+
+* Insert Requirements adds, at the end, a list headed 'What you need to use this' with the plugins, apps and special access (root, ADB Wi-Fi, Write Secure Settings and so on) the Project, Profile or Task uses, the variables Tasker will ask the importer about, and the oldest Tasker it is known to run on -- the same list Check Readiness shows, worked out from the file.
+* Press it again after changing the Project and it replaces the list rather than adding a second.
+* Draft with AI asks the AI model chosen on the Analyze tab to write the description itself.
+* What it is sent is shown, word for word, under 'What will be sent' before you press it: the names of the Profiles, Tasks and Scenes, what starts each Profile, the names of the actions in each Task (not If, Else or Goto), what the share needs on another phone, and the description you have written so far.
+* It is never sent an action's settings -- no address, message, number, key or variable value -- nor the requirements list, which is left as it is.
+* The draft replaces what is in the box, where Undo Draft takes it back, and nothing is kept until you press Ok.
+* What comes back is rebuilt from a short list of safe tags, so a script, link, image or style the model was talked into writing is taken out, and it is said so.
+* A model on this computer sends nothing anywhere.
+* Read the draft: the model only has names to go on, and the names are yours or the share's author's.
+
+<a id="cmd-battery-audit"></a>
+### Battery Audit
+
+**Type:** Command  
+**Where:** Right Drawer
+
+Finds what in the loaded configuration keeps the phone busy and scores each Project for it, worst first.
+
+* It looks for a Time condition that repeats (and counts the wake-ups a day it allows from its own window), a Task that loops on a short Wait or none, Keep Device Awake -- most of all on a Task that loops, the combination Tasker's own text warns can very quickly drain the battery -- and a repeating Profile whose Task, or a Task it performs, goes online.
+* Only Profiles that are on, in Projects that are on, count; a Task is read whether or not something that is on starts it.
+* A Project scores its worst finding plus a quarter of the rest, up to 100: Light from 1, Moderate from 15, Heavy from 40, Severe from 70.
+* The score is a judgement that puts what to look at first on top, not a measurement of any battery -- how much a wake-up costs depends on the phone, the radio and how long the Task runs -- and the weights are printed in the report.
+* Click a finding to see it in the Map view.
+* Nothing is changed and nothing is sent.
+
+**Hover text:** Find what keeps the phone busy and score each Project for it: a Time condition that repeats every few minutes (and how many wake-ups a day that is), a Task that loops on a short Wait or none, Keep Device Awake -- above all on a Task that loops -- and a repeating Profile whose Task goes online. The score is a judgement that ranks what to look at first, not a measurement of any battery; the weights are printed in the report. Results are displayed here and saved to a text file in the Output Folder.
+
+**Caveats:**
+
+* A loop that something in it can end, such as a Stop or a condition on its Goto, is a job that finishes and is only counted when a Wait shows it pacing itself, and then at half; a loop that waits on a dialog, a menu, speech or Wait Until is paced by that and is not counted; a Wait or an action that is switched off counts for nothing.
 
 ## Command-Line Arguments
 
