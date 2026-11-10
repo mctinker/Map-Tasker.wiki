@@ -37,6 +37,7 @@ One per command that saves its results.  Each is stamped with the date and time 
 | `MapTasker_Flowchart_date_time.txt` | Output folder | 'Task Flow' | The flowchart drawn for a single Task. |
 | `MapTasker_HealthCheck_date_time.txt` | Output folder | 'Health Check' | What the check found wrong with the configuration. |
 | `MapTasker_Monitor.txt` | Output folder | 'Live Run Monitor' > Save Log | What the Live Run Monitor saw on the device: each Profile that became active or inactive and each Task that started or finished, with the time to the millisecond. |
+| `MapTasker_Notes.json` | Current folder | -- | The user's own notes and tags on Projects, Profiles and Tasks -- see objnotes.py.  Kept in the current directory, beside the settings and the Task tests, and never in the backup, so that Tasker never sees them. |
 | `MapTasker_Outbound_date_time.txt` | Current folder | -- | The inventory of everything the configuration reaches outside itself with -- see outbound.py. |
 | `MapTasker_Refactor_date_time.txt` | Output folder | 'Refactor' | The preview a refactoring operation was applied from, or declined. |
 | `MapTasker_Replace_date_time.txt` | Output folder | 'Find' > 'Replace' | The preview of a replacement: what would change, before anything does. |
@@ -111,10 +112,9 @@ only if a Task of that name is not already there.  The 'vx' is a version, such a
 | `MapTasker List Files vx` | Lists the files on the device.  It replaces the old 'MapTasker List' TaskerNet Profile. |
 | `MapTasker List Tasker Objects vx` | Lists all Projects, Profiles, Scenes and Tasks in one run. |
 | `MapTasker Backup For ID Check vx` | Runs Tasker's Data Backup so ids can be checked after an import.  The backup is only held in memory and is deleted from the device. |
-| `MapTasker Import Profile vx` | Imports a staged Profile into Tasker's configuration. |
 | `MapTasker Run Task vx` | Runs one of your Tasks by name and returns what it returned, passing %par1 and %par2 through.  'Run On Android' uses it for names Tasker's HTTP server cannot look up, such as '$Taskaroo'. |
-| `MapTasker Open Tasker vx` | Opens Tasker, without handing it a file. |
 
-Each import route has a pair, one that opens the file and one that sends an intent:
-`MapTasker Open Profile vx` / `MapTasker Send Profile vx`, and the same for Project,
-Scene and Task.
+Each kind of import has a Task that opens the file: `MapTasker Open Profile vx`, and the same for
+Project, Scene and Task.  (Earlier versions also installed a `MapTasker Send ... vx` for each; it did
+not work and was removed.  If your phone still has them, the List Helper Tasks button names them as leftovers
+you can delete.)
