@@ -6,7 +6,7 @@ Once the XML file is loaded, you can optionally edit your Projects, Profiles, Ta
 
 This page describes each of the **97** commands, options and tabs in MapTasker's Help screen, in the same order, with more detail on each and the caveats that go with it.
 
-_Generated from the MapTasker 15.2.0 source by `build_command_wiki.py`._ _Do not edit this page by hand -- rerun that program instead._
+_Generated from the MapTasker 16.0.1 source by `build_command_wiki.py`._ _Do not edit this page by hand -- rerun that program instead._
 
 ## How to use this page
 
@@ -241,7 +241,7 @@ Select the language to be used for the output. The default is English.
 
 Change the monospace font used for the output.
 
-**Hover text:** This is a list of all of the fonts available on your system, monospaced ones first and marked as such. The font selected will be used in all output. 'Courier' or 'Courier New' is highly recommended for Diagrams to ensure proper connector alignment.
+**Hover text:** This is a list of all of the fonts available on your system, monospaced ones first and marked as such. Type to find a font: what starts with your text is listed first, then the looser matches, so 'ari' shows Arial and the fonts like it. The font selected will be used in all output. 'Courier' or 'Courier New' is highly recommended for Diagrams to ensure proper connector alignment.
 
 **Caveats:**
 
@@ -822,19 +822,19 @@ Write the entire configuration to a new, timestamped file beside the loaded one.
 _Part of [Add, Edit and Save](#cmd-add-edit-and-save)._
 
 **Type:** Command  
-**Where:** Add Profile Buttons; Edit Profile Buttons; Edit Project Buttons (and 3 more)
+**Where:** Add Profile Buttons; Edit Profile Buttons; Edit Project Buttons (and 9 more)
 
 Write the object back to your Android device -- 'Save As File' puts it on the device as a file, and 'Import Into Tasker' hands it to Tasker itself (a Task goes straight in; a Profile, Project or Scene opens Tasker's import screen).
 
 **Hover text:**
 
-* This will write the Profile as a standalone file onto your Android device, under /Tasker/profiles -- it does not import it into Tasker's live configuration. Watch the Android device while this runs: Tasker asks you to authorize the connection several times for one save, and a prompt left untapped fails it.
-* This will write the Profile as a standalone file onto your Android device, under /Tasker/profiles -- it does not import it into Tasker's live configuration. Watch the Android device while this runs: Tasker asks you to authorize the connection several times for one save, and a prompt left untapped fails it.
-* This will write the Project, and everything in it -- every Profile and Task -- as a standalone file onto your Android device, under /Tasker/projects -- it does not import it into Tasker's live configuration. Watch the Android device while this runs: Tasker asks you to authorize the connection several times for one save, and a prompt left untapped fails it.
+* This will write the Profile as a standalone file onto your Android device, under /Tasker/profiles, and -- unless you untick 'Also import into Tasker' in the next window -- opens Android's 'Open with...' chooser so you can import it into Tasker. Watch the Android device while this runs: Tasker asks you to authorize the connection several times for one save, and a prompt left untapped fails it.
+* This writes the Profile as a standalone file onto the Android device, under /Tasker/profiles, and -- unless 'Also import into Tasker' is unticked -- opens Android's 'Open with...' chooser so you can import it into Tasker. Watch the Android device while this runs: Tasker asks you to authorize the connection several times for one save, and a prompt left untapped fails it.
+* This will write the Profile as a standalone file onto your Android device, under /Tasker/profiles, and -- unless you untick 'Also import into Tasker' in the next window -- opens Android's 'Open with...' chooser so you can import it into Tasker. Watch the Android device while this runs: Tasker asks you to authorize the connection several times for one save, and a prompt left untapped fails it.
 
-**Opens:** Save Profile To Android, Save Project To Android, Save Scene To Android, Save To Android
+**Opens:** Save Profile To Android, Overwrite Confirm, Save Project To Android, Save Scene To Android, Save To Android
 
-**Commands in it:** Verify, Check IDs, Save As File, Import Into Tasker
+**Commands in it:** Verify, Check IDs
 
 **Caveats:**
 
@@ -1066,7 +1066,7 @@ Save the 'Find/Replace' results to a text file.
 
 _Part of [Map / Diagram / Tree View Toolbar](#cmd-map-diagram-tree-view-toolbar)._
 
-Save what the view shows to a file in the current directory, as Markdown, JSON or PDF.
+Save what the view shows to a file in the current directory, as Markdown, JSON or PDF. On the Map, Export for Reddit puts Tasker's own text for what the Map shows on the clipboard, as a code block to paste into a post on r/tasker.
 
 **Caveats:**
 
