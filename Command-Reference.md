@@ -6,7 +6,7 @@ Once the XML file is loaded, you can optionally edit your Projects, Profiles, Ta
 
 This page describes each of the **99** commands, options and tabs in MapTasker's Help screen, in the same order, with more detail on each and the caveats that go with it.
 
-_Generated from the MapTasker 16.0.3 source by `build_command_wiki.py`._ _Do not edit this page by hand -- rerun that program instead._
+_Generated from the MapTasker 16.1.0 source by `build_command_wiki.py`._ _Do not edit this page by hand -- rerun that program instead._
 
 ## How to use this page
 
@@ -429,7 +429,7 @@ Compare another XML file against the loaded one to see what was added, removed, 
 <a id="cmd-changes-since"></a>
 ### Changes Since...
 
-Show what has changed in your configuration since a moment you choose -- today, this week, this month, everything kept, or a specific date. Every configuration you load is kept, compressed, in the 'MapTasker_Timeline' folder in the current directory, so there is no file to find.
+Show what has changed in your configuration since a moment you choose -- today, this week, this month, everything kept, or a specific date. Every configuration you load is kept, compressed, in the 'MapTasker_Timeline' folder in your Output Folder, so there is no file to find.
 
 <a id="cmd-restore-from-history"></a>
 ### Restore From History
@@ -1155,7 +1155,7 @@ Exit the program (quit).
 <a id="cmd-output-folder"></a>
 ### Output Folder
 
-Reports (Health Check, Fix, Find, Compare and the rest), view exports and the Map/Diagram files are written to the 'Output Folder' set in the settings drawer. Left empty, that is a 'MapTasker' folder in your Documents folder.
+Reports (Health Check, Fix, Find, Compare and the rest), view exports and the Map/Diagram files are written to the 'Output Folder' set in the settings drawer. Left empty, that is a 'MapTasker' folder in your Documents folder. It is also 'User Home', shown at the top of the window, where MapTasker keeps its own notes, Task tests, Naming Rules, New-Phone ticks, caches and Timeline history; changing the Output Folder moves them with it.
 
 <a id="cmd-taskernet-updates"></a>
 ### TaskerNet Updates
@@ -1323,7 +1323,7 @@ Keep a Task Stepper run as a named test, and run every test again after each edi
 * Step a Task with the values it starts with and press Save As Test: you choose the name, which of the variables the Task set to keep, whether to keep what it showed, said and sent (the text of each Flash, notification and web request, with the variables filled in), and whether to keep the route it took (off by default, because it also fails when an action is added above a branch).
 * Task Tests lists every saved test and runs them all when it opens; a test that no longer passes says in words what moved -- a variable that is now a different value, an action that no longer happens or has changed.
 * Keep New Result saves what the Task does now in the test's place, for a change you meant, and Delete All removes every test listed, after asking.
-* Tests are found by the Task's name and kept in MapTasker_TaskTests.json in the current directory.
+* Tests are found by the Task's name and kept in MapTasker_TaskTests.json in your Output Folder.
 * A test of a Task that reads a global variable uses the value the backup holds, so it also notices when that moves.
 * Nothing is run on your phone.
 
@@ -1505,7 +1505,7 @@ maptasker [arguments]
 
 | Argument | Choices | What it does |
 | --- | --- | --- |
-| `-ai_model` | the available AI models | The model to use for Profiles and Tasks Ai analysis. |
+| `-ai_model` |  | The model to use for Profiles and Tasks Ai analysis.<br>Enter '-ai_model list' for the models MapTasker knows of.<br>A name that is not on the list is accepted, with a warning. |
 | `-android_file` |  | File location of Tasker backup file on Android device<br>Example: -a-android_file /Tasker/configs/user/backup.xml<br>Also requires -android_ipaddr and -android_port arguments |
 | `-android_ipaddr` |  | TCP/IP Address of Android device running Tasker server<br>Example: -android_ipaddr 192.168.0.210<br>Also requires -android_port and -android_file arguments |
 | `-android_port` |  | Port number of Android device running Tasker server<br>Example: -android_port 1821<br>Also requires -android_ipaddr and -android_file arguments |
