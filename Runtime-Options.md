@@ -2,7 +2,7 @@
 
 The options MapTasker takes on the command line.  Everything here is also what `-h` prints.
 
-_Generated from the MapTasker 16.0.3 source by `build_runtime_options_wiki.py`._ _Do not edit this page by hand -- rerun that program instead._
+_Generated from the MapTasker 16.1.0 source by `build_runtime_options_wiki.py`._ _Do not edit this page by hand -- rerun that program instead._
 
 ## How to use this page
 
@@ -25,7 +25,7 @@ _Generated from the MapTasker 16.0.3 source by `build_runtime_options_wiki.py`._
 
 | Option | Value | Default | What it does |
 | --- | --- | --- | --- |
-| `-ai_model` | _one of the choices below_ |  | The model to use for Profiles and Tasks Ai analysis.<br>_Choices:_ `gpt-5.5`, `gpt-5.5-pro`, `gpt-5.4`, `gpt-5.4-pro`, `gpt-5.4-mini`, `gpt-5.4-nano`, `gpt-5.3-Codex`, `gpt-5.2`, `gpt-5.2-pro`, `gpt-5.1`, `gpt-5`, `gpt-5-mini`, `gpt-5-nano`, `gpt-5-pro`, `gpt-4o`, `gpt-4o-latest`, `gpt-4o-mini`, `gpt-4.1`, `gpt-4.1-mini`, `gpt-4.1-nano`, `o1-mini`, `o1-pro`, `o1`, `o3`, `o3-pro`, `o4-mini`, `aya`, `codegemma:2b`, `codellama:latest`, `exaone-deep`, `gemma3:1b`, `gpt-oss`, `llama2`, `llama3.1`, `llama3.2`, `llama3.3`, `minimax-m3`, `mistral`, `mistral-nemo`, `phi3`, `phi4-mini`, `qwen3:1:latest`, `qwen3.5:0.8b`, `tinyllama`, `claude-fable-5-1`, `claude-haiku-4-5`, `claude-haiku-5-5`, `claude-opus-5`, `claude-opus-5-5`, `claude-sonnet-5`, `claude-sonnet-5-5`, `gemini-3.1-flash-lite`, `gemini-3.1-pro-preview`, `gemini-3.5-flash`, `gemini-3.5-flash-lite`, `gemini-3.6-flash`, `gemini-3.7-flash`, `gemini-3.8-flash`, `gemini-3.8-flash-lite`, `gemini-4-argon` |
+| `-ai_model` | `MODEL` |  | The model to use for Profiles and Tasks Ai analysis.<br>Enter '-ai_model list' for the models MapTasker knows of.<br>A name that is not on the list is accepted, with a warning. |
 | `-appearance` | `{system,light,dark}` | `system` | Display appearance mode: system (default), light, dark<br>Example: `-appearance dark` |
 | `-conditions` |  |  | Display the condition(s) for Profiles and Tasks |
 | `-debug` |  |  | Print and log debug information |
@@ -117,7 +117,7 @@ Where an option is for one report only, its description says which.
 | `-file` | `FILE` |  | the Tasker backup to use: a file, or a folder to use the newest .xml in (-trend: only its name is used, to follow the backups of that file) |
 | `-project` | `PROJECT` |  | -trend, -text: look at this Project alone, not the whole configuration (-text apply: write that Project as a .prj.xml, ready to share) |
 | `-outdir` | `OUTDIR` |  | the folder to write files into (see -save and -export) |
-| `-history_dir` | `HISTORY_DIR` |  | the folder holding the history, if not MapTasker_Timeline here |
+| `-history_dir` | `HISTORY_DIR` |  | the folder holding the history, if not MapTasker_Timeline in the Output Folder |
 | `-save` |  |  | also save the report as a file, as the window does |
 | `-fail_on` | `{error,warning,never}` | `error` | -healthcheck: which findings exit with 10 (default: error) |
 | `-format` | `{md,json,pdf}` | `md` | -export: the format to write (default: md) |
