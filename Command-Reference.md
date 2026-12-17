@@ -6,7 +6,7 @@ Once the XML file is loaded, you can optionally edit your Projects, Profiles, Ta
 
 This page describes each of the **99** commands, options and tabs in MapTasker's Help screen, in the same order, with more detail on each and the caveats that go with it.
 
-_Generated from the MapTasker 16.1.0 source by `build_command_wiki.py`._ _Do not edit this page by hand -- rerun that program instead._
+_Generated from the MapTasker 16.1.1 source by `build_command_wiki.py`._ _Do not edit this page by hand -- rerun that program instead._
 
 ## How to use this page
 
@@ -343,11 +343,11 @@ Restore the settings from a previously saved session.
 ### Report Issue
 
 **Type:** Command  
-**Where:** Right Drawer
+**Where:** Main
 
 Open the GitHub Issues page in your browser to report a problem or suggestion to the developer.
 
-**Hover text:** Report any issues and/or suggestions to the developer. This will open a browser window to the GitHub Issues page, and you will need a GitHub account to submit an issue.
+**Hover text:** Report any issues and/or suggestions to the developer. This will open a browser window to the GitHub Issues page, and you will need a GitHub account to submit an issue. Click Copy Diagnostics first to paste your versions and latest errors into the issue.
 
 <a id="cmd-display-views"></a>
 ### Display Views
