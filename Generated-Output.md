@@ -62,6 +62,7 @@ One per command that saves its results.  Each is stamped with the date and time 
 | `MapTasker_Timeline_date_time.txt` | Output folder | 'Timeline' | What has changed in your own configuration since an earlier snapshot.  It is the comparison report under another name, so that 'what changed since Tuesday' does not land on top of a comparison of two separate files. |
 | `MapTasker_Trend_date_time.txt` | Current folder | -- | _Not yet described -- see build_generated_files_doc.py._ |
 | `MapTasker_VarXref_date_time.txt` | Output folder | 'Variables Xref' | Every variable, and everywhere it is set and read. |
+| `MapTasker_Widgets.json` | Current folder | -- | Where the widgets a device offers are kept between runs, keyed by device -- see widgetinv.py.  The same kind of thing as the Application list, and kept beside it. |
 | `Tasker` | Current folder | -- | _Not yet described -- see build_generated_files_doc.py._ |
 | `trend_metrics` | Current folder | -- | _Not yet described -- see build_generated_files_doc.py._ |
 
@@ -84,6 +85,7 @@ What MapTasker carries from one run to the next.  Deleting any of these costs yo
 | `MapTasker_Resources.json` | User Home folder | 'Missing Resources' | What the last check of the device found, per device, so the Health Check can report it without going to the phone.  Nothing is lost if you delete it; the check is run again. |
 | `MapTasker_Settings.toml` | Settings folder | Every run | Your saved program settings.  You can edit it, but do not change a field's format -- an integer turned into a text string, say.  Incorrect values are ignored. |
 | `MapTasker_TaskTests.json` | User Home folder | 'Task Tests' | The Task test cases you have saved, found again by the Task's name.  Never part of the backup. |
+| `state.json` | Settings folder | 'tools/tasker_mcp.py pair' | Which phone this computer is paired with for Tasker's Control over LAN (MCP), and its address, in a folder named for the phone under 'tasker-mcp'.  Beside it is 'key.pem', this computer's private key, readable by you alone: whoever has it can act as this computer to the phone.  Delete the folder to pair again. |
 | `taskernet_catalogue.json` | Inside 'MapTasker_Timeline' | 'TaskerNet Updates' > 'Find Links' | TaskerNet's public listing of shares, kept for a week so that finding links does not read the whole listing again each time.  Delete it and it is fetched again. |
 | `taskernet_links.json` | Inside 'MapTasker_Timeline' | 'TaskerNet Updates' | Which TaskerNet share each linked Project, Profile, Task or Scene came from, and the version of it you have.  Only the share's address is kept, never your configuration.  Delete it and the links are lost; they can be made again. |
 
